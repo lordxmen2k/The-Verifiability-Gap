@@ -1,0 +1,23 @@
+# LaTeX intermediates
+source/*.aux
+source/*.idx
+source/*.ind
+source/*.ilg
+source/*.log
+source/*.out
+source/*.toc
+source/*.fls
+source/*.fdb_latexmk
+source/main.pdf
+source/cover_front.pdf
+source/cover_back.pdf
+
+# build output
+output/
+*.aux
+*.log
+__pycache__/
+*.pyc
+
+# scratch
+.tmpwork/
