@@ -127,3 +127,27 @@ some openness", taken from a search snippet. The chapter says the opposite:
 over 90% were released **without training code**. The corrected fact is
 stronger for the book's argument, not weaker, and the correction is logged in
 the ledger's section C.
+## 11 December 2026, late — the repository is published, the book is not
+
+The owner confirmed the ISBN placeholder on the copyright page is to stand as it
+is, which is what it already does: the line is identical to the one in the
+second monograph, `ISBN: 978-1-0000-0000-0 (placeholder; to be assigned on
+publication)`, and it is flagged in both books' release notes as an owner item.
+
+The owner also directed that the same GitHub credential be used for this
+repository. The repository was created with it: **public**, Apache-2.0, default
+branch `main`, at `github.com/lordxmen2k/The-Verifiability-Gap`, with the
+topics `ai-regulation`, `artificial-intelligence`, `auditability`,
+`model-openness`, `open-weights`, `reproducible-research` and
+`technology-policy`. GitHub created its own initial commit for the licence
+template, and the branch was force-pushed over it, exactly as in the second
+monograph, so that the repository carries the real `LICENSE` from its first
+commit rather than a generated one.
+
+**What is published is the research, not the book.** Two commits, fifty-seven
+files: the design specification, the seven research briefs, the ledger, the
+research log, the fourteen primary documents with their checksums, and the
+build scaffold with the written front matter. There is **no tag and no
+release**, because there is no book to release and the DOI is not yet live. The
+guard in `build.sh` refuses to build while the back matter holds a placeholder,
+so the repository cannot accidentally present itself as a finished manuscript.

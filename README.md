@@ -5,10 +5,11 @@
 Gerald Enrique Nelson Mc Kenzie · Tico Internet LLC · 2026 First Edition ·
 Apache License 2.0 · DOI `10.5281/zenodo.25107220`
 
-> **Status: in research. Not published, and not ready to publish.** The DOI above
-> is reserved and does not yet resolve. The manuscript does not exist. What is
-> here is the research design, the research ledger, and the primary documents
-> that have been read so far.
+> **Status: in research. The book is not published, and is not ready to be.** The
+> DOI above is reserved and does not yet resolve, the manuscript does not exist,
+> and there is no release. The repository is public, and it is where the research
+> lives: the design, the ledger, the primary documents read so far, and the build
+> scaffold. Nothing in it is a finished book.
 
 ## The question
 
