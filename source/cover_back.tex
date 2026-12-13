@@ -1,0 +1,125 @@
+% =====================================================================
+%  Back cover — The Verifiability Gap
+%  Typeset standalone at the 6 x 9 in trim, full bleed.
+%  Vertical positions are measured in inches from the foot of the page.
+%
+%  The plate under the type is a generated image, not a drawing: a
+%  luminous disc of pale mint light held inside a ring of thin bars,
+%  with one plume of its light escaping through a gap. It is the
+%  counterpart of the front plate — light that is still held, and can
+%  still be closed off — and it sits in the lower half of the page,
+%  below the blurb and clear of it.
+% =====================================================================
+\documentclass{article}
+\usepackage[paperwidth=6in,paperheight=9in,margin=0pt]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{microtype}
+
+\setmainfont[
+  UprightFont={Outfit Regular}, BoldFont={Outfit Bold},
+  ItalicFont={Outfit Regular}, ItalicFeatures={FakeSlant=0.20},
+  BoldItalicFont={Outfit Bold}, BoldItalicFeatures={FakeSlant=0.20},
+  Ligatures={TeX}]{Outfit}
+\setsansfont[
+  UprightFont={Outfit Regular}, BoldFont={Outfit Bold},
+  ItalicFont={Outfit Regular}, ItalicFeatures={FakeSlant=0.20},
+  BoldItalicFont={Outfit Bold}, BoldItalicFeatures={FakeSlant=0.20},
+  Ligatures={TeX}]{Outfit}
+\setmonofont[
+  UprightFont={DejaVu Sans Mono}, BoldFont={DejaVu Sans Mono Bold},
+  Ligatures={TeX}]{DejaVu Sans Mono}
+
+\definecolor{ground}{HTML}{0C1016}
+
+% ---- Standing identity, shared with the book and the front cover --------
+\input{identity.tex}
+\definecolor{ink}{HTML}{E6EBEF}
+\definecolor{inkdim}{HTML}{8B9BA7}
+\definecolor{accent}{HTML}{E0A458}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay]
+  % ---- the plate, full bleed ---------------------------------------------
+  \node[anchor=south west,inner sep=0] at (current page.south west)
+    {\includegraphics[width=\paperwidth,height=\paperheight]{../figures/cover_back_art.jpg}};
+
+  % ---- the legibility scrim ----------------------------------------------
+  %  One gradient over the imprint only. It stops short of the disc,
+  %  which stays the brightest thing on the back.
+  \foreach \i in {0,...,19} {
+    \fill[ground, fill opacity={0.45*(1-\i/20)}]
+      ([yshift={\i*0.05in}]current page.south west)
+      rectangle ([yshift={(\i+1)*0.05in}]current page.south west);
+  }
+
+  % ---- title --------------------------------------------------------------
+  \node[anchor=south west,inner sep=0,text=accent] at ([xshift=0.90in,yshift=8.64in]current page.south west)
+    {\fontsize{7.4}{8.8}\selectfont\sffamily
+     \addfontfeatures{LetterSpace=22}THE VERIFIABILITY GAP};
+
+  \fill[accent] ([xshift=0.90in,yshift=8.44in]current page.south west)
+         rectangle ([xshift=2.88in,yshift=8.465in]current page.south west);
+
+  % ---- the blurb -----------------------------------------------------------
+  \node[anchor=north west,inner sep=0,text=ink,align=justify,
+        text width=4.32in] at ([xshift=0.90in,yshift=8.22in]current page.south west)
+    {\fontsize{8.8}{11.9}\selectfont\sffamily
+     The law has arrived at the moment of release, and it has arrived at
+     the wrong artefact.
+
+     A hosted model can be withdrawn. A regulator that dislikes what a
+     service is doing can sanction the operator, suspend it, close the
+     endpoint, and the capability is gone from every user at once. A released
+     weight cannot be withdrawn at all. The bits are out, and no sanction
+     reaches them.
+
+     So the law reaches forward and gates the publication. The party it gates
+     is not the frontier laboratory, which holds the same capability in a
+     revocable form it can close per user and per jurisdiction. It is the much
+     smaller group that publishes weights, and they are mostly not the
+     frontier laboratories at all.
+
+     This book asks whether the coming global regulation of artificial
+     intelligence will benefit open-weight developers or closed-weight
+     developers, at the expense of the other. It answers that the
+     closed-weight laboratories benefit, because the law must gate what it
+     cannot recall. The asymmetry is structural rather than political, and
+     every instrument surveyed in the book follows it.
+
+     The deeper claim is about verifiability and auditability, and it is
+     careful about its edges. This is not a claim that closed models are
+     unsafe, and it is not a claim that open weights are safe. It is a claim
+     that a safety report nobody outside the provider can check has not been
+     established, and that the coming law verifies the one artefact whose
+     claims can be checked and leaves the other to trust.
+
+     The remedy proposed asks nobody to publish their weights: a cryptographic
+     commitment to the artefact actually served, the evaluation artefacts
+     themselves, the public summary of training content the Union already
+     requires of every provider, the incident record, and an audit right the
+     provider does not control.
+
+     Seven parts, forty-four chapters, and a rule set with citations in it,
+     from which every number in the book is computed twice and compared. For
+     the people who have to sign off on the thing.};
+
+  % ---- credits -------------------------------------------------------------
+  \fill[accent] ([xshift=0.90in,yshift=1.20in]current page.south west)
+         rectangle ([xshift=1.48in,yshift=1.225in]current page.south west);
+
+  \node[anchor=south west,inner sep=0,text=ink] at ([xshift=0.90in,yshift=0.86in]current page.south west)
+    {\fontsize{11.6}{13.4}\selectfont\sffamily\bfseries GERALD ENRIQUE NELSON MC KENZIE};
+
+  \node[anchor=south west,inner sep=0,text=inkdim,align=left] at ([xshift=0.90in,yshift=0.42in]current page.south west)
+    {\fontsize{8.2}{11.0}\selectfont\sffamily
+     \bookImprint\enspace\textperiodcentered\enspace \bookEdition\\
+     \bookLicense\enspace\textperiodcentered\enspace DOI \bookDOI};
+\end{tikzpicture}
+\null
+\end{document}

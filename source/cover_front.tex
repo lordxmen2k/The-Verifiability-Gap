@@ -1,0 +1,105 @@
+% =====================================================================
+%  Front cover — The Verifiability Gap
+%  Typeset standalone at the 6 x 9 in trim, full bleed.
+%  Vertical positions are measured in inches from the foot of the page.
+%
+%  The plate under the type is a generated image, not a drawing: one
+%  coherent beam of pale mint light entering from the left, striking a
+%  single amber point, and opening into a fan of many separate strands
+%  that spread to the right and do not return. The point where the beam
+%  becomes the fan is the moment of publication, and nothing in the
+%  picture can be put back together afterwards.
+%
+%  The beam crosses the middle of the plate, so the type sits above it
+%  and below it, and no lettering falls on the artwork.
+% =====================================================================
+\documentclass{article}
+\usepackage[paperwidth=6in,paperheight=9in,margin=0pt]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{microtype}
+
+\setmainfont[
+  UprightFont={Outfit Regular}, BoldFont={Outfit Bold},
+  ItalicFont={Outfit Regular}, ItalicFeatures={FakeSlant=0.20},
+  BoldItalicFont={Outfit Bold}, BoldItalicFeatures={FakeSlant=0.20},
+  Ligatures={TeX}]{Outfit}
+\setsansfont[
+  UprightFont={Outfit Regular}, BoldFont={Outfit Bold},
+  ItalicFont={Outfit Regular}, ItalicFeatures={FakeSlant=0.20},
+  BoldItalicFont={Outfit Bold}, BoldItalicFeatures={FakeSlant=0.20},
+  Ligatures={TeX}]{Outfit}
+\setmonofont[
+  UprightFont={DejaVu Sans Mono}, BoldFont={DejaVu Sans Mono Bold},
+  Ligatures={TeX}]{DejaVu Sans Mono}
+
+\definecolor{ground}{HTML}{0C1016}
+
+% ---- Standing identity, shared with the book and the back cover --------
+\input{identity.tex}
+\definecolor{ink}{HTML}{E6EBEF}
+\definecolor{inkdim}{HTML}{8B9BA7}
+\definecolor{accent}{HTML}{E0A458}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay]
+  % ---- the plate, full bleed ---------------------------------------------
+  \node[anchor=south west,inner sep=0] at (current page.south west)
+    {\includegraphics[width=\paperwidth,height=\paperheight]{../figures/cover_front_art.jpg}};
+
+  % ---- the legibility scrim ----------------------------------------------
+  %  One gradient over the lower field: opaque at the foot and gone well
+  %  before it reaches the beam, so the grain under the imprint cannot
+  %  pick out the small type. The beam is left alone.
+  \foreach \i in {0,...,35} {
+    \fill[ground, fill opacity={0.50*(1-\i/36)}]
+      ([yshift={\i*0.047222in}]current page.south west)
+      rectangle ([yshift={(\i+1)*0.047222in}]current page.south west);
+  }
+
+  % ---- the eyebrow ---------------------------------------------------------
+  \node[anchor=south west,inner sep=0,text=accent,text width=4.6in,align=left] at ([xshift=0.62in,yshift=8.62in]current page.south west)
+    {\fontsize{7.4}{8.8}\selectfont\sffamily
+     \addfontfeatures{LetterSpace=22}\MakeUppercase{The coming rules, and who they serve}};
+
+  % ---- the title -----------------------------------------------------------
+  \node[anchor=south west,inner sep=0,text=ink] at ([xshift=0.62in,yshift=8.12in]current page.south west)
+    {\fontsize{23}{27}\selectfont\sffamily\bfseries THE VERIFIABILITY GAP};
+
+  \fill[accent] ([xshift=0.62in,yshift=7.72in]current page.south west)
+         rectangle ([xshift=2.60in,yshift=7.735in]current page.south west);
+
+  % ---- the promise ----------------------------------------------------------
+  \node[anchor=south west,inner sep=0,text=ink,text width=3.30in,align=left] at ([xshift=0.62in,yshift=7.30in]current page.south west)
+    {\fontsize{11.4}{14.4}\selectfont\sffamily
+     Open weight, closed weight, and who the coming rules will serve.};
+
+
+  % ---- the caution ----------------------------------------------------------
+  %  Below the beam, in the field the plate leaves empty, where the
+  %  light has already fallen away and the ground is flat.
+  \node[anchor=south west,inner sep=0,text=inkdim,text width=3.35in,align=left] at ([xshift=0.62in,yshift=1.80in]current page.south west)
+    {\fontsize{9.2}{12.2}\selectfont\sffamily\itshape
+     On what the law can gate, and what it can only be told.};
+
+  % ---- credits -------------------------------------------------------------
+  \node[anchor=south west,inner sep=0,text=ink] at ([xshift=0.62in,yshift=1.44in]current page.south west)
+    {\fontsize{12.4}{14.4}\selectfont\sffamily\bfseries GERALD ENRIQUE NELSON MC KENZIE};
+
+  \fill[accent] ([xshift=0.62in,yshift=1.22in]current page.south west)
+         rectangle ([xshift=1.20in,yshift=1.235in]current page.south west);
+
+  \node[anchor=south west,inner sep=0,text=inkdim,text width=3.9in,align=left] at ([xshift=0.62in,yshift=0.55in]current page.south west)
+    {\fontsize{8.4}{11.6}\selectfont\sffamily
+     \bookImprint\\
+     \bookEdition\\
+     Licensed under the \bookLicense\\
+     DOI \bookDOI};
+\end{tikzpicture}
+\null
+\end{document}

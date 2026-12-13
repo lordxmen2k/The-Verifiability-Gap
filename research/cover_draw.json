@@ -1,0 +1,43 @@
+{
+  "seed_material": "The-Verifiability-Gap",
+  "standing_rule": "The cover picture of a title must be about that title. A plate, drawn or generated, may not reuse the geometry of an earlier title in the series: every cover in the series is a different picture of a different subject. The front and the back are two different pictures. The ground is dark enough for light type to read over it, and the artwork carries no lettering of its own.",
+  "draw_order": [
+    "the beam: one coherent band of pale mint light",
+    "the amber point where the beam becomes the fan",
+    "the fan: many fine separate strands, none of them returning",
+    "the barred disc, small and low",
+    "the plume of light escaping the gap in the bars",
+    "baked legibility scrim",
+    "crop marks"
+  ],
+  "redraws": [
+    {
+      "draw": "image-model generation, first attempt at the back plate",
+      "result": "the subject was right but it was too large and too high in the frame: the barred disc ran from 0.91 in to 4.37 in from the foot of the page, which left no room for the back-cover blurb and put the imprint on the artwork",
+      "resolution": "the back plate was generated again with the subject small and low in the frame and the plume reaching only a little way up; the shipped back plate is the second one and the first was not used"
+    }
+  ],
+  "shipped_artwork": {
+    "method": "generated image; the cover typography is set over it in LaTeX, as the plates of the earlier titles were",
+    "front": {
+      "file": "figures/cover_front_art.jpg",
+      "print_size": "6 x 9 in at 300 DPI (1800 x 2700 px)",
+      "source_pixels": "3360 x 5024",
+      "node_id": "473613593649387",
+      "sha256": "59e06fb32b65d1f4bfe313ef55aef3ed93d73a5295939ba8dbd87cc019a269cb",
+      "subject": "one coherent beam of pale mint light entering from the left and striking a single amber point, at which it opens into a fan of many fine separate strands that spread to the right and do not return",
+      "prompt": "Cover artwork for a technical monograph titled \"The Verifiability Gap\". Across the middle of a deep indigo-black ground runs one horizontal band of pale mint-white light. It enters from the left as a single tight, coherent beam, and at one point along the plate it opens into a wide fan of many fine separate strands, each slightly diverged from the others and none of them returning or rejoining, spreading across the rest of the plate and thinning away to nothing toward the right edge. At the exact point where the beam becomes the fan there is one small warm amber point of light. Flat orthographic graphic composition, vertical poster format, fine grain in the black, soft halo around the light. The upper quarter and the lower fifth of the frame are empty black so a publisher can set a title and an imprint over them; the artwork itself carries no lettering of its own. Print-like, high contrast, minimal, dark, with a single restrained amber accent.",
+      "note": "the point where the beam becomes the fan is the moment of publication; the type sits above the beam and below it, and nothing falls on the artwork"
+    },
+    "back": {
+      "file": "figures/cover_back_art.jpg",
+      "print_size": "6 x 9 in at 300 DPI (1800 x 2700 px)",
+      "source_pixels": "3360 x 5024",
+      "node_id": "473615052435822",
+      "sha256": "81edb044991f29719e0b93d3abd1cb38693e0cd457759cf1561d7f567eff37eb",
+      "subject": "a small luminous disc held behind a ring of thin vertical bars, low in the frame, with one plume of its light escaping through a gap and rising into the black",
+      "prompt": "Cover artwork for a technical monograph, the companion to a front cover showing a coherent beam of light opening into an irreversible fan. Here the subject is the light that is still held, and it is SMALL and LOW in the frame. In the bottom sixth of the picture sits a small luminous disc of pale mint-white light, no wider than about one fifth of the frame, enclosed in a ring of thin dark vertical bars like a specimen behind a cage. The bars cross the disc and dim it, and one narrow gap in the ring lets a thin plume of the disc's light escape upward, rising and dissipating faintly into the black, reaching only a little way up the frame. Everything above the bottom sixth of the picture is empty flat black. Flat orthographic graphic composition, vertical poster format, deep indigo-black ground, fine grain, soft halo. Print-like, high contrast, minimal, dark, with a single restrained amber accent, and carrying no lettering of its own.",
+      "note": "the disc is the counterpart of the front plate: light that is still held and can still be closed off. It sits in the lower half, below the blurb, and the imprint runs under it"
+    }
+  }
+}
