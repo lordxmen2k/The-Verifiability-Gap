@@ -1,0 +1,93 @@
+\chapter{The access ladder as a drafting instrument, and the code that computes it}
+\label{ch:42}
+
+This chapter describes a measurement, not a machine. The subject is a register of duties: one row for each obligation that any instrument in the record imposes, with the citation and locator of the instrument it came from, so that every number the measurement produces can be walked back to a statute. The purpose of the register is that a drafter should be able to check the register the way a reader checks an arithmetic: line by line, back to the source.
+
+\section{The rule set}
+
+A row of the rule set carries eleven fields and no others. The jurisdiction. The instrument, by the name it has in the record. The locator, which identifies the document the row was read from. The article or section within that document. The kind of instrument, which distinguishes binding statute from delegated or implementing act, from treaty, from voluntary code, from policy statement. The moment at which the control is exercised, which is one of release, service, post, or none. The subject, which is the publisher of weights, the provider\idx{Provider} of a service, or both. The layer, which is one of the six access layers. The level of control. The scope, which says whether the duty binds every provider, only a frontier-scale provider, or only a non-frontier one. And the addressee\idx{Addressee}, which says whether the duty runs to the public, to an authority, or to nobody in particular.
+
+Three further fields record standing rather than substance. Whether the instrument is in force, proposed, announced or withdrawn. What the row holds, in prose. And the qualification that travels with the row where the primary document could not be read, which is printed wherever the row is printed. A row whose document refused this network carries its caveat with it, and the caveat is not a footnote.
+
+Two rules govern the arithmetic. Where an instrument contains both a duty and an exception to it, the two are entered as one family, and an exception that applies to a publisher removes the whole family from that publisher's stack: the duty is not scored for that publisher because the instrument says it does not apply. And a withdrawn rule is never scored, but it is never silently dropped either. It is shown as withdrawn, so that a revocation cannot disappear from the record without leaving a trace.
+
+\section{The six layers and the six-tuple}
+
+The layers are the six ways the public can obtain something from a model: weights, compute, service, information, derivatives, and research. Each layer is scored from 0 to 5. At 0 the law does not touch the layer. At 1 a voluntary framework or a code of conduct binds nobody. At 2 a duty produces an artefact that is published. At 3 a duty produces an artefact available only on request, or the layer is gated. At 4 access requires a licence, a permit or a registration. At 5 the activity is prohibited. A layer's score is the highest control that any applicable rule exercises over it.
+
+The result is a six-tuple, and the discipline of the method is that a jurisdiction is reported as a six-tuple and never as a total. The layers are not commensurable. A regime that removes the weights layer entirely while leaving the service layer untouched has not removed the capability from the public; it has moved it. A single number would hide the one thing a reader of a survey needs to see, which is the layer in which access was removed. The tuple preserves the partial order, and it is the partial order that carries the argument. The case for refusing a total is in Chapter~\ref{ch:05}, and the layer gap that the tuple computes is in Chapter~\ref{ch:26}.
+
+\section{The duty stack}
+
+The stack is the set of obligations that attach to one provider under one regime, taken with the moment and the addressee of each. The moment matters because the law concentrates at publication: a regime whose control is mostly exercised at the release moment is a regime that reaches forward and gates, and a regime whose control is exercised afterwards is a regime that supervises a revocable artefact. The share of a regime's control that falls at the publication moment is worth computing, and it is high where the regime gates. For the Union's frontier publisher it is nineteen of twenty-one units of control, or ninety per cent of the burden, and for the hosted provider\idx{Hosted endpoint} of the same capability sixteen of eighteen.
+
+The addressee is the field this book turns on, and it is the one the law's own text records. A duty addressed to the public produces an artefact anybody may check. A duty addressed to an authority produces an artefact that the public cannot check, because the public does not have it and has no right to it. The information layer\idx{Information layer} of the AI Act is a mixture of the two: the training-content summary of Article 53(1)(d) is addressed to the public, the technical documentation of points (a) and (b) is addressed to the AI Office and the national competent authorities on request, and the serious-incident information of Article 55(1)(c) is addressed to the AI Office.
+
+\section{The irreversibility coefficient}
+
+The coefficient is the simplest number in the measurement and the one the physics of distribution demands. It is 0 for a hosted endpoint, because a hosted capability can be withdrawn from every user at once; 0.5 for a provider that does both; and 1 for a publisher of weights, because a released weight cannot be withdrawn. It is a property of the artefact and not of the policy, which is why it is recorded separately from the control scores: it does not say what the law does, it says what the law could have done afterwards if it had wished to.
+
+\section{The openness score, and three tests that do not agree}
+
+Openness is scored against three tests that do not agree, and the disagreement is the finding rather than a nuisance. The Open Source AI Definition\idx{Open Source AI Definition} 1.0 asks for four freedoms, use, study, modify, share, and for the required elements of data information, code and parameters. The Model Openness Framework\idx{Model Openness Framework} counts ``17 components in three classes'', of which the classes are ordered so that ``Class III being the least complete and Class I being the most complete''. The Union's own test, in Article 53(2), asks for a licence permitting access, usage, modification and distribution, together with the parameters, the architecture information and the usage information made publicly available.
+
+A release of weights under such a licence satisfies the law's test. It fails the definition, because it has no data information and no code. The framework places it in no class at all, because the components of its least complete class are only partly present. A full release satisfies all three and is placed in Class I. The disagreement is structural: the carve-out of the law admits a release that the definition does not admit, and the difference between the two is exactly the material that would let a third party check the claims attached to the release. And the exception is voided for a model with systemic risk\idx{Systemic risk}, so for the frontier case the law's admission of the release does not exempt its publisher.
+
+\section{What the arithmetic says}
+
+For the Union, a frontier publisher of weights scores the six-tuple\idx{Six-tuple} (3, 2, 3, 3, 0, 0): the weights layer\idx{Weights layer} gated or available on request, the compute layer\idx{Compute layer} carrying a published duty, the service layer\idx{Service layer} gated, the information layer gated or on request, and the derivatives and research layers untouched. A hosted provider of the same capability scores (0, 2, 3, 3, 0, 0). The difference is in the first coordinate, and it is the whole asymmetry in one number.
+
+The verifiability gap\idx{Verifiability gap} is the share of a regime's addressed duties that run to an authority rather than to the public:
+
+\[
+  \mathrm{gap}(J) = \frac{ C_A(J) }{ C_A(J) + C_P(J) } ,
+\]
+
+where $C_A$ is the total control of the duties addressed to an authority and $C_P$ the total of those addressed to the public. For the Union the figure is 0.73: of the control the law exercises over the duties whose addressee is named, roughly three quarters runs to the regulator. New York and California, whose duties on frontier developers are reported to the State, score 1.00. China scores 0.25, and the figure comes almost entirely from the labelling measures of 2025, which are addressed to the public; the training-data explanation of Article 19 runs the other way, on supervision, to the authority. The United States federal layer scores 0.00, because it has no statute to address anything to. A score of 0.00 has two meanings and the method must keep them apart: every addressed duty runs to the public, or there are no addressed duties to divide. South Korea, the United Kingdom and the multilateral layer sit in the second case, where the duties they impose are addressed to nobody in particular.
+
+The incidence\idx{Incidence} is the ratio of the control a regime exercises over a publisher of weights to the control it exercises over a hosted provider of the same capability:
+
+\[
+  \mathrm{inc}(J) = \frac{ C_{\mathrm{weights}}(J) }{ C_{\mathrm{api}}(J) } .
+\]
+
+For the Union the figure is 1.17: the publisher of a weight bears seventeen per cent more control than the provider of the same capability as a service. That ratio is modest beside the impression the Chapter V stack creates, and it is modest precisely because the Union's exceptions relieve the small publisher of the documentation duties while the classification test restores them at the top end.
+
+\begin{table}[H]
+\centering
+\caption{The Union's six-tuple for a frontier publisher of weights and for a hosted provider of the same capability.}
+\label{tab:eu_six_tuple}
+\begin{tabularx}{\textwidth}{@{}>{\RaggedRight\arraybackslash\hyphenpenalty=10000}p{1.35in} >{\RaggedRight\arraybackslash\hyphenpenalty=10000}p{1.3in} >{\RaggedRight\arraybackslash\hyphenpenalty=10000}p{1.3in}@{}}
+\toprule
+Layer & Publisher of weights & Hosted provider \\
+\midrule
+Weights & 3, gated or on request & 0, untouched \\
+Compute & 2, published duty & 2, published duty \\
+Service & 3, gated or on request & 3, gated or on request \\
+Information & 3, gated or on request & 3, gated or on request \\
+Derivatives & 0, untouched & 0, untouched \\
+Research & 0, untouched & 0, untouched \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+One counter-case belongs here, because it is the only instrument in the record that reverses the pattern. Counted as if enacted, the SAFE AI Act\idx{SAFE AI Act} discussion draft would raise the federal incidence to 9.00, because it reaches the release of weights and a hosted provider is not reached by the same instrument at the same intensity. Its Section 703, entitled ``Release of model weights pending remediation'', makes the instrument choice explicit: the thing that gets gated is the release of the weights. Its Section 205(g) requires the rules to address ``the release of the model weights of a frontier model'', and its Section 4(b)(2) says of itself that continuing coverage does not require a developer to recall weights it cannot reasonably retrieve from a person outside its control. That document refuses this network, and its text is read through the search index of that exact document, so the qualification travels with every row drawn from it.
+
+\section{The only question worth asking of a draft law}
+
+The measurement exists to answer one question about any instrument, proposed or enacted: what does the public still hold after this law? A draft that adds a duty and leaves the public holding nothing in the weights layer has not reduced risk; it has moved it, and moved it to whoever serves the service. A draft that adds a duty whose artefacts are addressed to an authority has left the public holding an account rather than a check. The access ladder and the register of rules answer the question in a form a legislature can read: six coordinates, a stack, a coefficient, and a number for each.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_pipeline.pdf}
+\caption{The reference implementation end to end.}
+\label{fig:pipeline}
+\end{figure}
+
+\begin{keytakeaways}
+\item The rule set is a register of duties in which every row carries the citation and the locator of the instrument it was read from, so that any number can be walked back to a statute.
+\item The six-tuple is reported and never collapsed into a total, because the layers are not commensurable and a single number hides the layer in which access was removed.
+\item The irreversibility coefficient is 0 for a hosted endpoint, 0.5 for a provider that does both, and 1 for a publisher of weights. It is a property of the artefact, not of the policy.
+\item The Union's verifiability gap is 0.73 and its incidence 1.17; New York and California score a gap of 1.00; China scores 0.25; the United States federal layer scores 0.00 for want of a statute.
+\item The three openness tests disagree, and the carve-out of the law admits a release the definition does not, which is the difference between an account and a check.
+\end{keytakeaways}

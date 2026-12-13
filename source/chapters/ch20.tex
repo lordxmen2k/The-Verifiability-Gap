@@ -1,0 +1,133 @@
+\part{The World Survey}
+
+\chapter{The survey method, and what it cannot see}
+\label{ch:20}
+
+This part surveys the instruments. A survey is a measurement, and a measurement is worth exactly as much as the account it gives of its own limits. This chapter states the scale, the layers, the jurisdiction set and the scoring rules, and then names every row of the source record whose primary document could not be read.
+
+\section{What the survey measures}
+
+For each jurisdiction the survey answers three questions. How binding is the regime, on an ordered scale of six levels, the degree. How much access does the regime remove from the public, layer by layer in six numbers, the six-tuple\idx{Six-tuple}. And what does the regime do to the two kinds of publisher it can distinguish, answered by a ratio: the incidence\idx{Incidence}, the control a regime exercises over the publisher of an open weight\idx{Open-weight release} divided by the control it exercises over the provider\idx{Provider} of a hosted model of the same capability.
+
+Three derived quantities complete the instrument. The verifiability gap\idx{Verifiability gap} is the share of a regime's addressed duties that run to an authority rather than to the public; a value near one means the law speaks to the regulator and not to the people, so the claims the regime rests on are trust rather than inspection. The irreversibility coefficient is the share of a capability that survives a regulator's action: zero for a hosted endpoint\idx{Hosted endpoint}, which can be withdrawn from every user at once, and one for a released weight, which cannot. The gate index\idx{Gate index} is the share of a regime's control exercised at publication rather than after it.
+
+None of these is a score of ambition. Each measures what a regime can do to a party that does not comply, and what a third party can check afterwards. The distinction matters because the survey's central comparison is between regimes that regulate models and regimes that regulate applications. The first reaches the publisher of a weight; the second reaches whoever serves the service, and the service is where the frontier laboratories are.
+
+\section{The degree scale}
+
+The degree scale runs from 0 to 5, and at each level it names the kind of instrument that produces it. Level 0 is no AI-specific instrument. Level 1 is a non-binding strategy or framework. Level 2 is binding duties inside existing law. Level 3 is a binding statute with obligations. Level 4 is a binding statute with enforcement powers and thresholds. Level 5 is a binding statute reaching model release itself.
+
+\begin{table}[H]
+\centering
+\caption{The degree scale, with the instrument named at each level.}
+\label{tab:degree_scale}
+\begin{tabularx}{\textwidth}{@{}l P{3.2in}@{}}
+\toprule
+Level & Instrument \\
+\midrule
+0 & no AI-specific instrument \\
+1 & non-binding strategy or framework \\
+2 & binding duties inside existing law \\
+3 & binding statute with obligations \\
+4 & binding statute with enforcement powers and thresholds \\
+5 & binding statute reaching model release itself \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The scale measures capacity rather than ambition. A code of conduct may constrain its signatories harder in practice than a statute with no enforcement constrains anyone; but a code binds by consent and a statute binds by the state's power to sanction, and it is the second that a law applies to a party that refuses. A strategy binds nobody at all.
+
+The survey set contains nineteen jurisdictions, and the distribution of the degrees is itself a finding. One sits at 5, the European Union. Three sit at 2: the Council of Europe\idx{Council of Europe}, the federal layer of the United States, and India. Seven sit at 3: the five United States states, South Korea and China. Eight sit at 1: the United Kingdom, Switzerland, Japan, Hong Kong, Taiwan, Brazil, Israel and the United Arab Emirates.
+
+\section{The six layers and the control scale}
+
+The six layers are weights, compute, service, information, derivatives and research. They are not an inventory of a model's components but six different questions a law can ask: may the parameters be obtained, the training hardware, the model as a service, the information about the model and its training, a modified and redistributed derivative, and the study of the model?
+
+Each layer is scored from 0 to 5. A 0 means the law does not touch the layer, so access is unrestricted. A 1 means a voluntary framework or code of conduct, which binds nobody who does not sign. A 2 means the layer is conditioned by a duty that produces a published artefact. A 3 means the layer is gated: a duty produces an artefact available only on request, or access itself is gated. A 4 means access requires a licence or a registration. A 5 means the activity is prohibited.
+
+A layer's score is the highest control any applicable rule exercises over that layer, and not the sum of the controls: many mild duties do not out-score one severe duty, because what a layer feels is the worst of them. A jurisdiction is reported as a six-tuple and never as a total, because the layers are not commensurable and a collapsed number hides the layer in which access was removed.
+
+One result can be stated here, because it is a result of the whole set and not of any single instrument: at the frontier profile, exactly one of the nineteen jurisdictions scores above zero in the weights layer\idx{Weights layer}.
+
+\section{The jurisdiction set and the scoring rules}
+
+\begin{table}[H]
+\centering
+\caption{The nineteen jurisdictions of the survey, with the group each belongs to and its degree.}
+\label{tab:jurisdiction_set}
+\begin{tabularx}{\textwidth}{@{}l P{2.1in} P{0.7in}@{}}
+\toprule
+Jurisdiction & Group & Degree \\
+\midrule
+The European Union & European Union & 5 \\
+United Kingdom & United Kingdom & 1 \\
+Switzerland & Europe & 1 \\
+Council of Europe & Multilateral & 2 \\
+United States, federal & United States, federal & 2 \\
+New York & United States, states & 3 \\
+California & United States, states & 3 \\
+Texas & United States, states & 3 \\
+Colorado & United States, states & 3 \\
+Illinois & United States, states & 3 \\
+South Korea & Asia and the Pacific & 3 \\
+China & Asia and the Pacific & 3 \\
+Japan & Asia and the Pacific & 1 \\
+India & Asia and the Pacific & 2 \\
+Hong Kong & Asia and the Pacific & 1 \\
+Taiwan & Asia and the Pacific & 1 \\
+Israel & Asia and the Pacific & 1 \\
+Brazil & The Americas & 1 \\
+United Arab Emirates & The Gulf & 1 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Five rules govern the scoring, and each exists because a survey of law without it produces numbers that cannot be walked back to a statute.
+
+The first is scope. A rule binds a publisher only if the model falls within the rule's scope: every model, every model above a stated capability threshold, or every model below one. The Union's classification test is the case in point: a model below the threshold is not classified however it was licensed, and the duties that reach a publisher of open weights are the duties that attach once it is.
+
+The second is the duty family. Two entries carrying the same duty in the same instrument are one duty, and where the instrument's own exception applies to the publisher in question, the family contributes no control at all. This is how the Union's open-source exception is handled: the relief is the absence of the duty, and the absence is what is scored.
+
+The third is status. An instrument that has been withdrawn is not counted and is reported as withdrawn; an instrument that is proposed is mentioned, with the sections that may be cited, and is not scored. The alternative is to describe a regime that is not in force.
+
+The fourth is address. Every rule carries the addressee\idx{Addressee} of its duty, which is the public, an authority or neither, and the moment at which the control is exercised, which is publication, the operation of the service, after release, or never. The addressee is the field on which the verifiability gap is computed, and it separates a duty a reader can check from a duty a reader can only believe.
+
+The fifth is the instrument rather than the summary of it. A jurisdiction is scored on what its instruments say, not on what a summary says about them. The rule has already changed two answers in this book. The enrolled Texas statute is a use-and-deployment statute with a testing programme and a council, and it contains neither the word frontier nor a threshold in floating point operations, although secondary accounts describe frontier-developer duties in it. And the only instrument in the survey that ever gated model weights, the United States export control discussed in Chapter~\ref{ch:23}, has been withdrawn.
+
+\section{Nine rows the survey cannot read}
+
+Nine rows of the source record could not be read from the primary document. They are named because a survey that silently drops what it could not read is a survey with an unknown error term.
+
+The first is the penalty schedule, the thresholds and the effective dates of the SAFE AI Act\idx{SAFE AI Act} discussion draft, whose document refuses this network; four of its sections may be cited, and only from the search index of that document, with the qualification attached wherever they are quoted, and nothing about the numbers is asserted here. The second is the text of Blaze\idx{Blaze}'s 1994 paper on the failure of the escrowed encryption standard, whose identifier, DOI 10.1145/191177.191193, is verified against the publisher's registration record while the publisher refused the text. The third is the enrolled text of the New York RAISE Act\idx{RAISE Act}, of which only the fact and the date of the announcement are verified. The fourth is the text of the Japan AI Promotion Act, whose status is verified and whose content is not. The fifth is Singapore's Model AI Governance Framework. The sixth is the text of the Taiwan Artificial Intelligence Basic Act, which is on the statute's books. The seventh is the text of the UAE Charter for the Development and Use AI, of which only the fact of issuance is verified. The eighth is Articles 24 and 29 of the Korean Enforcement Decree\idx{Enforcement Decree, Korea}, whose thresholds are to verify and are not printed. The ninth is a RAND study of model-weight security, whose identifier this book does not print because the document could not be fetched.
+
+Three of the nine bear on regimes that would otherwise change the survey's picture: the draft's numbers would fix the threshold at which a federal gate on weights applied, the New York text the duties a hosted provider faces in one state, and the RAND study the case for securing released weights.
+
+\section{Four jurisdictions on the secondary record}
+
+Four jurisdictions in the survey set are carried on the secondary record rather than on an instrument this book could read. New York's entry rests on the announcement of its bill of 19 December 2025, its enrolled text having refused this network, so the score is the announced provisions and the qualification travels with it. Japan's rests on the status of its statute alone: the promotion law is in force and its text has not been read. Taiwan's rests on the bare fact that a statute is on the books. The United Arab Emirates' rests on the bare fact of a charter issued on 10 June 2024.
+
+A fifth jurisdiction stands outside the set for a stronger reason. Singapore's Model AI Governance Framework refused this network as well, and because nothing about it could be read, Singapore enters this book as a gap rather than as a score: it has no degree and no six-tuple, because both are statements about what an instrument says.
+
+The consequence is a limit on what the survey can settle. Four of the nineteen entries are statements about the existence of an instrument rather than about its content, and a fifth is not an entry at all.
+
+\section{What the method cannot see}
+
+Three limits remain, and none of them is a limit of documents. First, the survey is a snapshot: every figure is stated as of 13 December 2026, and the Union's classification threshold, the American interim final rule and the instruments under amendment are things that move. Second, the survey scores instruments and not their enforcement: a statute in force that has never been applied is scored as a statute. Third, it is silent about parties a regime does not reach.
+
+What the survey can do is arithmetic on the instruments as they stand: the degree, the six-tuple, the incidence, the gap, the gate index, and the layer in which access was removed. The next three chapters do that arithmetic for the Union, for the United Kingdom, Switzerland and the multilateral layer, and for the United States federal layer.
+
+\begin{keytakeaways}
+
+\item Each jurisdiction gets a degree on an ordered scale of six, from no AI-specific instrument at 0 to a binding statute reaching model release itself at 5, and a six-tuple over the six layers, each scored from 0 to 5.
+
+\item A layer's score is the highest control any applicable rule exercises over that layer, and a jurisdiction is never reported as a total, because a total hides the layer in which access was removed.
+
+\item Five scoring rules govern the set: scope, duty families with their relief, status, addressee and moment, and the rule that a jurisdiction is scored on what its instruments say, not on a summary of them.
+
+\item Nine rows could not be read from the primary document: the SAFE AI Act draft's numbers, Blaze's text at the publisher, the New York enrolled text, Japan's text, Singapore's framework, Taiwan's text, the UAE charter, Articles 24 and 29 of the Korean Enforcement Decree, and a RAND study of model-weight security.
+
+\item Four jurisdictions in the set, New York, Japan, Taiwan and the United Arab Emirates, are carried on the secondary record; Singapore is absent from the set because nothing about it could be read.
+
+\item At the frontier profile, exactly one of the nineteen jurisdictions scores above zero in the weights layer.
+
+\end{keytakeaways}

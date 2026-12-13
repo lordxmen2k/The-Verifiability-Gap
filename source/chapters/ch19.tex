@@ -1,0 +1,85 @@
+\chapter{What none of the instruments says}
+
+\label{ch:19}
+
+\section{Collecting the absences}
+
+This part has read seven instruments: the classification test and the open-source exception of the AI Act, the Article 55 stack, the Code of Practice and the Digital Omnibus\idx{Digital Omnibus}, the federal executive order and action plan, the revocation of the model-weights controls, the state layer of New York, California, Texas, Colorado and Illinois, the four sections of the SAFE AI Act\idx{SAFE AI Act} draft that could be read, and the compelled-access statute of the United States. Read one after another, they are specific about what they require. This chapter collects what they do not require, because the shape of their requirements is what produces the absences.
+
+The absences are four, and they are absences of duties owed to anybody outside the provider\idx{Provider}.
+
+\section{First: nothing requires a provider to show that the artefact served is the artefact evaluated}
+
+The AI Act is the most demanding instrument in the survey and it still does not say this. Article 55(1)(a) requires the provider of a model with systemic risk\idx{Systemic risk} to perform model evaluation in accordance with standardised protocols and tools reflecting the state of the art, and to conduct and document adversarial testing. Article 53(1)(a) requires the technical documentation, which includes the results of the evaluation, to be drawn up and kept up to date and provided upon request to the AI Office and the national competent authorities. Article 91 gives the AI Office power to request documentation and information, and Article 92 gives it power to conduct evaluations.
+
+Every one of these is a duty owed to an authority and a power held by an authority. The evaluation describes a model. Nothing in the Act requires the provider to serve that model afterwards, to serve it only, or to show any third party that what it serves at any later moment is what it evaluated.
+
+There is one further feature of this absence that belongs here rather than later. For the authority, the absence is not an absence. Article 92 gives the AI Office the power to conduct evaluations, and an evaluation of a hosted model is an evaluation of the model the authority can see being served, and the served artefact can be compared with the documentation the provider produced for it. The Act therefore gives a supervisor a way of checking a closed provider that it does not give a reader, and it gives that supervisor the way and not the reader. The check is available; it is not available to the public.
+
+The same is true of the other instruments. Section 205(g) and Section 703 of the SAFE AI Act draft address the release of weights and do not address the artefact a hosted provider\idx{Hosted endpoint} serves. New York's announcement describes a safety framework and a seventy-two-hour incident report running to the State; California's describes a consortium and a critical-incident mechanism; Colorado's runs to the Attorney General; and Texas's disclosure duty runs to the consumer, and requires a governmental agency to tell the people it serves that they are talking to a machine.
+
+The documents that could be read in this Part are addressed to the authorities of the Union, to the officers of a State, or to the consumer. Not one of them is addressed to the researcher, the downstream developer, the competitor or the journalist who would want to check for himself what a provider has done.
+
+The federal layer of the United States contributes nothing to these absences except one compulsion power. The executive order and the action plan create no duty in either direction: they are a statement of policy and a set of recommended policy actions. The CLOUD Act is a power of the United States to compel the holder of a service to produce what it holds, and it is not a duty of disclosure to the public. The intermediate final rule of 19 November 2026 removed a control on the transfer of weights and put a licence requirement in its place. Read together, the federal instruments of this book regulate the hardware and the export of compute, and leave the model itself to the provider.
+
+\section{Second: nothing requires the evaluation artefacts themselves}
+
+The evaluation report is the most consequential document in a provider's file. It is the document that says what was tested, against what, and with what result, and every safety claim the provider makes about a model is a summary of it. No instrument in this survey requires that document to leave the provider's building.
+
+What is meant by the evaluation artefacts is worth spelling out, because the phrase covers three different documents. It covers the evaluation report itself, with the results of the adversarial testing that Article 55(1)(a) requires. It covers the serious-incident record that Article 55(1)(c) requires a provider to keep and report, and the corrective measures reported with it. And it covers the technical documentation of Article 53(1)(a), which contains the results of the evaluation and which is the document the AI Office asks for. All three are held by the provider. Some providers publish some of them, in whole or in part, on their own websites, as a matter of practice and not of law; a practice is not a duty, and a duty addressed to the regulator is not a duty addressed to the reader.
+
+In the Union it goes to the AI Office on request, and Article 78 keeps it confidential. The Code of Practice adds a duty to keep it: the documented information is to be controlled for quality and integrity and retained as evidence of compliance, and earlier versions are to be kept for a period ending ten years after the model has been placed on the market. Ten years of retention is not publication. What is published, under Article 53(1)(d), is a sufficiently detailed summary of the content used for training, on a template supplied by the AI Office, and that is a different document about a different subject. In China, Article 19 of the Interim Measures requires the provider of a generative AI service, on supervision, to explain the source, scale, type and annotation rules\idx{Annotation rules} of the training data and the mechanism of the algorithm, and to give technical and data support. The Chinese labelling measures add labels that must survive download, copy and export. Both are duties owed on supervision, to the regulator. In the American states, the incident reports go to the State and the frameworks are published by the developers themselves, on their own terms.
+
+\section{Third: the training-data summary, and the exception to the absence}
+
+This is the one absence in the list that has to be stated with a qualification, because the Union has already gone some of the way. Article 53(1)(d) requires every provider of a general-purpose AI model\idx{General-purpose AI model}, whether it released weights under an open-source licence or serves a hosted model, to draw up and make publicly available a sufficiently detailed summary of the content used for training, on a template provided by the AI Office. China requires an explanation of the training data on supervision. And the disclosure regimes in the states do not touch the subject.
+
+What no instrument in the survey requires is a training-data record that anybody outside the provider could check. The Union's summary is a document the provider writes about its own data, published on a form, with no attestation, no provenance\idx{Provenance} record and no test that a third party could apply to it. The Chinese duty is stronger in substance and narrower in audience, because it is owed to the supervisor rather than to the public, and it is owed by the providers of services rather than by the publishers of weights. Outside the Union and China, the survey finds no instrument of this kind at all. The claim this chapter makes is the narrow one the evidence supports: the duty exists, it is cheap, it has a working cryptographic form in the literature on verifiable computation, and it is not required of the providers the law exempts.
+
+The absence is not a prohibition. Nothing in this survey stops a provider from publishing its evaluation, from inviting an auditor it does not appoint, or from committing to the artefact it serves. A provider that did all three would be doing more than any law in this survey requires of it, at its own cost and with no legal safe harbour to point to.
+
+\section{Fourth: no audit right that survives the provider's choice of auditor}
+
+Nothing in this survey gives an auditor a standing that the provider cannot remove. The Union's conformity-assessment machinery, with its notified bodies, certificates and declarations, operates on high-risk AI systems and not on general-purpose AI models. For a model provider, the routes to compliance are a code of practice, a harmonised standard, or alternative adequate means of compliance assessed by the Commission, and in the third of those the assessment is the Commission's. The Commission publishes its assessment of the adequacy of the codes of practice; it does not publish the provider's evaluation. In the states, the frameworks are written and published by the developers, the incidents are reported to the State, and Colorado gives a developer an affirmative defence for complying with a risk-management framework that the Attorney General has designated.
+
+There is therefore no party in any of these instruments whose right to audit survives the audited party's choice of auditor, and no published record of any audit that a reader could inspect.
+
+\section{The matrix}
+
+The six access layers of this book are the rows on which the instruments are scored: weights, compute, service, information, derivatives and research. The figure below is the survey's rule set computed as a heat map, with each jurisdiction on the vertical axis and each layer on the horizontal axis, and each cell carrying the strongest control that any applicable rule exercises over that layer, on the scale from 0, untouched, to 5, prohibited.
+
+\begin{figure}[H]
+
+\centering
+
+\includegraphics[width=\textwidth]{../figures/fig_duty_matrix.pdf}
+
+\caption{Control over each of the six access layers, by jurisdiction, for a frontier publisher of open weights, as a heat map computed from the rule set. The six layers of public access run across the horizontal axis and the jurisdictions of the survey down the vertical axis, and each cell carries the strongest control any applicable rule exercises over that layer, on the scale from 0, untouched, to 5, prohibited. The European Union is the only jurisdiction in the matrix with a control recorded in the weights layer.}
+
+\label{fig:duty_matrix}
+
+\end{figure}
+
+The shape of the matrix is the shape of the absence. Control accumulates in the layers a regulator can supervise: the service layer\idx{Service layer}, the information layer\idx{Information layer}, the compute layer\idx{Compute layer}. The one jurisdiction with a control in the weights layer\idx{Weights layer} is the one jurisdiction whose classification test reaches the release, and the control it records is not a prohibition but a gate. Everywhere else, the weights layer is untouched.
+
+\section{What this chapter has established}
+
+The instruments in this Part are not silent about safety, about capability, or about the possibility of misuse. They are specific about a great many things: when a model is classified, what a provider must document, what must be published, what must be reported, to whom, and within what period. What they do not do is require a provider to let anybody outside check what it has done, or to produce the evidence of what it has done, or to accept an auditor it does not choose. Four duties are missing from a body of law that is otherwise crowded with duties.
+
+That collection is the gap in the title of this book, and it is where the demand comes from. The demand is not a duty to publish weights. It is a duty to make a checkable claim checkable: a commitment to the artefact served, the evaluation artefacts published, the incident record published, the training-content summary made checkable, and an audit right\idx{Audit right} that the provider cannot revoke. Those five elements are set out in Part VII, and the instruments read in this Part are the record of their absence.
+
+\begin{keytakeaways}
+
+\item No instrument in this survey requires a provider to let a third party check that the artefact it serves is the artefact that was evaluated.
+
+\item No instrument in this survey requires the evaluation artefacts themselves. In the Union they go to the AI Office on request, under confidentiality, and are retained for ten years rather than published.
+
+\item The Union requires a public training-content summary of every general-purpose AI model, open or closed, and China requires a training-data explanation on supervision. No instrument requires a training-data record that anyone outside the provider could check.
+
+\item No instrument creates an audit right that survives the provider's choice of auditor, and no audit record in this survey is published.
+
+\item The duty matrix of the survey puts control in the layers a regulator can supervise, and records one jurisdiction with a control in the weights layer.
+
+\item The absence of these four duties, in a body of law otherwise crowded with duties, is the gap this book is about.
+
+\end{keytakeaways}

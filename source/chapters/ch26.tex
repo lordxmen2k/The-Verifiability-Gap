@@ -1,0 +1,84 @@
+\chapter{The volume of instruments, and the layer gap}
+\label{ch:26}
+
+The survey's finding is a measurement, and the most quoted number in the literature on AI regulation is not one of it. The AI Index series counts the AI-related bills passed into law: ``Between 2016 and 2025, the United States passed the most AI-related bills, 25 in total, followed by South Korea with 17. Japan, France, and Italy were also relatively active, with each passing 9 to 10 laws.'' That is the largest count in the world, and it is attached to the country whose federal layer is a policy statement, whose state layer does not touch a weight at all, and whose one federal instrument that ever gated a release has been withdrawn. The count is a record of legislative activity. The survey is a record of reach. This chapter sets the two side by side and reports what the comparison shows.
+
+\section{The count is not the degree}
+
+The degree scale runs from 0 to 5, and at each level it names the instrument that produces it: no AI-specific instrument; a non-binding strategy or framework; binding duties inside existing law; a binding statute with obligations; a binding statute with enforcement powers and thresholds; a binding statute reaching model release itself. A count of bills answers a different question. It records how many instruments a legislature passed in a decade, and it cannot tell a statute that requires a disclosure form from a statute that gates the release of a frontier model. Both are one bill, and the second is a different kind of object from the first.
+
+The largest count and the weakest reach in the survey belong to the same country. The series says of the United States that ``federal policy shifted toward deregulation even as state legislatures passed a record number of AI-related bills'', and Chapter~\ref{ch:24} read the two directions: a federal layer at degree 2, carrying the framework of Executive Order 14365 of 11 December 2025 and the encouragement of Pillar I of the AI Action Plan of July 2025, and a state layer at degree 3 with five statutes that all act after release. The federal instrument that would have changed the picture never took effect. The only rule in the survey that ever gated model weights was the export control published at 90 FR 4544, and it was revoked by the interim final rule at 91 FR 74970, effective 19 November 2026, which records that ``This IFR revokes the controls on model weights published in the AI Diffusion Rule.'' The country with the most AI-related bills in the world had, on 13 December 2026, no instrument in force in its federal layer that gates a release, and none in its states either.
+
+Two of the countries in the count are not in the survey's jurisdiction set at all. France and Italy appear in the series with nine or ten laws each, and this chapter asserts no degree for either, because the survey did not read their instruments, and a degree is a statement about what an instrument says. The figure should be read with the degree map beside it: a bar of 25 and a bar of 9 are counts of instruments passed into law, neither bar carries a number, and the map shows what those instruments are. South Korea is the case in which the two numbers agree: seventeen bills, a statute in force from 22 January 2026, and a degree of 3 with an Enforcement Decree whose rules bite at the moment of publication (Chapter~\ref{ch:25}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_bill_volume.pdf}
+\caption{The AI Index series on bills passed.}
+\label{fig:bill_volume}
+\end{figure}
+
+\section{The map}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_world_map.pdf}
+\caption{Degree of regulation by jurisdiction.}
+\label{fig:world_map}
+\end{figure}
+
+The map of the nineteen jurisdictions is the survey's census. One sits at 5, the Union. Seven sit at 3: New York, California, Texas, Colorado, Illinois, South Korea and China. Three sit at 2: the Council of Europe\idx{Council of Europe}, the federal layer of the United States and India. Eight sit at 1: the United Kingdom, Switzerland, Japan, Hong Kong, Taiwan, Brazil, Israel and the United Arab Emirates.
+
+One band of the scale is empty, and the emptiness is a finding. Level 4 asks for a binding statute with enforcement powers and thresholds, and no jurisdiction in the set stands there. The ladder runs from obligations at 3 to a statute that reaches model release itself at 5, and it skips the rung between them. The world surveyed here has one regime that reaches a release, and a dozen that reach a service; it has no regime that reaches a release with thresholds attached to it.
+
+\section{The six-tuple for every jurisdiction}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_access_loss.pdf}
+\caption{The six-tuple for each jurisdiction.}
+\label{fig:access_loss}
+\end{figure}
+
+The third measure is the six-tuple\idx{Six-tuple} for each jurisdiction, stacked by layer, for a publisher of a frontier model that releases its weights. The shape of the figure is the finding in one image. One bar carries a segment in the weights layer\idx{Weights layer}, and it belongs to the Union. Every other jurisdiction's control sits in the service layer\idx{Service layer}, the information layer\idx{Information layer}, the compute layer\idx{Compute layer} or the research layer --- the layers a supervisor can reach by asking --- and the weights segment appears nowhere else in the survey. The American states carry a service segment, from the use-and-deployment statutes, and an information segment, from the two frontier statutes. Korea carries compute and service. China carries information and derivatives, from the labelling rules, and nothing at all in the weights.
+
+That is the survey's comparison drawn in one image: a jurisdiction that regulates an application reaches the application, and a jurisdiction that regulates a model reaches the model and the evidence about it.
+
+\section{The layer gap}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_layer_gap.pdf}
+\caption{Mean control per layer, four groups compared.}
+\label{fig:layer_gap}
+\end{figure}
+
+The fourth measure carries the survey's finding. The figure takes the mean control per layer across four groups: the European Union; the United States, federal; the United States, states; and Asia and the Pacific, taken over Korea, China, Japan, India, Hong Kong and Taiwan. Israel's certification regime contributes a further unit on the service layer, which moves that group's service mean by less than a tenth and changes nothing in the ordering of the four.
+
+The means are these. The Union: 3 in the weights layer, 2 in compute, 3 in the service, 3 in the information, and nothing in the derivatives or the research. The federal layer of the United States: a single unit in the service, which is the framework of Executive Order 14365, and nothing anywhere else. The United States states: 1.2 in the service, from the three use-and-deployment statutes, and 1 in the information, from the two frontier statutes, and nothing in the weights. Asia and the Pacific: 0.33 in compute, 0.5 in the service, and 0.17 in each of the information, the derivatives and the research, and nothing in the weights. A mean over groups of different sizes is a summary and not a total: the Union is one jurisdiction, the American states are five, and the mean is used precisely because a total would reward the larger group for the larger sum. What the comparison is for is the shape of the profile, and the shape is the same in three groups and different in the fourth.
+
+The shape of those four profiles is the finding. Three of the four groups take control only in the layers a supervisor can act on after the fact: the service it can suspend, the information it can demand, and the compute it can license. Only the Union takes control in the weights layer, and it does not do so by forbidding publication: the 3 in the weights column is Article 51's classification, which presumes high-impact capabilities above $10^{25}$ of training computation and carries no open-source carve-out, so that a released model of that class carries the obligations of Chapter V and the open-source exception is voided, since ``This exception shall not apply to general-purpose AI models with systemic risks.''
+
+The arithmetic that follows is the book's comparison in a single line. The Union's total control over an open-weight publisher of a frontier model is 21, and over a provider\idx{Provider} of the same capability hosted as a service it is 18, so the incidence\idx{Incidence} is 1.17 and the publisher of a weight bears seventeen per cent more control than the hosted provider\idx{Hosted endpoint}. China's total control is 5 against 20, an incidence of 0.25, so the hosted laboratory bears four times the control. The American states are 1.00 in each of their five jurisdictions, because their control does not fall on one distribution more than on the other. A regime that regulates models reaches the publisher; a regime that regulates applications reaches the service; and the group with the largest number of bills in the world is the group whose law reaches a model least.
+
+\section{What the gap settles, and what it does not}
+
+The gap settles one thing and leaves three open. It settles the claim that the coming rules will not fall on the open-weight publisher by accident of geography: across nineteen jurisdictions the weights layer is untouched everywhere but in the Union, and the instruments that reach it are the ones that name a model. It leaves the degree scale coarse, because six levels cannot distinguish a mild duty from a severe one. It leaves enforcement unmeasured, because the survey scores what an instrument says and not what it has yet done. And it leaves the documents that could not be read as gaps in the result, not null entries: the enrolled text of the New York statute, the text of Japan's promotion law, the text of Taiwan's statute, the text of the Gulf's charter, and the thresholds in Articles 24 and 29 of the Korean Enforcement Decree\idx{Enforcement Decree, Korea}.
+
+The place to look for a way out is the compute layer, and it is not a coincidence that it is the one layer where the law's reach and this book's demand come closest. The compute layer is the only one in which a claim about a model can be checked against something other than the maker's own account: the hardware, the power, the schedule. The RAND study on the artificial general intelligence race and international security states the instrument plainly: ``Compute tracking, open hardware audits, and energy-use signatures can verify development activity and allow states or firms to signal capabilities and restraint without intrusive inspection''. Korea's Enforcement Decree is the only rule in the survey exercised at the moment of publication, and it bites on compute; the Union takes 2 in that layer. Neither asks for a weight to be published, and neither asks a closed provider to let a third party check the artefact it serves. The survey reports where a duty could be placed that a third party could check, and it reports that no instrument in the survey places one.
+
+The survey's finding is therefore a statement about layers and not about countries: across nineteen jurisdictions the law takes control of the service, of the information that travels with it and of the compute that makes it, and it takes control of a released weight in one group of four, while the group with the largest number of bills in the world is not the group whose law reaches a model.
+
+\begin{keytakeaways}
+
+\item The AI Index series counts the instruments: 25 AI-related bills in the United States from 2016 to 2025, 17 in South Korea, and 9 to 10 each in Japan, France and Italy. A count is a record of legislative activity, not of reach, and the largest count belongs to the country whose federal layer is a policy and whose state layer does not touch a weight.
+
+\item The degree map has one jurisdiction at 5, seven at 3, three at 2, eight at 1 and none at 4. The empty band is the finding that no jurisdiction combines a binding statute with enforcement powers and thresholds without reaching model release.
+
+\item The layer gap, for an open-weight publisher of a frontier model, is: the Union (3, 2, 3, 3, 0, 0); the United States, federal (0, 0, 1, 0, 0, 0); the United States, states (0, 0, 1.2, 1, 0, 0); Asia and the Pacific (0, 0.33, 0.5, 0.17, 0.17, 0.17), on the layers weights, compute, service, information, derivatives and research.
+
+\item The incidence is 1.17 for the Union, which regulates models, 0.25 for China, which regulates applications, and 1.00 for each of the American states, which regulate a deployment and reach neither distribution harder than the other.
+
+\item The compute layer is the one in which an outside party could check a claim against something other than the maker's word, and the law reaches it twice: in Korea's Enforcement Decree, exercised at publication, and in the Union's Chapter V. Neither instrument asks for a weight to be published, and no instrument in the survey asks a provider to let a third party check the artefact it serves.
+
+\end{keytakeaways}

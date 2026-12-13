@@ -1,0 +1,66 @@
+\chapter{The synthesis: redundancy, not gatekeeping}
+\label{ch:39}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_verifiability_tradeoff.pdf}
+\caption{The two risks, against the capacity to verify each: a hosted model is revocable and not checkable from outside; a released weight is irreversible and checkable from outside. The law spends its capacity on the right-hand point and leaves the left-hand one to trust.}
+\label{fig:verifiability_tradeoff}
+\end{figure}
+
+The national security argument, run in both directions, favours redundancy rather than gatekeeping. The reason is that the exposure the counter-case leaves entirely unaddressed --- dependence on a single provider\idx{Provider} who can be compelled and who can withdraw --- is larger in kind than the exposure it proposes to close. A gate on the publication of a weight removes one route by which a dangerous capability reaches an uncontrolled holder. It does nothing whatever about the route by which the holder's access to an indispensable capability can be taken away.
+
+\section{Run the argument to the end}
+
+The counter-case's premise is that irreversibility is what makes a capability dangerous to publish, and that the law must therefore act before the release. The premise is sound. Applied consistently, however, it indicts the closed alternative more severely than the open one, and the reason is in the nature of the remedy each artefact permits.
+
+A released weight, once published, is beyond recall. That is a one-time event. It happens once, it is public, and it cannot be undone by anyone --- not by the publisher, not by a court, not by a state. A hosted model, by contrast, is revocable, and revocation is not a one-time event: it is a standing option that is exercised whenever the provider decides to exercise it, and it is exercised for reasons the user does not control. A provider may withdraw a capability because a regulator has asked it to, because a court has ordered it, because a sanctions regime has changed, because the provider has been acquired, because the provider's ownership or control has changed, because it has run out of money, because it has decided that the user is a bad investment, or because it has been compelled under a statute that binds it regardless of where the user is. The user of that capability has no remedy in any of those cases, and has no way to know in advance which of them is about to happen.
+
+That is the asymmetry the counter-case has overlooked. The closed artefact is not safe because it is supervised; it is exposed, because the supervision is somebody else's, and the somebody else can be required to stop. The law's own baseline makes this concrete: under 18 U.S.C. § 2713, a provider must disclose data in its possession ``regardless of whether such communication, record, or other information is located within or outside of the United States.`` A capability the user depends on, served by a provider within reach of that provision, is a capability the user does not hold.
+
+So the same reasoning that indicts the release indicts the dependency, and does so harder, because the exposure it leaves open is continuous and discretionary while the exposure it closes is fixed at a moment in the past. A state that worries about proliferation ought to worry more about the population of users whose entire working capability rests on the continued goodwill of one firm in one jurisdiction.
+
+\section{Why the answer is redundancy and not a gate}
+
+The national security literature does not reach for gates, and the reason is instructive. The RAND volume proposes a verification architecture: compute tracking\idx{Compute tracking}, open hardware audits and energy-use signatures, which ``can verify development activity and allow states or firms to signal capabilities and restraint without intrusive inspection``; a verification system modelled on the inspection regimes built for fissile material and for chemical weapons; and, at the level of practice, a norm for the level of rigour expected of independent safety testing for closed models, alongside standards for the rigour of risk assessment for open models. Its own summary of the security problem is that ``Unlike nuclear systems, AI lacks visible indicators, such as missile counts or deployments``, and its answer is not to make the capability secret but to make the capability legible.
+
+Redundancy is what that answer means in practice. Many holders of the capability, each of them inspectable; a shared technical baseline, so that claims about it can be compared; and no single body --- no provider, no regulator, no court --- able to withdraw it from a holder who has it. The two risks then sit where the figure puts them. The closed artefact carries the risk that nobody outside can check what it does, and that risk is not reduced by the fact that it can be withdrawn. The open artefact carries the risk that nobody can undo what it does, and that risk is not reduced by the fact that it can be examined. The law's capacity to verify is a scarce resource, and it should be spent where verification is possible.
+
+\section{Where the counter-case is strongest}
+
+It should be said plainly, because the synthesis is worthless if it is not stated against the strongest version of the opposing case.
+
+The strongest point is the genuine irreversibility. There is no instrument that makes a released weight recallable, and the absence of post-deployment safeguards for weights is not a policy failure to be corrected; it is a property of the medium. Any instrument that pretends otherwise is a fiction, and the counter-case is right to insist on the fiction's end in law.
+
+The second is the asymmetry of knowledge. The public's inability to check a hosted model's safety claims is not a gap that better regulation fills; it is a gap that only the provider could fill, and the provider has no incentive to fill it. The counter-case is right that a comparison between an artefact whose dangers can be described and an artefact whose dangers cannot be described is a comparison between two unquantified quantities, and that a regulator cannot resolve it by preference.
+
+The third is the measured worst case. The one measured comparison of a maliciously fine-tuned open weight\idx{Open-weight release} against frontier closed models did not find the catastrophe, but it measured one team's achievement and not the capability's ceiling, and the number of releases is not bounded by the quality of any single decision. A regulator that says it cannot act until it has more evidence is a regulator that has said it will not act at all.
+
+The fourth is the most uncomfortable. A regulator whose instruments stop working at the moment of release must act before release. That is not a bias; it is an arithmetic consequence, and it is the reason the counter-case can sound so much more like a lawyer than the rest of the field.
+
+\section{Where the counter-case is weakest}
+
+Four things, in ascending order of how much they cost the case.
+
+The fourth and least decisive is that the gate it proposes may be expensive to administer and may not survive contact with a change of government. The FIPS 185\idx{Escrowed Encryption Standard} episode is the evidence: the state won the rulemaking and still had no escrow\idx{Key escrow}.
+
+The third is that the gate it proposes may not reduce risk. A gate that only the largest publishers can pass does not remove dangerous models; it removes independent production and concentrates what remains in the hands of the actors whose safety claims cannot be checked from outside. The gate makes the verifiable artefact rarer and the unverifiable one more entrenched.
+
+The second is that the gate rests on an assumption the case never discharges. The counter-case treats the closed alternative as the safe one. The safety claims of a hosted model are made by the party that serves it, tested by auditors that party selects, described in reports that party writes, and alterable by that party without notice; no instrument in the survey of this book lets an outsider confirm that the artefact served is the artefact evaluated. The closed alternative is not safer. It is unexamined. A policy that prefers the unexamined artefact to the examined one is not a risk policy; it is a preference for the artefact that is easier to reach.
+
+The first is the one that decides it. The counter-case assumes that the closed alternative is trustworthy, and trustworthiness is not a category of evidence. Every instrument it asks for is aimed at the artefact that can be inspected, and it leaves the artefact that cannot be inspected as a matter of trust. That is the inversion the whole of this book is about, and the national security argument, read in both directions, makes it rather than answering it.
+
+\section{What the synthesis forces this book to restate}
+
+The synthesis does not soften the thesis. It sharpens it, and it does so by removing the reliance on the idea that the two artefacts can be compared on risk. The claim is not that open weights are safe and not that closed models are dangerous. The claim is that a safety claim which nobody outside the provider can check has not been established, and that the coming law gates the artefact whose claims can be checked while leaving the unverifiable one on trust.
+
+And the remedy follows from the same symmetry rather than from a preference. A verifiability duty\idx{Verifiability duty} asks the provider for evidence, and it asks it of every provider, hosted and open alike. It is cheap: the Union already requires a training-content summary of every general-purpose model provider, and the machinery for the information layer\idx{Information layer} is in place. It has a working cryptographic form: the work on verifiable constraints on model updates reported in arXiv:2604.04738 produces an aggregated proof of 1.7 MB against 216 MB for the raw parameter difference, a 127-fold reduction, with total verification taking 10.5 milliseconds. And it requires nothing of the user, no licence, no exception, no key under anybody's doormat.
+
+The national security argument and this one agree on the conclusion, from opposite directions. The argument that runs hardest for openness says that the security of a capability depends on its being distributed among many holders in a form outsiders can inspect. The argument that runs hardest for restriction says that a capability that cannot be recalled must not be distributed at all. The first is compatible with an evidence duty. The second is not, and it is not compatible with any instrument that leaves the unverifiable artefact on trust.
+
+\begin{keytakeaways}
+\item Run to its end, the irreversibility argument indicts the closed alternative more severely than the open one: a release is a one-time event, while revocation is a standing option exercised by a party the user does not control, and 18 U.S.C. § 2713 makes that option reachable by another state.
+\item The national security literature's own answer is a verification architecture rather than a gate: compute tracking, open hardware audits and energy-use signatures, and a norm for the rigour of independent safety testing for closed models.
+\item The counter-case is strongest on irreversibility, on the absence of post-deployment safeguards for weights, and on the asymmetry of knowledge, and weakest on its assumption that the closed alternative is trustworthy, which is a claim about trust and not about evidence.
+\item The synthesis restates the book's claim and its remedy together: the law should spend its scarce capacity to verify on the artefact that can be checked, and it should require evidence of every provider rather than permission from publishers.
+\end{keytakeaways}

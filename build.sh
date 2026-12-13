@@ -105,4 +105,4 @@ fi
 cd ..
 cp "$SRC/main.pdf" "$OUT/The-Verifiability-Gap.pdf"
 echo "PAGES=$PAGES (of $TOTAL including covers)  WORDS=$WORDS"
-pdfinfo "$OUT/The-Bounded-Loop.pdf" | head -12
+pdfinfo "$OUT/The-Verifiability-Gap.pdf" | head -12

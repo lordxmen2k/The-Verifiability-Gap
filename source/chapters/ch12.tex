@@ -1,0 +1,64 @@
+\chapter{The chokepoint principle}
+\label{ch:12}
+
+This chapter states a principle that explains why the law gates what it cannot recall, and then tests the principle against the two cases in which it has been made to work. The principle is this: a state that cannot act on an irreversible artefact will act on the nearest reversible one. The two mirror cases are the ones this book has been circling. Cryptography gated custody, because the state could not gate the secret. Artificial intelligence gates publication, because it can.
+
+\section{The two terms of the principle}
+
+The first term is irreversible, in the technical sense of \ref{ch:07}: an artefact on which no supervisor has an action that can change what a holder holds. The second term is nearest, and it does the work. The chokepoint is not chosen by preference. Between an irreversible artefact and the moment at which it becomes irreversible there lies a last moment at which a supervisor can still act, and that moment is the chokepoint. Everything else is a way of passing through it: an export control is the border crossing that precedes the arrival; an escrow is the custody that precedes the transmission; a release gate is the publication that precedes the copying.
+
+The principle is about reach and not about risk. It does not say that the artefact is dangerous, and it does not say that the gate is justified. It says that where the irreversible artefact is out of reach, the state's capacity to act will be spent on the nearest point at which action is still possible, and that this point will be the one the state believes it can justify.
+
+\section{The mirror case: cryptography}
+
+
+The nearest point is not the last moment in general. It is the last moment at which the supervisor's action space still contains an action that changes what a holder holds. For a file, that moment is the publication, and every hour of delay is an hour in which the file is still one file. For a secret, the moment is the transmission of the plaintext, and the chokepoint\idx{Chokepoint} is the custody of the key, because the key is what must be present at the transmission and the only thing about it that can still be withheld.
+
+The principle is not a claim that a state can never act on an irreversible artefact. It is a claim about where the state's capacity is spent when the artefact is out of its reach. A state that holds a chokepoint it prefers will use that chokepoint, and the preference shows in the choice; a state that wants the artefact itself will find the nearest reversible point and use that instead, and then describe the result as a gate.
+
+In cryptography the irreversible artefact is the plaintext. A message that has been transmitted and read cannot be un-read, and no instrument exists or can exist that takes it back. The nearest reversible moment before that is the custody of the key, because a key held in one place is still one key, and the key can be released or withheld. The state gated custody.
+
+The record is precise about this. The escrow\idx{Key escrow} standard was proposed at 58 FR 40791 on 30 July 1993, and the Secretary of Commerce approved it as FIPS 185\idx{Escrowed Encryption Standard} at 59 FR, 9 February 1994, effective 11 March 1994. The approval notice is explicit that the standard ``does not mandate the use of escrowed encryption devices'' and that the use of them ``is totally voluntary''. The state had its instrument, and the instrument was a gate on custody. What it did not have was a working escrow: Blaze\idx{Blaze} showed the leaf field could be transmitted without a valid key, so the escrow was not escrow, and in August 1995, at 60 FR 45143, the National Institute of Standards and Technology was still convening an exploratory workshop on key escrow standards, two and a half years after the standard had taken effect. The argument against exceptional access has been made ever since, most recently in The Journal of Cybersecurity, article tyv009, 2015.
+
+The second chokepoint in the same case was the publication of the implementation itself. The export regulations were a licensing scheme, and the holding in Bernstein\idx{Bernstein} v. United States Department of Justice, 177 F.3d 1139 (9th Cir. 6 May 1999) describes what that kind of scheme is: the regulations ``(1) operate as a prepublication licensing scheme that burdens scientific expression, (2) vest boundless discretion in government officials, and (3) lack adequate procedural safeguards''. A prepublication licensing scheme is the same shape as a weight-release gate, and it was ruled a prior restraint on speech. The state had two chokepoints in cryptography, custody and publication, and it reached for both.
+
+\section{The mirror case: artificial intelligence}
+
+In artificial intelligence the irreversible artefact is the capability, and the nearest reversible moment before it is the publication of the file. A capability that has been copied out cannot be un-copied, and no instrument exists that can do it. A file still in the publisher's hands is still one file, and the publisher can be told to wait, to condition, or to stop. So the state gates publication, and the instruments of the survey are arranged accordingly: the Chapter V stack of Regulation (EU) 2024/1689 attaches at classification, which precedes publication; Section 703 of the SAFE AI Act\idx{SAFE AI Act} discussion draft of 2 December 2026 holds the release of model weights pending remediation; and the one instrument that ever gated model weights directly was an export control at 90 FR 4544, which was a chokepoint at the border and was revoked by 91 FR 74970 with the sentence that ``This IFR revokes the controls on model weights published in the AI Diffusion Rule''.
+
+The two cases are mirror images in one respect and different in another. In both, the gate falls on the moment at which the thing is still concentrated: a key in escrow is one key, and a file in a publisher's hands is one file. In both, the gate is placed before the dispersal, because dispersal is what makes the artefact irreversible. They differ in what is being held. Cryptography held the key, which is the instrument that gives access to the capability; artificial intelligence holds the publication, which is the moment at which the capability becomes many.
+
+The survey shows a state gating whichever chokepoint it has. The Union gates the publication of a frontier model and binds the service besides. China regulates the service, which is the chokepoint it has, and leaves the release alone. The United Kingdom has no model-release power at all, and s. 249 of the Crime and Policing Act 2026 is a content power. Switzerland has no overarching legislation on the subject. The principle explains all four with one sentence, and it explains the awkward cases as well: the United States, which has a chokepoint it has chosen not to use at the frontier and did use at the border in 2025, and then withdrew.
+
+
+It is worth answering an objection that the hosted case invites. The endpoint of a hosted service\idx{Hosted endpoint} is also a chokepoint, and the law uses it, which is why a service can be suspended and a weight cannot be recalled. The difference is not that one is a chokepoint and the other is not; both are. The difference is that the endpoint is the artefact's own form, whereas the publication is the moment at which the artefact disperses. The state chose the dispersal moment in the instruments that reach a weight, and the endpoint in the instruments that reach a service, and the choice is consistent with the principle, because in each case it is the nearest reversible point for that artefact.
+
+\section{What the principle predicts for the next regime}
+
+The principle makes four predictions, and they are about instruments rather than intentions. First, the next binding instrument will add a condition at the moment of release rather than a duty after it: a licence, a notification, a registration of releases, or a threshold that bites below the present one. Second, it will be drafted in terms of the release event and the covered party, which is what a classification by training computation does and what a heading reading ``Release of model weights pending remediation'' does. Third, the verification instrument, if one comes, will come through the service first, because a service has an endpoint, a record to inspect and a party to sue; it will reach the published weight last, if at all. Fourth, the measure of success will be the number of releases delayed, not the number of claims checked.
+
+
+The principle also explains why the remedy this book proposes at the end is not a gate. A gate would be a fifth chokepoint, and the state would use it, and the closed model\idx{Closed-weight model} would stand outside it as it stands outside the present ones, and the gap would survive the gate. A verifiability duty\idx{Verifiability duty} is not a chokepoint at all. It does not stop the capability, and it does not hold anything still; it makes a claim about the capability checkable by somebody other than the provider\idx{Provider}. The two are not rivals. The gate is what the law will do, and the duty is what the law would need in order for the gate to be the only thing standing between a published weight and a user.
+
+\section{The cost of the prediction being wrong}
+
+The principle is worth having only if its failure is costed. If it holds, the cost falls on the publishers of weights, who are mostly small organisations, and the price of the compliance stack is set for an organisation with a compliance department. That is the price the principle predicts, and it is paid by people the law rarely counts as a constituency.
+
+If the principle does not hold, if the next regime builds a verifiability duty instead of a gate, then the central claim of this book about the direction of travel is wrong, and the cost of being wrong is a decade of forbearance forgone. The open-weight community would have given up the freedom to publish in exchange for checks that nobody had asked for, the closed laboratories would have been let off, and the question the book asks would have been answered in the opposite direction. That is a worse outcome than being wrong about an instrument, and it is the reason the last part of this book proposes something rather than merely criticising.
+
+There is a third possibility to keep in view, because the principle is stronger than the evidence. It predicts the shape of instruments and where they reach; it does not predict that they work. The escrow standard was the right shape, was approved, and failed, and what failed was the escrow and not the instrument. A gate on publication may therefore be the instrument the coming law reaches for and may turn out to be worth little, which is the proposition the last part of this book addresses: if the gate is what the law builds, the duty that makes the closed model checkable is what it still needs.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_chokepoint.pdf}
+\caption{The two mirror cases: cryptography gated custody, because the state could not gate the secret; artificial intelligence gates publication, because it can.}
+\label{fig:chokepoint}
+\end{figure}
+
+\begin{keytakeaways}
+\item The principle: a state that cannot act on an irreversible artefact will act on the nearest reversible one, and the nearest one is fixed by geometry rather than by preference.
+\item Cryptography gated custody, because a plaintext cannot be un-read and a key can still be withheld. It also gated publication, and the holding in Bernstein v. United States Department of Justice calls that scheme a prior restraint on speech.
+\item Artificial intelligence gates publication, because a copied capability cannot be un-copied and a file in the publisher's hands can still be withheld.
+\item The principle predicts that the next binding instrument will be a condition at the release, that the verification instrument will arrive through the service first, and that success will be measured in releases delayed rather than claims checked.
+\item If the principle fails, the book is wrong about the direction of travel, and the cost is a decade of forbearance forgone. If it holds but the gate is worthless, the remedy is the duty this book proposes at the end.
+\end{keytakeaways}

@@ -1,0 +1,110 @@
+\part{The Instruments We Could Build}
+
+\chapter{The demand: a verifiability duty}
+\label{ch:40}
+
+The first six parts of this book have been diagnostic; the last part builds. The diagnosis has one finding behind it: in every regime surveyed, the information layer\idx{Information layer} of the law runs to the regulator, while the artefact whose claims a third party could check is the one the law gates. The remedy proposed here is a verifiability duty\idx{Verifiability duty}. It requires a provider\idx{Provider} above a stated threshold to give the public the material that would let somebody other than the provider check what is actually being served. It has five elements. None of them requires the weights to be published.
+
+\section{A correction before the demand}
+
+The obvious form of this demand is wrong, and the held text of the AI Act as consolidated on 27 July 2026 says why. The obvious form says the Union should extend to the closed frontier labs the documentation duties it already imposes on the open-weight publishers. But the training-content summary is not part of the open-source exception. Article 53(1)(d) requires every provider of a general-purpose AI model\idx{General-purpose AI model} to publish a sufficiently detailed summary of the content used for training, according to a template provided by the AI Office. The exception in Article 53(2) reaches points (a) and (b) only, which are the technical documentation and the information for downstream providers. The summary is therefore already owed by every provider, open or closed, and a book that asks for it is asking for what the law already has.
+
+What is missing is an addressee, not an obligation. The technical documentation of points (a) and (b) is provided ``upon request'' to the AI Office and the national competent authorities. The serious-incident information under Article 55(1)(c) is tracked, documented and reported to the AI Office and, as appropriate, to national competent authorities. The Transparency Chapter of the GPAI Code of Practice records the same division inside the instrument the providers signed themselves: the Article 53(1)(a)-(b) duties apply ``to all providers of general-purpose AI models (without prejudice to the exception laid down in Article 53(2))''. The difference between the two layers is not the volume of information. It is who is entitled to read it. The demand of this chapter is that part of the information layer run to the public as well: the difference between an information layer addressed to the regulator and one addressed to the public. The absences that make that difference a gap rather than a matter of taste are collected in Chapter~\ref{ch:19}.
+
+\section{Five elements}
+
+\subsection{The commitment to the served weights}
+
+\textbf{Stated form.} For each version it serves, the provider publishes a cryptographic commitment to the exact parameter file: a fixed-length digest computed over the bytes actually served, together with the identity of the artefact committed, its version, its numerical precision, its quantisation scheme, the revision of the architecture. A commitment is one-way; the parameters cannot be recovered from it.
+
+\textbf{Cost.} One pass over the bytes at the moment of release, and one line of hex in the published record. The cost that matters is not the computation but the discipline: the commitment has to be bound to the artefact that is served, and the documentation already carries that binding.
+
+\textbf{Failure mode.} A commitment to an artefact nobody compares against the served one is a signature on a description, and a signature on a description certifies only that the signer wrote something. Detecting a mismatch requires somebody to hold the served file and compare, which is why the commitment cannot stand alone and is paired with the audit right\idx{Audit right} and the incident record.
+
+\textbf{Why it is not weight release.} A digest is not the weights, and nothing about the parameters is recoverable from it. What the commitment discloses is that the artefact served has not changed since the evaluation, which is a claim about integrity and not a disclosure of content.
+
+\subsection{The evaluation artefacts}
+
+\textbf{Stated form.} The evaluation report, the benchmark protocol, the adversarial-testing record and the raw results are published at release, rather than filed with the AI Office for release to whoever asks. Article 55(1)(a) already obliges the provider of a model with systemic risk\idx{Systemic risk} to perform model evaluation under standardised protocols and tools, and to document adversarial testing.
+
+\textbf{Cost.} The evaluation is already paid for; publication adds a hosting and versioning cost that is negligible beside the evaluation itself.
+
+\textbf{Failure mode.} The evaluation describes an artefact that is not the one served: a pre-quantisation checkpoint, an earlier version, a research branch that never shipped. The remedy is structural rather than editorial. The evaluation record names the committed artefact, so a mismatch between the thing evaluated and the thing served becomes a checkable question rather than a matter of trust.
+
+\textbf{Why it is not weight release.} Results, protocols and adversarial-testing records contain no parameters. Publishing them tells the reader what was measured and how, which is the difference between a claim and a check.
+
+\subsection{The incident record}
+
+\textbf{Stated form.} A dated register of serious incidents and of the corrective measures taken, published as a standing record under a redaction policy stated in advance, carrying the same content the provider already owes the AI Office under Article 55(1)(c).
+
+\textbf{Cost.} The register has to be maintained in any case, because the duty to track and document serious incidents already exists; publication is a distribution decision, not a new recording obligation.
+
+\textbf{Failure mode.} The published register becomes a sanitised version of the regulatory one, and the two diverge, at which point the public record and the regulator's record tell different stories about the same system. The remedy is to publish the artefact the regulator receives, or a deterministically derived extract of it, rather than a summary written for a different audience.
+
+\textbf{Why it is not weight release.} An incident record describes events and their consequences. It carries no information about the parameters of the model serving traffic when the event happened.
+
+\subsection{The training-data summary, made checkable}
+
+\textbf{Stated form.} Article 53(1)(d) already requires a public summary of the training content of every general-purpose AI model, on a template provided by the AI Office. The demand adds three things to a duty that exists. The summary must identify the datasets and their provenance\idx{Provenance} in a machine-readable form rather than in prose. It must carry a checksum for the manifest it describes. And it must be brought up to date when the model is modified after training, because a summary silent about the fine-tuning corpus, the reinforcement data or the distillation data describes a model that is not the one being served.
+
+\textbf{Cost.} A structured field on a template the provider already fills in, and a checksum per dataset. The reporting discipline is already the provider's.
+
+\textbf{Failure mode.} The summary is true of the training run and silent about everything afterwards, and no reader can tell the difference because nothing in the summary is checkable. A checksum and a date of last revision do not stop that failure; they make it visible, which is the property that matters.
+
+\textbf{Why it is not weight release.} A summary describes content and its provenance. This is the element already in the law for every provider, and the point of putting it in the list is that the providers the book indicts already owe it.
+
+\subsection{The independent audit right}
+
+\textbf{Stated form.} Above the threshold, the provider must permit an auditor chosen by somebody other than the provider to inspect the served artefact, the evaluation artefacts and the incident register, and to test the endpoint it serves. The regulator may select the auditor, or designate an accreditation body that selects one. The provider does not.
+
+\textbf{Cost.} This is the one element with a real price, and the price falls on the frontier labs rather than on the small publisher, because the labs are the ones with a compliance function able to host an audit. Its incidence\idx{Incidence} is the opposite of the Article 55 stack, which falls hardest on the publisher of a weight.
+
+\textbf{Failure mode.} The audit is nominal because the provider selects the auditor, or because the auditor is shown documents and never a system, or because the report is a letter the provider wrote. The condition that makes an audit mean anything is that the auditor is not chosen by the audited party; a right to be audited by one's own auditor is a right to publish a letter.
+
+\textbf{Why it is not weight release.} An auditor working under confidentiality sees the artefact and does not publish it. The right is a right of inspection and not a right of redistribution, and it binds the provider of the hosted model, which is the party the law currently leaves to trust.
+
+\begin{table}[H]
+\centering
+\caption{The five elements, and what each of them does not require.}
+\label{tab:verifiability_elements}
+\begin{tabularx}{\textwidth}{@{}>{\RaggedRight\arraybackslash\hyphenpenalty=10000}p{1.25in} >{\RaggedRight\arraybackslash\hyphenpenalty=10000}p{1.45in} >{\RaggedRight\arraybackslash\hyphenpenalty=10000}p{1.45in}@{}}
+\toprule
+Element & What it requires & What it does not require \\
+\midrule
+Commitment & A digest of the served parameter file, with the artefact identified & The parameters, or anything recoverable from them \\
+Evaluation artefacts & The report, the protocol and the raw results, published & Any disclosure of the model's internals \\
+Incident record & A dated public register of serious incidents & The parameters of the model in service \\
+Training-data summary & A checkable public summary, kept current after training & The training data itself \\
+Audit right & Inspection by an auditor the provider does not control & Publication of anything the auditor sees \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{The threshold, and what it must be written in}
+
+The duty must attach above a stated capability threshold, and the threshold must be written in terms of capability rather than of size. The Union already has one of the required kind. Article 51(2) presumes high-impact capabilities when the cumulative training computation of a general-purpose AI model exceeds $10^{25}$ floating point operations, and the classification test carries ``no open-source carve-out''. That is a workable form: a stated figure, a presumption, and a rule that the test does not depend on the licence of the release.
+
+Two further conditions follow. The threshold must not select on the form of distribution, because a duty binding only the publisher of a weight would reproduce in a new form the asymmetry the book indicts: the same capability served from a data centre and the same capability published would attract different obligations. 
+
+The draft SAFE AI Act\idx{SAFE AI Act} states the mirror principle on the restriction side of the ledger: its Section 205(g)(2) allows ``no restriction on a weight release not based on the capabilities of the model within a covered risk domain''. That document refuses this network and the text is read through the search index of that exact document, so the qualification travels with the citation. Read together, the two principles are one principle: the obligation follows the capability, and not the manner of distribution.
+
+\section{The duty is not unprecedented}
+
+The information layer of this duty already exists in another jurisdiction, and this book does not claim the idea. China's Interim Measures for the Management of Generative AI Services, Article 19, have required since August 2023 that a provider of a generative AI service explain, on supervision, the source, scale, type and annotation rules\idx{Annotation rules} of its training data and the mechanism of its algorithm, and provide technical and data support. The Measures for Labelling AI-Generated and Synthetic Content, in force from 1 September 2025, add labels that must ``survive download, copy and export'', and implicit labels carried in file metadata that name the provider.
+
+What the record supports is narrower and sharper than novelty. The duty exists, it is cheap, it has a working cryptographic form, and it is not required of the providers the law exempts: the closed frontier labs answer to none of it, while the open-weight publishers answer to the summary and the documentation duties of Article 53. China's Article 19 also binds a service rather than a weight release: the scope of the Interim Measures excludes an institution that develops the technology without offering a generative AI service to the public in China. The gap in the record is not the absence of a precedent. It is the absence of the duty where the artefact cannot be reached.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_verifiability_duty.pdf}
+\caption{The five elements of the duty, and what each of them does not require.}
+\label{fig:verifiability_duty}
+\end{figure}
+
+\begin{keytakeaways}
+\item The demand is not the extension of Article 53(1)(d), which every general-purpose AI provider already owes, open or closed. What is missing is an addressee\idx{Addressee}: the difference between an information layer addressed to the regulator and one addressed to the public.
+\item The five elements are a commitment to the served weights, the published evaluation artefacts, a published incident record, a checkable training-data summary, and an audit right exercised by an auditor the provider does not control.
+\item None of the five requires disclosure of the weights. Each is a duty to publish a record or to permit an inspection, and the one carrying real cost falls on the labs.
+\item The threshold must be written in capability, not in size, and must not select on the form of distribution, or the duty reproduces the asymmetry it is meant to repair.
+\item The information layer is not new: Article 19 of China's Interim Measures has required an explanation of the training data on supervision since August 2023.
+\end{keytakeaways}

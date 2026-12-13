@@ -1,0 +1,225 @@
+\chapter{The six access layers, and why the measure is a tuple}
+\label{ch:05}
+
+\section{Six layers}
+
+Access to a model is not one thing, and the law does not treat it as one.
+This chapter fixes the layers on which access is measured, the scale on which
+each layer is measured, and the order on which the resulting profiles are
+compared.
+
+The six layers are: weights, compute, service, information, derivatives, and
+research. Each is a different question to the law, and the answer to each can
+change without any change in the others.
+
+Weights is the layer of the trained parameters themselves: can the public
+obtain them, and what may the law do about them once they have been
+obtained? Compute is the layer of the hardware, the allocated training
+capacity, the energy, and the export of any of them: who may train, where,
+and with what. Service is the layer of the capability as an endpoint: the
+terms on which it is offered, to whom, and in which jurisdiction.
+Information is the layer of the documentation: the summary of training
+content, the evaluation report, the record of incidents. Derivatives is the
+layer of what the public may build on the model: the fine-tune, the
+redistributed weight, the licence under which a derivative travels. Research
+is the layer of study: the access that lets an academic examine the artefact
+and publish what it finds.
+
+The point of naming them separately is that a rule can land on any one of
+them and leave the other five untouched. A regime may require a summary of
+training content and say nothing about the weights; it may license the
+export of accelerators and say nothing about the model; it may prohibit the
+publication of derivatives while leaving the weights free to download.
+
+The research layer is the one most often assumed to be free. It is not. A
+licence that permits study but forbids redistribution restricts the research
+layer, and an institution that may use a model for evaluation but may not
+publish the evaluation restricts it again.
+
+\section{The scale}
+
+Each layer is scored on a scale from zero to five, and the degrees mean the
+same thing on every layer.
+
+Zero is unrestricted: no instrument in the applicable rule set exercises any
+control over the layer.
+
+One is voluntary: the only control is a voluntary framework or code of
+conduct, which binds those who sign it and nobody else.
+
+Two is conditioned: a binding duty attaches to the layer and produces an
+artefact the public can obtain, but it does not gate the layer.
+
+Three is gated: the layer is gated in one of two ways. Either the duty
+produces an artefact available only on request rather than to the public, or
+permission is required before the layer can be used at all.
+
+Four is licensed: access requires a licence, a permit or a registration.
+
+Five is prohibited: the activity is forbidden and there is no route to it.
+
+A layer's score is the highest degree of control that any applicable rule
+exercises over that layer. A rule that removes a duty for a given publisher
+withdraws that rule's contribution, and the layer falls back to whatever the
+remaining rules give it. This convention matters more than it looks, because
+the carve-outs in these instruments are relief rules, and a relief rule that
+withdraws a duty for one publisher and not for another is precisely where
+the asymmetry this book is about becomes visible.
+
+The degrees are ordinal. The gap between voluntary and conditioned is not
+the same size as the gap between licensed and prohibited, and the scale does
+not claim that it is. It records an order of force and nothing more, which is
+all that a partial order\idx{Partial order} can use. A layer's score is the highest degree any
+applicable rule reaches, and not a sum over the rules that touch it, because
+a sum would make a regime with four overlapping duties on one layer look
+more constrained than a regime with one binding duty on that layer and three
+elsewhere, which is not a fact about the layer.
+
+\section{Why a tuple and not a score}
+
+The measure is a six-tuple\idx{Six-tuple}, and the refusal of a single number is this
+chapter's claim.
+
+Three reasons, and the first two are sufficient on their own.
+
+First, the layers are not commensurable. A gate on the service layer\idx{Service layer} and a
+gate on the weights layer\idx{Weights layer} are not substitutes, and neither is a larger
+version of the other. The party constrained in the service layer is the
+party whose claims the public cannot check; the party constrained in the
+weights layer is the party whose artefacts the public can, in principle,
+check. A weighted sum over the six coordinates would have to state a price
+for a checkable artefact in units of an uncheckable one, and that price is
+the question the book asks. A mean would state the price implicitly, at one
+unit, which is the same error in a quieter form.
+
+Second, a collapsed number hides the one thing the survey is looking for:
+the layer in which access was removed. Two rule sets with the same mean over
+the six layers can differ in the decisive respect, one of them having
+removed access to weights and the other not. The mean cannot tell them
+apart, and the difference between them is the book's finding.
+
+Third, the layers are restricted independently of one another, so nothing
+licenses the reader to assume that a regime tight in one layer is tight in
+another. The whole point of the survey is that the tightness does not travel.
+
+\section{The partial order, and the rule the book follows}
+
+Profiles are compared componentwise. For profiles $A$ and $B$, write
+$A \leq B$ when $A(\ell) \leq B(\ell)$ for every layer $\ell$. Under
+this order $B$ is at least as restrictive as $A$, and $A \leq A$ holds.
+The relation is reflexive, antisymmetric and transitive, and it is a partial
+order and not a total one.
+
+Being a partial order has a consequence the book observes and does not work
+around. Two profiles can be incomparable: one may restrict the weights layer
+more and the other may restrict the service layer more, and neither
+dominates. The book reports such a pair as incomparable rather than choosing
+a winner, and it makes the same refusal in its prose. A sentence of the form
+that one jurisdiction is more restrictive than another appears only where the
+two profiles are comparable, and where they are not the book says that they
+are not comparable and stops there.
+
+The rule that follows is short: a jurisdiction is reported as a six-tuple
+and never as a total.
+
+\section{Two profiles, and why they cannot be compared}
+
+The partial order is easiest to see on a pair of profiles.
+
+Take a regime that gates the release of weights and says almost nothing
+about the service layer, and another that licenses access to the service and
+says almost nothing about the release of weights. In the order of the six
+layers, the first has the weights coordinate high and the service coordinate
+low; the second has the service coordinate high and the weights coordinate
+low. Neither dominates the other, and there is no total order on the pairs
+that respects the componentwise one. A book that reported a ranking of
+regimes would have to break that tie, and every way of breaking it would
+import a judgment about the relative importance of a checkable artefact and
+an uncheckable one --- which is the judgment the book is asking the reader
+to make about the law.
+
+A second illustration shows what a total would conceal. Take two profiles
+whose coordinates are rearranged: one in which the compute layer\idx{Compute layer} is gated
+and the weights layer is not, and another in which the weights layer is gated
+and the compute layer is not, with the other four coordinates equal. The two
+have the same mean, and any report carrying a single number would print the
+same number for both. They are different regimes in every respect that
+matters, and the difference between them is the book's finding.
+
+\section{Layer, moment, and audience}
+
+The last thing a layer needs beside it is a time.
+
+A rule that controls the information layer\idx{Information layer} only after the release --- a duty
+to report a serious incident\idx{Serious incident}, with a deadline measured in days --- does not
+gate the release at all, whatever its degree. A rule that requires the
+evaluation artefacts before the model is placed on the market does, at the
+same degree. The layer says what is controlled; the moment says whether the
+control is capable of stopping anything; and the audience says whether the
+person the law means to protect can see what the control produced.
+
+The survey therefore reports, for every rule, the layer it touches, the
+moment at which it is exercised, and whether it is addressed to the public
+or to an authority. A rule that touches the information layer at the moment
+of publication, produces a public artefact, and is addressed to the public,
+is the kind of rule this book argues for. A rule that touches the same layer
+at the same moment but produces an artefact available only to the authority
+is the kind of rule the survey finds.
+
+\section{What a profile is indexed by}
+
+A profile is never a property of a jurisdiction alone. It is indexed by the
+jurisdiction, by the rule set in force, by the date, and by the subject: the
+party whose position is being measured. The same jurisdiction yields
+different profiles for a publisher of released weights and for a provider\idx{Provider} of
+a hosted service\idx{Hosted endpoint}, because the rules address the two differently.
+
+This is where the asymmetry of the book is visible in the instruments rather
+than in the conclusion. The published model is the one whose obligations
+attach at the moment of publication; the hosted model is the one whose
+obligations attach after it, at the endpoint, where the supervisor can still
+act. Chapter~\ref{ch:07} sets out why, and Chapter~\ref{ch:09} shows what
+the instruments do with the difference.
+
+One statistical remark belongs here, because the figure that follows uses it.
+A mean may be taken over jurisdictions for a layer, and such a mean describes
+a population of instruments: it says how tight the surveyed regimes are, on
+average, in one particular layer. What may not be done is to average over
+layers within a jurisdiction and call the result that jurisdiction's
+score. The first operation summarises many comparable objects; the second
+manufactures a number that was never measured.
+
+The facts recorded in this chapter, and in the survey that uses the measure,
+are current as of 13 December 2026.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_access_layers.pdf}
+\caption{The six access layers and the degree scale. The left panel lists the
+six layers and the question each puts to the law. The right panel gives, for
+each layer, the mean degree of control exercised over it, computed from the
+rule set, with the number of rules that touch that layer. The mean is taken
+over jurisdictions and describes a population of instruments; it is not a
+score for any one of them, and no jurisdiction is given a total.}
+\label{fig:access_layers}
+\end{figure}
+
+\begin{keytakeaways}
+\item The six layers are weights, compute, service, information, derivatives
+and research. Each is a separate question to the law, and each can be
+restricted without any change in the others.
+\item The degrees are 0 unrestricted, 1 voluntary, 2 conditioned, 3 gated,
+4 licensed, 5 prohibited, and a layer takes the highest degree any
+applicable rule exercises over it. A rule that removes a duty for a
+publisher withdraws its contribution.
+\item The result is a six-tuple and never a score: the layers are not
+commensurable, a total hides the layer in which access was removed, and the
+layers are restricted independently.
+\item Profiles are ordered componentwise, and the order is partial. Two
+profiles can be incomparable, and the book reports them as incomparable
+rather than choosing a winner.
+\item A profile is indexed by jurisdiction, rule set, date and subject. The
+same jurisdiction gives a different profile to a publisher of weights and to
+a provider of a hosted service, and that difference is the asymmetry this
+book is about.
+\end{keytakeaways}

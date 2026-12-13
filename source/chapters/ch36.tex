@@ -1,0 +1,57 @@
+\chapter{Keys under doormats, and the going-dark evidence}
+\label{ch:36}
+
+The argument that survives the failure of the escrow\idx{Key escrow} is the structural one: a capability that everybody holds cannot carry a back door, because the back door is available to everybody. The argument that does not survive is the going-dark prediction, which was the strongest single ground the case for mandatory access had in the 1990s and which the wider literature has since found overstated. This chapter separates the two, and then asks what is left of the case when it is applied to artificial intelligence --- which is not very much, and not for the reason the literature usually gives.
+
+\section{The paper}
+
+The paper is \emph{Keys under doormats\idx{Keys under doormats}: mandating insecurity by requiring government access to all data and communications}, by Michael Abelson, Ross Anderson, Steven Bellovin, Josh Benaloh, Matt Blaze\idx{Blaze}, Whitfield Diffie, John Gilmore, Matt Green, Susan Landau, Peter Neumann, Ronald Rivest, Joseph Schiller, Bruce Schneier, Michael Specter and David Weitzner: fifteen authors, published in The Journal of Cybersecurity as article tyv009 on 17 November 2015, with the DOI 10.1093/cybsec/tyv009. The registration record carries no volume or issue number.
+
+The title is the argument, and it takes a sentence to explain. A key under a doormat is a reasonable security arrangement. An attacker who wants the key must get into the house, and the house has walls, a door, neighbours, and a police force. The arrangement is sound because the capability --- the ability to read the traffic --- is held in exactly one place and that place is hard to reach.
+
+Mandatory access destroys the arrangement and does not replace it. The holder of the traffic is no longer the only person with the capability; a second party, the government, now holds the same capability by law, for every copy and every user. The user's remaining defence is not a wall or a door but the lawfulness of the second party's conduct, and lawfulness is not a security property: it is a promise about behaviour, made by the party whose behaviour is at issue, and it is a promise that every copy of the capability inherits.
+
+The argument then reduces to four steps, none of which depends on a prediction about criminal behaviour. First, the capability is held by everybody, because everybody uses the channel. Second, the exception holder must hold it too, and for every copy, since the exception is to be universal. Third, therefore the exception is not an exception any more: it is a property of the capability, available to whoever obtains it, which includes an adversary. Fourth, the security of the many now rests on the secrecy of a thing that was designed to be disclosed. The chain does not break anywhere in the middle.
+
+The 1993 and 1994 record is the case study. The scheme's own text was published, and the part of the text that determined whether it worked was classified. Matthew Blaze's analysis of the protocol, published at the 1994 conference on computer and communications security with the DOI 10.1145/191177.191193, showed that the Law Enforcement Access Field could be transmitted without a valid key. What was called escrow was not escrow, because the thing that made it escrow --- the authorisation check --- could be bypassed by the person who was least supposed to bypass it.
+
+\section{The going-dark claim, and the concession}
+
+The going-dark claim was the strongest behavioural argument the case had, and the 1993 and 1994 rulemaking record preserves it. A commenter told the agency that ``it is unlikely that people engaged in illegal activities will use the standard``, and NIST's answer was that ``the Administration has chosen to encourage the widespread use of key escrow devices to make strong encryption broadly available and affordable.`` That was the state's answer to the claim: make the device safe enough that people adopt it, and the criminals will not bother. The state then made the standard voluntary, and the escrow was never built; two and a half years after the standard took effect the agency was still convening an exploratory workshop on the subject.
+
+The going-dark claim has been found overstated in the wider literature, and this book concedes the point without reservation. The prediction did not survive the two decades of practice that followed it. The mass migration to unprotected channels that the claim anticipated did not occur at the scale the claim required; the population of users of strong encryption did not collapse; and the practical failure of the escrow was a failure of engineering and of political economy, not a behavioural flight. A regime that would have been a disaster for the criminal user turned out to be a disaster for everyone else.
+
+The concession costs the counter-case something, but not everything. What it removes is the premise that restriction produces safety by changing behaviour. What it leaves is the proposition that a capability everybody holds is the wrong place to put a back door, and that proposition needs no behavioural assumption at all.
+
+\section{What survives}
+
+What survives is the structural claim, and it can be put in a form that survives the concession intact: a capability that everybody holds cannot carry a back door, because the back door is available to everybody.
+
+Two things make the point sharper than it first appears. The first is that the difference between the exception holder and the adversary is a legal one, and legal differences are not security differences. The exception holder acts lawfully; so, for the purpose of the ciphertext, does an adversary with a copy of the same key material. Cryptography has no opinion about either. The second is that the exception cannot be made secret, because an exception that is secret is not an exception: it is a secret capability held by a state, which is the object the whole exercise was meant to produce.
+
+The post-2016 position, which the fifteen authors' paper helped to establish, is accordingly narrow and durable. The consensus is not that exceptional access can never be justified in a particular case; it is that universal exceptional access cannot be made safe, because the conditions for making it safe --- the exception is secret, the exception is held by one party, the exception covers every copy --- cannot all hold at once. The remaining debate is about the narrow cases, and it is a debate conducted in the knowledge that the general proposal failed.
+
+\section{What the argument decides for artificial intelligence}
+
+The honest answer is that the direct analogy does not transfer, and a book that wanted a strong result would overstate it.
+
+The keys-under-doormats argument is an argument about a secrecy-bearing capability: encryption, whose whole purpose is to make the content unreadable to anyone but the parties. A model release gate is not a back door in the artefact. The weights that a publisher releases are the same weights a third party receives; there is no hidden component that an exception holder could keep and a user could not see. A reader of the weights has everything the gate examined. That is a real difference, and it is large enough that the crypto argument does not simply carry over.
+
+What does carry over is the institutional lesson, and it is the lesson that matters for a release gate. The scheme that failed was not defeated by cryptography; it was defeated by the fact that the exception, once designed, became a property of the capability rather than of the holder who was supposed to control it. Applied to a weight release, the same shape appears in a slightly different place. If the gate is granted on the basis of an evaluation, and the capability can be re-derived by fine-tuning, by distillation, or by reimplementation from the published artefacts, then the exception extends to whoever re-derives it. The publisher's compliance buys the publisher something --- the right to publish --- and buys the re-deriver exactly the same thing, because the exception was never attached to the publisher. It was attached to the capability.
+
+The second half of the lesson is the constructive one, and it is the part of the paper that points at this book's own proposal. The paper's argument is not that exceptions must be large; it is that exceptions must be paid for by somebody, and the bill always lands on the users. The alternative to a universal exception is not a better-designed exception. It is no exception at all: a capability held by everybody, used by everybody, with nobody holding a special key. In the law of artificial intelligence the same shape takes the form of a duty that asks everybody for the same thing and takes nothing in return --- a duty to produce evidence that the public can check, imposed on the provider\idx{Provider} of a hosted model and on the publisher of an open one alike.
+
+\section{What the record does not show}
+
+Two concessions belong here, because a book that argues against a position has no business overstating the record on its own side.
+
+The first is the going-dark concession already made. The second is this. The FIPS 185\idx{Escrowed Encryption Standard} episode is one jurisdiction, one artefact and one attempt, over a period of five years. It shows that the state could reach the publication moment and that the escrow it built did not work. It does not show that a gate on a model release must fail, and it does not show that the difference between a gate on a cipher and a gate on a set of weights is fatal. The book's claim is narrower and more specific: the failure of the escrow was not a failure of the instrument, and the conditions a gate must satisfy are technical and political conditions that have to be met, not assumed. Nothing in the 1990s record settles them.
+
+What the record does show is that a counter-case which rests on the existence of a gate, rather than on the quality of the gate, has not done enough. The state built one, won the rulemaking, and still had no escrow. The next question is what a better gate would have to look like, and whether the instruments that would answer it exist.
+
+\begin{keytakeaways}
+\item The keys-under-doormats argument is structural and does not depend on any prediction about criminal behaviour: a capability everybody holds cannot carry a back door, because the back door is available to everybody, and the difference between the exception holder and the adversary is a legal one rather than a cryptographic one.
+\item The going-dark claim --- that mandatory access would drive criminal users into unprotected channels --- was the strongest behavioural argument the case had, and it was found overstated. This book concedes the point. What survives does not need it.
+\item The direct analogy to model weights fails, and the failure is instructive: a weight release gate is not a back door in the artefact, because the reader of the weights has everything the gate examined.
+\item What transfers is the institutional lesson. An exception attached to a capability rather than to a holder extends to whoever re-derives the capability, so a publisher's compliance buys the re-deriver the same thing.
+\end{keytakeaways}

@@ -1,0 +1,260 @@
+\chapter{What benefit must mean before it can be measured}
+\label{ch:04}
+
+\section{The claim}
+
+Benefit is the term the title turns on, and it is the term most often left
+undefined in arguments of this kind. This chapter fixes it. The book
+measures benefit as a pair: a change in what the public can obtain, do and
+check, layer by layer and jurisdiction by jurisdiction; and a change in who
+bears the cost of compliance. The two are reported together and never netted
+against one another.
+
+Two false friends have to be put out of the way first, because each of them
+would, if left standing, turn the measurement into something that cannot
+report what the book wants it to report.
+
+\section{First false friend: the developers lose and the public gains}
+
+The first false friend is the sentence: a regime may make open-weight
+developers worse off while making the public better off.
+
+Nothing is wrong with that sentence. It is, in fact, a prediction of this
+book. It is fatal to the candidate sense of benefit that says open-weight
+developers benefit, because it exhibits a case in which the developer sense
+and the public sense have opposite signs. A measure that adds them together
+must carry a conversion factor from money to access, and no instrument in
+the record supplies one; any such factor would be a political judgment
+smuggled into a measurement.
+
+The way out is to treat them as two measurements. The book's finding can
+then be stated in the form the evidence supports: the public's position
+improves on some layers while the compliance cost\idx{Compliance cost} of publication falls on
+the people who publish weights. That is a coherent and reportable result.
+Its compressed form is incoherent, and the compression is what produces the
+dispute.
+
+\section{Second false friend: the public is better off because open weights are impossible}
+
+The second false friend is the sentence: a regime may make the public better
+off by making open weights impossible.
+
+This one is worse, because it can be true. A regime that forbids the
+publication of model weights removes an alternative to the closed
+laboratories, and it can improve the public's position in every layer at
+once: the service layer\idx{Service layer} is now served by provider\idx{Provider}s whose obligations the
+regulator enforces, and the weights layer\idx{Weights layer} holds nothing because there is
+nothing in it to hold.
+
+A scalar measure of benefit cannot see the difference between that regime and
+a benign one, because both improve the layers they touch. What a scalar
+hides is the layer in which access was removed, and that layer is the entire
+subject of the book. The measurement must therefore report, for every
+jurisdiction and every regime, the set of layers on which access increased
+and the set on which it decreased, and it must never net the second against
+the first. A weighted sum would require the book to state a price for a
+checkable artefact in units of an uncheckable one, and that price is the
+question the book is about.
+
+\section{The measure}
+
+Let $\LL$ be the set of access layers and let an access profile\idx{Access profile} be a map
+$A : \LL \to D$ with $D = \{0,1,2,3,4,5\}$, where the value at a layer is
+the degree of control exercised over that layer: zero for unrestricted, five
+for prohibited. Chapter~\ref{ch:05} defines the six layers and the scale in
+full, and explains why the result is a tuple.
+
+Two profiles are compared componentwise. Write $A \leq B$ when, for every
+layer $\ell$ in $\LL$, $A(\ell) \leq B(\ell)$; then $B$ is at least as
+restrictive as $A$. Access grows as the profile descends, so a regime that
+tightens control moves the profile upwards and a regime that loosens it
+moves the profile downwards.
+
+Given a baseline profile $A_0$, standing before the regime, and the profile
+$A_R$ under the regime, the public's gain is the set
+
+\[
+G(A_0, A_R) = \{\, \ell \in \LL : A_R(\ell) < A_0(\ell) \,\}
+\]
+
+and the public's loss is the set
+
+\[
+L(A_0, A_R) = \{\, \ell \in \LL : A_R(\ell) > A_0(\ell) \,\}.
+\]
+
+Benefit is reported as the pair $(G, \mathrm{inc})$, where the incidence\idx{Incidence}
+records which party bears the cost of each duty. $G$ and $L$ are never
+subtracted from one another, and no total over the layers is reported for a
+jurisdiction.
+
+The baseline $A_0$ is the profile in force before the regime, and the survey
+fixes it as the state of the law on 13 December 2026. A regime's gain is
+measured against that and not against an ideal. The distinction matters,
+because a comparison against an ideal would make every regime look
+restrictive, and the question the title asks is comparative: not whether the
+law is doing too much, but which side of a change the law falls on.
+
+\section{Why two of the four senses cannot be made measurable}
+
+\subsection{The counterweight}
+
+The counterweight sense asks whether the public has gained something to hold
+against the closed laboratories. There is no informative function of the
+access profile that captures it and that is monotone in access in the sense
+used above.
+
+\begin{theorem}{No informative measure of the counterweight}
+There is no function $C$ from access profiles to the reals that is monotone
+in access and that agrees with the counterweight sense on the weights layer.
+
+\begin{proof}
+Suppose such a function $C$ exists, and suppose it is monotone: whenever
+$A'$ gives at least as much access as $A$ on every layer, $C(A') \geq
+C(A)$. Take two profiles that agree on every layer but the weights layer,
+with $A(\ell) = 0$ and $A'(\ell) = 5$ at the weights layer; that is, one
+in which weights are unrestricted and one in which their publication is
+prohibited. On the counterweight sense $C(A') \geq C(A)$, because the rival
+to the closed laboratories has been removed from the distribution. On
+monotonicity, since $A'$ gives less access than $A$, $C(A') \leq C(A)$.
+Both hold only if $C$ is constant on the pair, and a constant carries no
+information about the counterweight at all.
+\end{proof}
+\end{theorem}
+
+The sense is therefore refused rather than repaired. The same argument
+defeats any attempt to price the counterweight against access: the price
+would have to be negative, and a negative price for the counterweight says
+that the better the access, the worse the benefit, which is the definition of
+a measure that cannot be added to anything.
+
+\subsection{The developers' rents}
+
+The sense in which open-weight developers benefit is a claim about private
+rents. It has no access-profile referent at all: two regimes with identical
+profiles can differ in what a publisher earns, and the instruments surveyed
+here constrain conduct rather than balance sheets. It is also not
+independent of the public's gain, as the first false friend shows. It can
+therefore be reported only as an incidence of cost, and never as a component
+of a figure for benefit.
+
+\section{The second quantity: who bears the cost}
+
+The second half of the measurement is the incidence of cost, and it needs a
+definition as careful as the first.
+
+A duty in a rule set is addressed to a party, and that party bears a cost:
+the hours of evaluation, the legal preparation, the delay before a release,
+the audit that has to be paid for. Write the incidence of a rule set as a map
+from each duty in the stack to the party that bears its cost, and report it
+as a distribution, never as a total.
+
+A total would be wrong for the same reason the layer score is wrong. The
+costs are not commensurable either, and a total in money would convert an
+engineering burden on a small publisher and a legal burden on a frontier
+laboratory into one number, and the conversion would be dominated by
+whichever cost is larger. What the survey needs to know is not how much the
+compliance costs but who pays it, and the distribution is what answers that
+question.
+
+This is where sense (iii), the one about open-weight developers, is
+recovered. It is not a component of the benefit figure and it never enters
+one. It is the distribution, and it is reported beside the gain set and the
+loss set, not inside them.
+
+\section{Why the sets and not a total}
+
+A note on the convention, because it bears on how the survey's tables are to
+be read.
+
+The gain set and the loss set are reported for every jurisdiction and every
+regime, and an empty set is not a zero. A regime that changes nothing has an
+empty gain set and an empty loss set, which is a different finding from a
+regime that improves access on one layer and removes it on another, and a
+different finding again from one that removes access on one layer and leaves
+everything else exactly as it was. A single number would render the first two
+identical, and would render the third indistinguishable from a regime that
+improved nothing at all.
+
+The same convention applies to the incidence. A regime whose duties all fall
+on one party is not a regime with a low incidence; it is a regime whose
+incidence is concentrated, and concentration is what the later chapters are
+looking for.
+
+\section{Why no monotone aggregation will do}
+
+One more piece of the formal picture, because it disposes of the obvious
+objection to the refusal of a scalar.
+
+Let $F$ be any function from access profiles to the reals that is
+non-decreasing in access: if $A'$ gives at least as much access as $A$ on
+every layer, then $F(A') \geq F(A)$. Such a function is what a weighted
+sum, a mean, or a lexicographic aggregation would be. No such $F$ can
+represent the counterweight, and the argument is the one given in the theorem
+above, applied to an arbitrary aggregation rather than to a single measure.
+If the weights layer is prohibited and everything else is unchanged, the
+counterweight sense requires the value to rise, and monotonicity in access
+requires it to fall. Any $F$ that satisfies both is constant on every pair
+of profiles that differ only in the weights coordinate, and a function that
+is constant in the coordinate the book is about cannot be used to report the
+book.
+
+\section{What the measure does not do}
+
+Three things the measure pointedly does not do, so that the results are not
+read for more than they carry.
+
+It does not rank regimes. A ranking would require a total, and the only
+total on offer is the weighted sum this chapter refuses. The survey produces
+profiles and comparisons, and a reader who wants a ranking must supply the
+weights.
+
+It does not produce a score for the public. The public is not an object with
+a degree of access; it is the party whose position is described, layer by
+layer, in each jurisdiction. A number attached to the public would hide the
+layer in which access was removed, which is the same defect the layer profile
+was introduced to cure.
+
+And it does not convert access into money. The incidence of the compliance
+cost is reported in kind, as a distribution over parties, and is not
+netted against the gain set. A regime that raises the price of publishing
+weights and lowers the price of a served model has made two changes; what it
+has done to the public is what the gain and loss sets say, and what it has
+done to the parties is what the incidence says. Neither is a summary of the
+other, and the book does not attempt one.
+
+\section{The principle that follows}
+
+The measure yields the book's working principle, and the principle is the
+reason the measure was fixed this way.
+
+A rule set that leaves the public holding nothing in the weights layer and
+everything in the service layer has not reduced risk. It has moved it, and
+moved it to whoever serves the service.
+
+This does not say that the absolute level of risk has risen, and it does not
+say that the closed providers are unsafe. It says that the control has
+changed hands: from a party whose artefacts a third party could in principle
+examine, to a party whose artefacts no third party can examine. That is the
+verifiability gap\idx{Verifiability gap}, and it is a statement about where the law's attention
+lands when it cannot land where it would prefer.
+
+\begin{keytakeaways}
+\item Benefit is a pair, not a number: the change in what the public can
+obtain, do and check, per layer and per jurisdiction, and the change in who
+bears the compliance cost. The two are reported together and never netted.
+\item Two false friends are refused: a regime may make open-weight
+developers worse off while making the public better off, and it may make the
+public better off by making open weights impossible. The second would
+maximise any scalar measure of benefit.
+\item With $G(A_0, A_R)$ the set of layers on which access increased and
+$L(A_0, A_R)$ the set on which it decreased, a regime's benefit is the pair
+$(G, \mathrm{inc})$. Neither set is ever subtracted from the other, and no
+jurisdiction receives a total.
+\item The counterweight sense admits no informative measure that is monotone
+in access, because a regime that prohibited weight publication would have to
+score at least as well as one that left weights unrestricted.
+\item The principle that follows: a rule set that leaves the public nothing
+in the weights layer and everything in the service layer has not reduced
+risk. It has moved it, and moved it to whoever serves the service.
+\end{keytakeaways}

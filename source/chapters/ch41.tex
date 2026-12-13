@@ -1,0 +1,66 @@
+\chapter{Why it is affordable: the apparatus that already exists}
+\label{ch:41}
+
+A duty nobody can discharge is a prohibition with paperwork. The demand of the previous chapter has to survive two questions before it is worth anything: can a provider\idx{Provider} actually do what the duty asks, and what does it cost. On both questions the answer is on the table, and it is better than the sceptic expects.
+
+\section{Three of the five elements are publication}
+
+The five elements divide by cost. The commitment to the served weights is a content digest over the bytes that are served, computed once at release; a digest is among the oldest primitives in the trade, and the cost that matters is the discipline of computing it over the artefact in service rather than over a copy that happens to resemble it. The evaluation artefacts and the incident record are documents the provider has already produced and is already obliged to keep. The Transparency Chapter of the GPAI Code of Practice requires signatories to control their documented information for quality and integrity, to retain it as evidence of compliance with obligations in the AI Act, and to keep previous versions of it for ten years after the model has been placed on the market. Article 55(1)(c) already requires serious incidents to be tracked and documented. The training-data summary is a form the provider already files.
+
+For three of the five elements, then, the price of the duty is the price of publishing what exists. That is a distribution decision, and it is the decision the law has not made.
+
+The fourth element, a checkable summary, is a matter of form rather than of new machinery. The summary has to identify the datasets and their provenance\idx{Provenance} in a machine-readable structure, carry a checksum for the manifest it describes, and be revised when the model is modified after training. A third party then does three cheap things: recomputes a digest over the manifest the provider declares, compares it with the published checksum, and checks the date of last revision against the date of the served version. None of that requires a parameter, and none of it requires the provider to trust the reader.
+
+The fifth element, the audit right\idx{Audit right}, is the one that does not reduce to a machine cost. The reason is not that inspection is expensive. It is that an inspection is only worth the cost when it is independent, and the condition on independence is a matter of law rather than of engineering.
+
+\section{The cryptographic core}
+
+The apparatus that matters is a proof that what is served is what was declared, or what was evaluated. It exists in a specific and recent form. Shang, Yu and Chen, in arXiv:2604.04738, v2 of 7 July 2026, formulate fine-tuning integrity\idx{Fine-tuning integrity}: a cryptographic objective for verifying that a deployed model differs from a trusted base model only within a declared class of admissible updates, without revealing the underlying parameters. The mechanism is a succinct model difference proof, a zero-knowledge protocol that certifies structured parameter drift. It covers three classes of update, norm-bounded, low-rank and sparse drift, which together cover the methods in common use: regularised training, low-rank adaptation and prefix tuning.
+
+The design property is the one a statute can use. Proof size and verification cost depend on the structure of the update rather than on the number of parameters. A provider that can describe its update as falling in one of these classes can produce a proof whose size is a function of the structure of the update and not of the size of the model. This is what distinguishes a commitment to a file from a commitment to a claim: the digest commits to bytes, and the proof commits to a statement about how the bytes came to differ from a trusted earlier state.
+
+The measured costs are as follows. In an end-to-end certification of a 124-million-parameter model across 73 parameter blocks, the aggregated proof is 1.7 MB against 216 MB for the raw parameter difference, a 127× reduction; total verification takes 10.5 ms; and total prover time is about 6.2 minutes on a single CPU core, falling under 30 seconds with block-level parallelism on a multi-core machine. The three costs that matter to a regulator are therefore a megabyte and a half of evidence, eleven milliseconds of checking, and six minutes of machine time that can be parallelised away.
+
+\section{What the proof does and does not certify}
+
+The honest account of the machinery is short, and it should be given before the conclusion is drawn from it. A proof of this kind certifies how the parameters changed. It does not certify how the model behaves. Under a Lipschitz assumption on the model function, a bound on the drift of the parameters implies a bound on the difference in output between the updated and the base model:
+
+\[
+  \norm{\Delta}_F \leq \eps
+  \quad \Longrightarrow \quad
+  \norm{ f(x; W^{*}) - f(x; W_{0}) } \leq L \eps ,
+\]
+
+where $W_{0}$ is the trusted base model, $W^{*}$ the updated one, $\Delta = W^{*} - W_{0}$, $\eps$ the permitted drift and $L$ the Lipschitz constant of the model. The relation is conservative, and the construction does not detect every form of malicious behaviour. A proof is a statement about the shape of a drift, not a certificate of good conduct. The duty of the previous chapter is drafted accordingly: it asks for the artefacts and the audit, not for a certificate of safety that no instrument in the record provides.
+
+The comparison with the cheap alternative is instructive. A hash-based integrity check reduces the communication of an update to 32 bytes, but it carries no structural guarantee: it cannot distinguish a rank-8 low-rank update from an arbitrary modification. That is the whole difference between the first element of the duty and the machinery behind the fifth. A digest tells a reader that something has not changed since the digest was taken. A succinct proof tells a reader that the change has a declared shape. The first is a commitment to bytes; the second is a commitment to a claim about bytes.
+
+The result is not an artefact of a favourable example. The paper establishes a matching lower bound showing that structural assumptions are necessary for succinct verification: without a constraint on the form of the update, a proof that certifies the update cannot be small. The cheapness is a consequence of the structure of the real updates, and the bound says the cheapness cannot be had in general. A statute that asks for a proof of a declared class of update is asking for something that is cheap when the provider is honest about the class and impossible when the provider is not.
+
+\section{Why this matters for the provider nobody can inspect}
+
+The hosted frontier provider has the same problem in a sharper form, and the machinery above is addressed to it. When a lab serves a model that differs from the model it evaluated, the difference is invisible outside the lab. The lab may know exactly what it changed; nobody else can find out. The published evaluation, the incident register and the summary together give a reader the provider's account of the system, and a reader who wants to check the account has nothing to check it against.
+
+This is where the asymmetry of the counter-case meets the apparatus of the remedy. The literature on pre-release risk management for open-weight developers states the asymmetry plainly: ``Unlike closed API deployments, open-weight releases are irreversible: weights cannot be recalled, safeguards cannot be patched, and usage cannot be monitored. The decision must therefore be made prospectively.'' The sentence names the closed deployment as the supervisable alternative. The two properties that produce the asymmetry, revocability and irreversibility, are defined in Chapter~\ref{ch:07}. What the apparatus above adds is a reading of supervisable. A hosted model is supervisable only when somebody outside the provider can check the claim being made about it. The proof makes that check possible for the artefact whose content the provider is least willing to publish, which is precisely the artefact the present law leaves to trust.
+
+\section{The condition on the audit}
+
+The audit right needs one condition, and the condition is the whole of it: the auditor must not be chosen by the audited party. Not the auditor's qualifications, not the scope of the engagement, not the format of the report, but the choice of the person. A right to be audited by one's own auditor is a right to publish a letter.
+
+With the condition met, the rest follows. The regulator, or an accreditation body it designates, selects the auditor. The auditor is given access to the served artefact, to the evaluation artefacts, to the incident register and to the endpoint, under terms of confidentiality the provider does not set alone. The auditor reports to the regulator. The report may say that the served artefact does not match the committed one, that the evaluation describes a different artefact, that the incident register omits an event that the record shows, or that the summary does not cover a dataset the manifest names. The report discloses none of the weights, because the auditor is bound not to disclose them.
+
+That is the sense in which the audit right is not a weight-release duty in disguise. It confers a power of inspection and a duty of report. It creates no redistribution right, no downstream licence, and no publication right over the parameters. A provider that has been audited, and has complied, has discharged the duty and has given nothing away.
+
+\section{What the affordability claim does not say}
+
+Three limits, stated rather than glossed. The measured figures come from a prototype evaluation on synthetic benchmarks and on a model of 124 million parameters; they are a demonstration of feasibility at a scale well below a frontier model, not a cost guarantee at the scale that matters commercially. The zero-knowledge constructions rest on cryptographic assumptions that this book does not audit and that a regulator would have to accept or overrule as a matter of policy rather than of engineering. And the machinery covers updates, not pretraining: it certifies what happened between a trusted base and the served artefact, so it assumes the existence of a trusted base, and for a model trained from scratch the trusted base is the release itself.
+
+None of those limits touches the conclusion, because the conclusion does not rest on the proof. It rests on the division of the five elements into three that cost a hosting decision and one that costs an inspection. The proof is what makes the fourth element of the duty worth drafting at all, because it is the only machinery in the record that lets a provider commit to the shape of what it serves without disclosing what it serves.
+
+\begin{keytakeaways}
+\item Three of the five elements of the duty are publication of documents the provider already produces and is already obliged to keep, including the ten-year retention the Transparency Chapter requires.
+\item A succinct model difference proof costs 1.7 MB of evidence against 216 MB of raw parameter difference, a 127× reduction, verifies in 10.5 ms, and is produced in about 6.2 minutes on a single CPU core or under 30 seconds with block-level parallelism.
+\item The proof certifies the structure of a drift and not the behaviour of a model; under a Lipschitz assumption a drift bound of $\eps$ yields an output bound of $L\eps$, and the relation is conservative.
+\item A digest commits to bytes and cannot distinguish a declared low-rank update from an arbitrary modification. The difference between a commitment and a commitment to a claim is the difference between the first element of the duty and the machinery behind the fifth.
+\item The audit right is worth its cost only if the auditor is not chosen by the audited party, and even then it confers inspection and report, never redistribution.
+\end{keytakeaways}

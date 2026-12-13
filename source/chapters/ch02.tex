@@ -1,0 +1,220 @@
+\chapter{Three things called open}
+\label{ch:02}
+
+\section{Three tests, one word}
+
+Three tests of openness are in the record, and all three are called open.
+They are not the same test. They do not agree about what a release has to
+contain, and the disagreement is not academic: the law uses one of them, and
+the one the law uses is not the one a reader would guess from the word.
+
+The first is the Open Source AI Definition\idx{Open Source AI Definition} 1.0 of the Open Source
+Initiative. The second is the Model Openness Framework\idx{Model Openness Framework} of White and others,
+published as arXiv:2403.13784, which grades a release against seventeen
+components. The third is the test written into the European Union's own AI
+Act, in Article 53(2), which decides when a provider\idx{Provider} of a general-purpose
+model escapes two of the statutory duties that attach to every other such
+provider.
+
+This chapter sets the three side by side and marks where they disagree.
+
+\section{The Open Source AI Definition: permissions}
+
+The Open Source AI Definition 1.0 is built on four freedoms --- use, study,
+modification and sharing --- and it requires three elements to be released:
+data information, code, and parameters.
+
+The first thing to notice is what kind of statement each half makes. The four
+freedoms are permissions: they say what a licence may grant to a recipient.
+The three elements are a disclosure requirement: they say what the publisher
+must put into the world. A permission can be granted over a thing that was
+never published, and a publisher can grant all four freedoms over the
+parameters while publishing neither the code nor the data.
+
+The freedoms test and the audit test therefore come apart. A release can be
+entirely free in the freedoms sense --- anybody may use it, study it, modify
+it and share it --- and still withhold every artefact that a third party
+would need in order to check any claim made about it. Nobody could reproduce
+the training run, inspect the data, confirm the evaluation, or attribute an
+output to a known model. Such a release would satisfy the definition and be
+unauditable at the same time, and nothing in the definition would notice the
+difference.
+
+\section{The Model Openness Framework: completeness}
+
+The Model Openness Framework asks a different question. Instead of asking
+whether a release carries a licence with certain permissions, it asks how much
+of the model development artefact has been made public. It enumerates
+seventeen components, sorts them into three classes, and is explicit about
+the ordering: ``Class III being the least complete and Class I being the most
+complete''.
+
+The classification of the components is the part that matters here. Weights
+are a Class III component. Training code is a Class II component. Training
+data is a Class I component. A release that consists of weights and nothing
+else sits at the bottom of the framework's scale, and the framework says so in
+its own terms; a release that carries the training code and the training data
+reaches the top.
+
+The framework is thus a measure of completeness rather than a gate. It
+describes how much of an artefact is public, graded on a scale, and it is
+used in this book as a measure and never as a legal test. That is the right
+instrument for a survey. It is the wrong instrument for a legal carve-out,
+because a carve-out has to be a question with an answer that a court can
+apply, and a position on a seventeen-point scale is not one.
+
+\section{The law's own test}
+
+The Union's test is in Article 53(2) of Regulation (EU) 2024/1689, in the
+consolidated text of 27 July 2026. The exception it creates is drafted in a
+single sentence, and the sentence contains both the grant and the exception
+to the grant. It relieves providers of models
+``released under a free and open-source licence\idx{Free and open-source licence} that allows for the access,
+usage, modification, and distribution of the model, and whose parameters,
+including the weights, the information on the model architecture, and the
+information on model usage, are made publicly available. This exception shall
+not apply to general-purpose AI models with systemic risks.''
+
+Three things are visible in it. First, the test is a conjunction of a licence
+and an availability statement: a licence that permits access, usage,
+modification and distribution, and public availability of the parameters, the
+information on the model architecture, and the information on model usage.
+Second, the elements the law names are the parameters and two kinds of
+information about the model. Training code and training data are not among
+them, and their absence does not disqualify a release. Third, the exception is
+voided by classification: once a general-purpose model presents systemic
+risks, the gate closes and the statutory stack of Chapter~V attaches in full
+to whoever published the weights.
+
+The law's test is therefore neither the Initiative's test nor the Framework's.
+It does not ask whether the four freedoms exist, and it does not ask how
+complete the released artefact is. It asks whether a qualifying licence
+exists and whether three named things are publicly available.
+
+\section{Where the three disagree}
+
+Set the three side by side and the disagreement is precise.
+
+The Initiative asks a question about permissions and answers it with a
+licence. The Framework asks a question about completeness and answers it with
+a position on a seventeen-point scale. The Union asks a question about public
+availability and answers it with a yes or a no.
+
+None of the three asks the question a verifier asks: whether a third party,
+holding what has been released, could check the claims that have been made
+about the model. The Initiative's test is satisfied by a permission. The
+Framework measures what is present but sets no threshold. The Union's test is
+satisfied by a licence and an availability statement, and is voided for the
+models that matter most.
+
+The gap between those questions is not a drafting oversight, and the evidence
+suggests that releases fall into it routinely. In 2025, over ninety per cent
+of notable industry models were released without training code, and the
+average score on the Foundation Model Transparency Index\idx{Transparency index} fell from fifty-eight
+to forty over the same year, after rising from thirty-seven in 2023
+(Stanford AI Index 2026, chapter 3). The artefacts that would let a third
+party check a release are, in the large majority of cases, not there.
+
+So a publisher can satisfy the law's carve-out with a licence and a public
+download, and keep every artefact that would permit a reproduction. The
+carve-out is defined by a licence and an availability statement, not by
+whether the result can be reproduced by anybody else. Chapter~\ref{ch:13}
+reads Article 53(2) as it stands; this chapter fixes only what the test
+means.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_openness_ladder.pdf}
+\caption{The three tests of openness side by side, and where they disagree.
+The left column gives the question each test asks and the answer it
+produces; the right column marks the releases that satisfy one test and fail
+another. The Open Source AI Definition asks whether the permissions exist,
+the Model Openness Framework asks how much of the artefact is public, and
+Article 53(2) of the AI Act asks whether a qualifying licence and a public
+availability statement are present. The space in which the three disagree is
+the space in which a release can be lawful, free in the freedoms sense, and
+unauditable at the same time.}
+\label{fig:openness_ladder}
+\end{figure}
+
+A publisher who wants the exception has nothing further to do than publish a
+download and a licence. A release that a third party could check would
+require much more, and no instrument in the record requires it.
+
+\section{A release that passes one test and fails the others}
+
+The three tests can be compared on a single hypothetical release, and the
+comparison shows what the disagreement costs.
+
+Consider a model released with its weights, under a licence that permits
+use, modification and redistribution, with a model card that describes the
+architecture and the intended uses, and with the training code and the
+training data withheld.
+
+Against the Open Source AI Definition 1.0, the release fails. Two of the
+three required elements --- code and data information --- are absent, and a
+release that fails the definition is not an open-source release, whatever the
+licence says.
+
+Against the Model Openness Framework, the release sits at the bottom. The
+weights are present and the training code and the training data are not, so
+the release scores on the Class III components and misses the Class II and
+the Class I ones, and the framework's own description of its classes applies
+without qualification.
+
+Against Article 53(2), the release passes. A qualifying licence exists, and
+the parameters, the information on the model architecture and the information
+on model usage are publicly available. On these facts the provider escapes
+the duties in Article 53(1)(a) and (b), until the model is classified as
+presenting systemic risks, at which point the exception is void and the
+whole of Chapter V attaches to the publisher of the weights.
+
+So the release is lawful, free in the freedoms sense over what it does
+publish, and unauditable in the only sense that matters to a reader who
+wants to know whether the claims made about the model can be checked. This
+is not an extreme case invented for the argument. The statistic in the
+Stanford AI Index 2026, chapter 3, that over ninety per cent of notable
+industry models were released without training code in 2025, says that the
+shape of this hypothetical is the shape of the ordinary case.
+
+\section{What the three tests share, and what they leave out}
+
+The three tests have something in common, and it is worth naming, because the
+naming is where this book begins to make its own proposal.
+
+Every one of them is a test of disclosure. Each asks what has been made
+public: the permissions, the components, the parameters and the two kinds of
+information. Disclosure is a necessary condition of verifiability --- there
+is nothing to check that has not been disclosed --- but it is not a
+sufficient one. A disclosure test asks whether the artefacts exist in the
+public domain. A verifiability test asks whether the claims made about the
+model can be checked against what has been disclosed, by somebody who is not
+the provider.
+
+The difference is visible in the case of the hosted model, where nothing is
+disclosed at all. A hosted provider\idx{Hosted endpoint} can disclose everything --- the summary
+of training content, the evaluation report, the incident record, even a
+cryptographic commitment to the weights it serves --- and the served artefact
+still cannot be reached by the person who holds the report. Disclosure does
+not travel along the network, and an audit that depends on the provider's
+continued cooperation is not a check.
+
+That is why this chapter stops where it stops. The three tests in the record
+are tests of openness, they disagree with one another, and the law has
+chosen one of them. What the law has not chosen, anywhere, is a test of
+verifiability. Chapter~\ref{ch:40} sets out what one would look like, and
+Part~VII builds it.
+
+\begin{commonmyths}
+\item An open-weight release\idx{Open-weight release} is an open-source release. They are different
+tests with different elements. The Open Source AI Definition 1.0 requires
+data information, code and parameters; Article 53(2) requires a qualifying
+licence and the public availability of the parameters, the architecture
+information and the usage information, and says nothing about the first two.
+\item A model published under an open licence has been audited. A licence is
+a permission, not an audit, and no release in the survey became auditable by
+reason of the licence alone.
+\item The classes of the Model Openness Framework are a legal test. They are
+a measure of completeness, graded on seventeen components, and the law uses a
+different test altogether.
+\end{commonmyths}

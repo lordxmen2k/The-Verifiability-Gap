@@ -1,0 +1,67 @@
+\chapter{Capability, and the stale-comparison discipline}
+\label{ch:29}
+
+The question this chapter refuses to answer is the one the public most often asks: is the open model as good as the closed one? The refusal is not squeamishness. It is that the answer, in the form it is usually given, is a number without a date attached to it, and a number without a date is not evidence but atmosphere.
+
+What the chapter does instead is state a contract. A comparison between an open-weight model and a closed one means something only when it names the benchmark and the version of the benchmark, the date of each model, the conditions under which each was run, and the source and date of every value reported. A comparison that omits any of these is stale. And a stale comparison is the common error in this field rather than the misleading one: a misleading comparison is rare because it is noticed, while a stale one travels, because a number without conditions can be dropped into any argument.
+
+There is no verified capability series in this book. The ledger names the series as to verify; no such series was read from a primary source while the book was written; and no capability figure is plotted here. The figure that accompanies this chapter sets out the contract and records the absence on its face. That absence is a finding about the state of the evidence, not a gap in the argument, and the last section of this chapter explains why.
+
+\section{The contract}
+
+Five items have to be stated, and none of them is decorative.
+
+The benchmark, and the version of it. A benchmark is a set of items and a version is a set of items with a date. Scores on two versions of the same benchmark are not commensurable, because the item pool has changed underneath the name.
+
+The date of the open model and the date of the closed model\idx{Closed-weight model}. Models are dated artefacts. A score attributed to a model is a claim about a particular set of parameters at a particular time. Where a provider\idx{Provider} serves a continuously updated endpoint, the date that matters is the date of the evaluation rather than the date of the announcement.
+
+The conditions of comparison: quantisation, context, decoding, and the scaffolding around the model, including any tools it is given.
+
+The source of every value, with a date against each. A value must be traceable to a record, and the record must be dated, or it is a recollection.
+
+None of this is administrative. Each item is a place where a comparison can be made to say one thing and mean another, and each is cheap to state: a benchmark name and a date cost a sentence. The items go missing not because they are expensive to produce but because numbers travel without them, and a number without its conditions is cheaper to repeat than to qualify.
+
+\section{Three ways a comparison goes stale}
+
+The first is the moving baseline. Any statement in the form that open models are some number of months behind carries a date in it, whether or not the speaker supplies one. The pre-release threat-modelling literature carried in arXiv:2608.25361 reports an estimate of the lag between open-weight and frontier closed models of between six months and a year, and records that the 2026 International AI Safety Report repeated it. That estimate was true of the models it was computed from. Six months later the frontier has moved on both sides, and the sentence has become a claim about a set of models that no longer exists. Worse, it has become quotable: a reader who meets the figure in two years will take it for a current fact unless the date travels with it.
+
+The second is the incomparable quantisation. A weight release is a distribution format as well as a set of parameters. The same weights served at one precision and served at another are different artefacts that happen to share a name, and a score gap between an open release and a closed endpoint is very often a statement about the format in which the open release was packaged rather than about the training that produced the weights. The same holds for context length, for decoding settings, and for the tools the model is given during evaluation. Two runs that differ in any of these are two evaluations, and a comparison between them reports the difference in conditions rather than the difference in the models.
+
+The third is the promotional selection. The benchmark is chosen after the result is known; the comparator is chosen for convenience; the failures are omitted; and the set of models compared is a selection from the field rather than the field. The study discussed in the next chapter is an instructive case, because it does two things at once. It reports that a maliciously fine-tuned open-weight model fell below the releasing provider's own frontier closed model on the provider's internal evaluations. It also identifies that closed model as one below the Preparedness High capability level for the two risk domains at issue. Both statements can be true at once, and a reader who takes only the first will draw a conclusion that the second qualifies. The choice of comparator is itself a decision that has to be stated, because the choice determines the answer.
+
+\section{A number that travelled}
+
+A worked example comes out of the same record. The pre-release threat-modelling literature reports that, when the provider assessed the tamper resistance of its new open-weight series before the August 2025 release, the open-weight model performed 1.2 percentage points behind the same provider's frontier closed model on a benchmark measuring tacit biological knowledge and troubleshooting, and that other leading open-weight models of the time performed comparably. The same passage notes that the best models on that task, open or closed, were within five percentage points of the provider's estimate of human expert performance, and that the report on which it draws concluded that the release could add new biorisk capability.
+
+Read that passage with the source's own table and the reason for this chapter becomes visible. The provider's study (arXiv:2508.03153) reports the same family of numbers with its variants attached: 68.0 for the release before fine-tuning, 67.0 after the refusal behaviour was removed, 75.4 with browsing added, 75.7 with additional curated biological data, and 76.9 for the frontier closed comparator under the same treatment.
+
+Nothing here suggests that either figure is wrong. The point is that they are variants, and a comparison that reports a small gap without saying which variants it compares has thrown away the conditions that make the gap mean anything. The one-and-a-bit points and the eight-and-a-bit points are not two measurements of one thing. They are measurements of different things, and the sentence that reports the smaller one is the one that will be quoted.
+
+\section{What the evidence does not settle}
+
+Nothing here settles whether an open-weight model is more capable than a closed one, and the book does not need that settled. Three observations follow from the record, and they are enough.
+
+The first is that the question is not decidable on the evidence in hand, because no verified series was read. A claim that would require such a series cannot be made responsibly, and a book that made it would be making it on somebody else's selection and somebody else's dates.
+
+The second is that the argument of this book does not rest on capability parity. If the closed model is stronger, the law does not gate it for being strong. If the open model is weaker, the gate is not thereby justified. The relevant question for a regulator is what can be checked and by whom, not what is stronger, and the instruments in Part III attach to artefacts on the basis of what they are rather than how capable they are. A chapter that wanted to say that open models are now within six months of the frontier would be making a claim about a moving baseline; a chapter that says the law must be able to verify what is served does not depend on that claim at all.
+
+The third is that the absence of a verified series is itself a fact about the field, and it bears on the book's thesis rather than against it. The thesis is that the law gates the artefact whose claims can be checked and leaves the unverifiable one as a matter of trust. If the capability comparison between open and closed models is not settled in the published record, then it is settled neither for the open publisher nor for the closed provider, and no public official can verify either. The same discipline this chapter asks of capability claims applies to the safety claims of the closed model: a claim nobody outside the provider can check has not been established, whichever side of the market it is made on.
+
+\section{What to do with a comparison that arrives}
+
+A comparison that arrives without its conditions should be read for what it is: a statement about the past, made by an interested party, about models whose dates are unstated. It should not be used to support a claim about the present, and it should not be used to support a claim about safety, because a benchmark score is a capability measurement and the question at issue in this book is a verifiability measurement. The next chapter shows the difference: the field's own work on open-weight release\idx{Open-weight release} reports what a determined adversary can extract from a released weight, and it reports it in conditions a reader can check.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_comparison_contract.pdf}
+\caption{What a comparison must state to mean anything, and what a stale one omits.}
+\label{fig:comparison_contract}
+\end{figure}
+
+\begin{keytakeaways}
+\item A capability comparison means nothing unless it states the benchmark and its version, the date of each model, the conditions of each run, and the dated source of every value.
+\item The common error in this field is the stale comparison, not the misleading one, because a number without conditions can be quoted in any argument.
+\item The record contains a one-and-a-bit point gap between an open-weight model and a closed one that becomes an eight-and-a-bit point gap once the variants are named; the conditions, not the models, decide which number is reported.
+\item No verified capability series was read for this book, so the book makes no capability claim, and the figure that accompanies this chapter records that absence.
+\item The book's thesis does not depend on capability parity: what a regulator must be able to check is a different question from which artefact is stronger.
+\end{keytakeaways}

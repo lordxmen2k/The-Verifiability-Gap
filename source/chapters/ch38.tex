@@ -1,0 +1,59 @@
+\chapter{National security against open weights}
+\label{ch:38}
+
+The national security case against open weights is serious, and it is put here at the strength its own literature gives it. Its strongest part is not the proliferation argument, which is old. It is the observation that the people who make the release decision are usually not the people who can afford the evidence the decision needs, and that a rule which loads the burden on them does not reduce the risk it is aimed at. It relocates it.
+
+\section{Irreversible proliferation}
+
+The strategic argument begins with the spread of capability to actors that no state controls, and the RAND volume on the artificial general intelligence race states the security-dilemma version of it with unusual bluntness: ``In the long term, AI systems that are widely available will be capable of intellectual feats that are jealously protected today and would be catastrophic if unleashed on a society with as much exposure to, e.g., pandemics as we face today. But there will be an intermediate period in which only the very most capable AIs are significant game changers for malicious actors, and it matters a lot which safeguards are applied to closed models and which models are open-sourced.``
+
+Three things follow. The first is that the danger is not in the general case but in the extreme tail: the difference between a broadly useful tool and one that changes the calculus of a chemical or biological weapons programme is not a matter of degree. The second is that the difference between a controlled and an uncontrolled holder is not a matter of degree either, which is why the argument is about who holds the capability rather than about how much of it there is. The third is that the same paragraph proposes the remedy the security establishment prefers: ``Standards could be devised to extend this period while society improves its resilience to AI misuse.``
+
+The argument does not claim that open weights are more dangerous than closed models, and the evidence does not support such a claim in either direction. It claims that a release is irreversible, that the population of uncontrolled holders grows without a decision point, and that the only instrument that touches the moment of release has to be used there.
+
+\section{The measured worst case}
+
+The counter-case is not short of evidence, and the best of it is a measurement rather than an argument. Wallace et al., in \emph{Estimating Worst-Case Frontier Risks of Open-Weight LLMs} (arXiv:2508.03153, 5 August 2025), did something that is rarely done: they took a released open weight\idx{Open-weight release} and fine-tuned it, adversarially and with every resource they could bring to bear, to maximise its capability in two domains, biological and cybersecurity, and then compared the result against other open-weight and closed-weight models on frontier risk evaluations.
+
+The result does not support the counter-case's extreme form. The fine-tuned model did not exceed a frontier closed-weight model\idx{Closed-weight model} that itself sat below the high capability threshold for biological and cybersecurity risk, and it did not substantially advance the frontier relative to the other open-weight models it was compared with. The authors recorded that these results contributed to their decision to release. On the one occasion in which the worst case has actually been measured for an open weight, the measurement did not find the catastrophe the counter-case predicts.
+
+The counter-case's answer is that the measurement measures what one team achieved in one environment, not what the capability's ceiling is, and that the ceiling is not observable from outside. That answer is correct. Two further points belong with it. The method is now public: the next actor does not have to rediscover it, and does not have to spend the effort to find it, which is precisely the proliferation the argument describes. And the measurement is of one release; the number of releases is the variable that matters, and the number is not bounded by the quality of any one decision.
+
+\section{No post-deployment safeguards}
+
+The absence of post-deployment controls for a released weight is not a rhetorical complaint; it is the definition of the artefact. The pre-release risk-management literature puts it in one sentence: ``Unlike closed API deployments, open-weight releases are irreversible: weights cannot be recalled, safeguards cannot be patched, and usage cannot be monitored.`` (arXiv:2608.25361)
+
+The same paper draws the defensive consequence without flinching: ``Because open-weight models are structurally afforded less protection, favor attackers in the offense-defense balance, and cannot be recalled, pre-release practices face considerable pressure to get it right.`` And the paper's subject is the decision itself. Its abstract states that its application is ``particularly urgent for open-weight model developers, for whom release decisions are irreversible and must anticipate adversarial reasoning``, and it argues for adversary profiling to be made explicit before an evaluation is run, because the assumptions about the adversary are otherwise left implicit and inconsistent.
+
+This is the hardest part of the counter-case, and it is worth stating exactly why. A release decision is a bet against an adversary who is reasoning about the decision at the same time. The defender has to characterise the adversary in advance --- the paper's six attributes are technical sophistication, prior domain knowledge, organisational capacity, operational infrastructure, financial capacity and time horizon --- and then evaluate against that characterisation. The adversary gets to read the characterisation afterwards. A gate that adds a review period does not alter that asymmetry; only a gate that raises the cost of the attack does, and the cost of the attack is set by the capability, not by the paperwork.
+
+\section{The instrument the counter-case has drafted}
+
+The case has already been turned into statutory language. Section 703 of the SAFE AI Act\idx{SAFE AI Act}, a discussion draft of 2 December 2026, is titled ``Sec. 703. Release of model weights pending remediation.`` Section 205(g) requires that the minimum federal safety requirements ``shall address the release of the model weights of a frontier model``, and that the rules weigh ``the fact that the covered developer cannot reverse it``. Section 4(b)(2) provides that ``Continuing coverage under section 4(b)(2) does not require a covered developer to recall, disable, or retrieve model weights from a person outside its control where it cannot reasonably do so``. The draft also limits itself: ``Nothing in this subsection authorizes a restriction on the release of model weights that is not based on the capabilities of the model within a covered risk domain.``
+
+One qualification attaches to all of this and is not a formality. The draft PDF refuses the network on which this book was compiled; its text has been read through the search index of that document and must be confirmed against the document itself before publication.
+
+Read as a whole, this is the counter-case at its most coherent. The draft does not pretend that the weights can be recalled; it says so and designs around it. It does not pretend that the jurisdiction can supervise a copy; it says so. And it asks for the gate to be capability-based rather than political, which is the one thing a badly drafted gate usually gets wrong. The counter-case has done its homework.
+
+\section{The point the counter-case makes best}
+
+Here is the part of the argument that survives everything this book says, and it deserves to be stated without qualification.
+
+The compliance stack that answers the concerns above is expensive. Pre-release capability evaluation; expert red-teaming; uplift trials; secure release infrastructure; incident reporting; the model documentation and the training-content summary the Union already requires of provider\idx{Provider}s; the records a regulator would need to audit the first. These are priced for the balance sheet of a frontier laboratory. The open-weight publisher is usually not a frontier laboratory. It is a university group, a small company, a single researcher with a grant, a cooperative of a few dozen people. It cannot amortise the stack over a hundred releases; it has one release, and the stack costs more than the release.
+
+So a regime that requires the stack before the release has a consequence that runs against its own purpose. It does not remove dangerous models from the world; it removes the independent production of models from the world, and concentrates the surviving capability in the hands of the publishers who could afford the stack --- which, by construction, are the closed labs and the handful of large firms. The counter-case is right that the decision must be made well, and right that a badly made decision is irreversible. It has not shown that a rule which ensures that only the best-resourced actors ever make such a decision makes the decisions better.
+
+There is a second-order point, and it is sharper. If only the largest actors release, then the only release decisions ever made are the decisions of the actors who are already in the business. The counter-examples disappear. The evidence about which decisions were wrong --- the near-misses, the over-claims, the releases that should have been refused --- is produced by the parties the rule eliminates, and it is exactly the evidence on which a better rule would have to be built. A rule that removes the challengers does not improve the decision; it removes the possibility of finding out that the decision was wrong.
+
+The counter-case has a reply to this, and the reply is the right one. If the gate is to be affordable to small publishers it must be cheap, and a cheap gate is a thin gate. The dilemma is real and this book does not dissolve it. But the dilemma is an argument for making the requirement cheap and its verification public, not an argument for keeping the gate.
+
+\section{What this chapter does not claim}
+
+It does not claim that a released weight is more dangerous than a closed one. The single measured case points the other way. It does not claim that the proliferation risk is speculative; it is a structural consequence of the artefact. It does not claim that the absence of post-deployment safeguards for weights can be fixed; it cannot. It claims that the counter-case is right about the difficulty, wrong about the instrument, and right about a problem the gate it proposes makes worse.
+
+\begin{keytakeaways}
+\item The proliferation argument is structural: a release is irreversible, the population of uncontrolled holders grows without a decision point, and the only instrument that touches the moment has to be used there.
+\item The measured evidence does not support the extreme form of the case. On the one occasion in which the worst case has actually been measured for an open weight (arXiv:2508.03153), the fine-tuned model did not cross the frontier and did not exceed a frontier closed-weight model below the high capability threshold.
+\item The absence of post-deployment safeguards for weights is real and cannot be engineered away. It is the reason the pre-release decision must be made well, and the reason the adversary who reasons about that decision matters.
+\item The counter-case's best point is the cost. The compliance stack is priced for a frontier laboratory, and a rule that only the largest actors can pass concentrates the surviving capability in the hands of the actors whose safety claims nobody outside can check.
+\end{keytakeaways}

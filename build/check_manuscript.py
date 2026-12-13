@@ -97,6 +97,62 @@ def corpus_fragments():
     return docs
 
 
+MATH_COMMANDS = [
+    "sigma", "varepsilon", "vartheta", "varphi", "mathcal", "mathbb",
+    "frac", "sum", "min", "max", "prod", "int", "infty", "neq", "leq",
+    "geq", "approx", "equiv", "propto", "partial", "nabla", "lambda",
+    "mu", "tau", "theta", "alpha", "beta", "gamma", "delta", "rho",
+    "phi", "psi", "omega", "kappa", "epsilon", "hat", "bar", "tilde",
+    "dot", "vec", "cdot", "times", "land", "lor", "oplus", "otimes",
+    "subset", "cup", "cap", "in", "notin", "forall", "exists",
+    "leftarrow", "rightarrow", "Rightarrow", "Leftarrow", "iff", "mid",
+    "parallel", "perp", "Pr", "Tr", "negl", "Adv", "Prob",
+]
+TEXT_MATH = re.compile(r"\\(" + "|".join(MATH_COMMANDS) + r")(?![a-zA-Z])")
+BAD_ACCENT = re.compile(r"\\\.|\\=")
+
+
+def math_spans(text):
+    """The character ranges of a file that are inside mathematics."""
+    spans = []
+    for m in re.finditer(r"\\\[.*?\\\]", text, flags=re.S):
+        spans.append((m.start(), m.end()))
+    for m in re.finditer(r"\$[^$]*\$", text):
+        spans.append((m.start(), m.end()))
+    for m in re.finditer(r"\\\((.*?)\\\)", text, flags=re.S):
+        spans.append((m.start(), m.end()))
+    for m in re.finditer(
+            r"\\begin\{(equation|align|gather|multline|displaymath)\*?\}"
+            r".*?\\end\{\1\*?\}", text, flags=re.S):
+        spans.append((m.start(), m.end()))
+    return spans
+
+
+def math_defects(key, text):
+    """
+    Mathematics written in text mode, and accent commands used in math
+    mode. Both are typesetting faults: a math symbol outside math mode
+    asks the text font for a glyph it does not carry, and an accent in
+    math mode is a command LaTeX refuses.
+    """
+    body = re.sub(r"(?<!\\)%.*", "", text)
+    spans = math_spans(body)
+    found = []
+    offset = 0
+    for number, line in enumerate(body.split("\n"), 1):
+        for m in TEXT_MATH.finditer(line):
+            if not any(a <= offset + m.start() < b for a, b in spans):
+                found.append("%s:%d \\%s in text mode"
+                             % (key, number, m.group(1)))
+        for m in BAD_ACCENT.finditer(line):
+            if any(a <= offset + m.start() < b for a, b in spans):
+                found.append("%s:%d %s in math mode"
+                             % (key, number, m.group(0)))
+        offset += len(line) + 1
+    return found
+
+
+
 def main():
     files = sorted(CH.glob("ch*.tex"))
     check("44 chapter files present", len(files) == 44,
@@ -251,6 +307,13 @@ def main():
                     bad_ids.append("%s: %s (%s)" % (key, token, kind))
     check("every identifier is on the verified list", not bad_ids,
           " | ".join(bad_ids[:10]))
+
+    # ---- mathematics ------------------------------------------------
+    defects = []
+    for key, text in texts.items():
+        defects.extend(math_defects(key, text))
+    check("mathematics is in math mode", not defects,
+          " | ".join(defects[:10]))
 
     # ---- the forbidden ----------------------------------------------
     forbidden = ["obviously", "clearly", "it is easy to see",

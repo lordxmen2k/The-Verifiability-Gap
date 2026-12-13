@@ -1,0 +1,69 @@
+\chapter{The instruments a regulator can actually use}
+\label{ch:08}
+
+This chapter takes the regulator's instrument set apart and asks, of each instrument, a narrow question: can it change what a holder of the capability already holds? The answer for most of the set is no. A recall does not recall. A freeze on a provider\idx{Provider}'s service freezes the provider's service, not the copies. An export control is a jurisdictional instrument and stops at the border. One instrument reaches a released weight, and it is the one that operates before the release.
+
+\section{The instrument set}
+
+A regulator holds a small set of legal instruments, and the set is much the same everywhere: a sanction, which is a payment demanded for a breach; a licence or permit, which is a permission that must be held before an act is lawful; a condition of service, which is a rule attached to the terms on which a service is offered; an injunction, which is an order forbidding an act; a recall, which is an order to bring back a thing already distributed; a freeze, which is an order to hold a thing still; compelled access\idx{Compelled access}, which is an order to produce a thing in a party's possession; and an export control, which is a prohibition on crossing a border with a thing.
+
+Each instrument has three features, and the three are what decide the question. It has a subject: the thing it acts upon, whether a party, an interface, a border or an artefact. It has a reach: which holders it binds, whether one named party, every user of one service, or everyone who ever obtained a copy. And it has a moment: when it operates, whether before the act, during it, or after it. An instrument that has the wrong reach cannot be made to work by a careful statute, and an instrument with the wrong moment cannot be made to work by patience.
+
+\begin{table}[H]
+\centering
+\hyphenpenalty=10000
+\caption{The eight instruments, and what each of them can do to a capability that is already in the wild.}
+\label{tab:instruments}
+\begin{tabularx}{\textwidth}{@{}l P{0.75in} P{1.15in} P{0.95in}@{}}
+\toprule
+Instrument & Acts on & Bits already in the wild & Where it lands \\
+\midrule
+Sanction & the party & No & the price of a future act \\
+Licence & the release & No & before the release \\
+Condition of service & the endpoint & Not the copies & while the service runs \\
+Injunction & the party & Not the file & on notice, where amenable \\
+Recall & the artefact & No & nowhere \\
+Freeze & the endpoint & Not the copies & while the freeze holds \\
+Compelled access & the holder & Only within the forum & over the provider \\
+Export control & the border & Not the copies & at the border \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{The three that fail against bits in the wild}
+
+A recall does not recall. The name promises the one thing the instrument cannot do, because the capability is in the possession of a great many holders, most of them outside the reach of the regulator, and an order to bring it back binds only the party that issues it. The proposed federal instrument states the limit in its own text. Section 4(b)(2) of the SAFE AI Act\idx{SAFE AI Act} discussion draft of 2 December 2026 provides that ``continuing coverage does not require a developer to recall weights it cannot reasonably retrieve from a person outside its control''. The draft, read through the search index of that document because the file itself refuses this network, says in terms that it cannot recall what it has published, and it says so while drafting a release gate.
+
+A freeze on a provider's service freezes the provider's service, not the copies. The subject of a freeze is an endpoint: an interface through which a party offers a capability. The copies of the weights are not the provider's service; they are files that have left the provider, and a holder who has downloaded one has not received the service. A freeze is therefore an excellent instrument against a hosted model and no instrument at all against a released weight, and the difference between the two cases is the presence of an endpoint.
+
+Compelled access reaches the holder of data, and the reach is the forum. Under 18 U.S.C. § 2713 a provider must disclose data in its possession ``regardless of whether such communication, record, or other information is located within or outside of the United States'', and the power is broad because it runs against a single provider that holds a central record. The same power, pointed at a weight in the wild, would have to run against thousands of holders one at a time, most of them beyond the reach of the forum, and no instrument in this book's survey is written to do that. The compelled-access baseline is a power over a provider, and it is the legal reason the hosted endpoint\idx{Hosted endpoint} is a chokepoint\idx{Chokepoint} and the released weight is not.
+
+An export control is a jurisdictional instrument and stops at the border. It binds the transfer of a thing out of a territory, and it says nothing about the thing once it has arrived. The one instrument in this book's survey that ever gated model weights was the Framework for Artificial Intelligence Diffusion at 90 FR 4544 of 15 January 2025, and it gated the weights of closed frontier models; it was revoked by the interim final rule at 91 FR 74970, effective 19 November 2026, which states that ``This IFR revokes the controls on model weights published in the AI Diffusion Rule''. Even the instrument that did reach the weights reached them at a border and reached the closed ones, which is what \ref{ch:12} takes up as evidence about the shape of the law's reach.
+
+\section{Why the failures share a cause}
+
+The failures are not eight separate defects. They share one cause, which is reach. Every instrument in the set that operates after the fact has a reach of one party, one service, or one territory. The reach of a released weight is the world, and no legal instrument in the set has that reach. A sanction prices conduct that is still open: a fine levied on a publisher who has already published collects money from the publisher and leaves the file where it is, which is why the law's money is attached to the pre-release moment, where it can still deter. An injunction binds the party that receives it and stops there; the holding in Bernstein\idx{Bernstein} v. United States Department of Justice, 177 F.3d 1139 (9th Cir. 6 May 1999), is that a licensing scheme of this kind ``operate as a prepublication licensing scheme that burdens scientific expression'', and the phrase is the point: the instrument works on publication, before the speech exists, not on the copies afterwards.
+
+The pattern is therefore not that the law is weak. It is that the law is strong at one moment and weak at another, and the strength and the weakness line up exactly with the moments. An instrument that acts before the act can be aimed at the artefact as it is about to be created, and the party about to create it is a single, known, present person. An instrument that acts after the act can only be aimed at what already exists, and what already exists, in the case of a released weight, is a set of copies held by parties the instrument cannot reach.
+
+
+A licence is the only instrument in the set that can create a decision point in the life of a capability. Every other instrument operates on a state of the world that already exists; the licence is the only one that can be applied to a capability that has not yet escaped, and the only one whose use is therefore a genuine chokepoint. A sanction is the enforcement behind a licence: it is the price of publishing without one, and it is paid by the party that can be made to pay, namely the publisher. The remaining instruments, the condition, the injunction, the freeze and the compelled-access order, act on a party, an interface or a record, and they are the instruments of supervision rather than of release.
+
+Over a hosted service the remaining four compose a workable supervisory scheme. The condition sets the rules on which the service is offered, the injunction stops a practice, the freeze holds an interface still, and compelled access produces the records. Four instruments, four subjects, one endpoint, and every one of them points at a party that is still there to be pointed at. Take the same four instruments and aim them at a file that has been copied to a hundred thousand machines, and each one loses its subject.
+
+Of the eight instruments, the survey contains live examples of five: the classification test and the Chapter V stack of Regulation (EU) 2024/1689 as conditions of release, the incident regimes of the United States states as conditions of service, the export control as a border instrument, and the proposed federal freeze on a release. It contains no live example of a recall. And it contains no example at all of an instrument that lets an outsider verify a claim.
+ A licence is granted before the release and withheld at the moment of publication, so withholding it stops the artefact from moving; that is the form the Union's classification test takes in Article 51 of Regulation (EU) 2024/1689, as consolidated on 27 July 2026, which presumes high-impact capabilities above a stated volume of training computation and carries no carve-out for an open release. A sanction is the enforcement behind a licence: it is the price of publishing without one, and it is paid by the party that can be made to pay, namely the publisher. The remaining instruments, the condition, the injunction, the freeze and the compelled-access order, act on a party, an interface or a record, and they are the instruments of supervision rather than of release.
+
+A provider who does both is regulated twice, and the two halves of the law do not agree with each other. The service-side instruments reach the provider at any time; the release-side instruments reach it only before publication; and the provider's capability sits in two distributions with two different coefficients, as \ref{ch:07} showed. The law's hands point in opposite directions, and the provider is in the middle.
+
+\section{What the set does not contain}
+
+One absence carries the rest of the book. None of the eight instruments creates an audit right\idx{Audit right} over the artefact a provider serves. The strongest of them, compelled access, produces the provider's records to the regulator; it does not give any third party the means to check that the artefact being served is the artefact that was evaluated. A licence can require an evaluation before the release, and a condition can require a report afterwards, and neither of them makes the claim checkable by somebody outside the provider. A third party who wants to verify a claim about a hosted model has no instrument in this set at all: there is no process, no standing, no standard, and no remedy.
+
+The instruments of this chapter can supervise a service and gate a publication. They cannot do the one thing the deeper claim of this book asks for, and the reason is visible in the table: every one of them addresses a party, an interface, a border or a moment, and not one of them addresses a claim.
+
+\begin{commonmyths}
+\item A recall recalls. A recall is an order to a party, and the party can comply with it only over the copies it can reach. The proposed federal draft concedes the point in terms.
+\item A freeze on the provider freezes the weights. A freeze reaches an endpoint. The copies that were taken from it are files held elsewhere, and the holder of a file has not received a service.
+\item Because a released weight cannot be withdrawn, the law is powerless about it. The law is powerless about it afterwards, and it is not powerless about it before: the instruments that reach a publication are the instruments that operate on the moment of publication.
+\end{commonmyths}

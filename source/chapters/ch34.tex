@@ -1,0 +1,70 @@
+\chapter{Clipper: the escrow that was approved}
+\label{ch:34}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_encryption_arc.pdf}
+\caption{The 1993 to 1998 arc, from dated instruments: the proposal at 58 FR 40791, the approval of FIPS 185 on 9 February 1994 and its effect on 11 March 1994, the exploratory workshop of 30 August 1995, the escrow licensing of 13 December 1996, and the encryption items rule of 22 September 1998.}
+\label{fig:encryption_arc}
+\end{figure}
+
+In 1993 and 1994 the United States did what the counter-case in the preceding chapter recommends. It reached the moment of publication and it gated it. The rulemaking succeeded; the escrow\idx{Key escrow} did not exist. Both halves of that sentence are in the record, and the record is unusually complete: the proposal, the comments, the analysis of the comments, the approval, the specifications, and the later licensing rules are all published in the Federal Register, and they are read here from the Federal Register itself.
+
+The episode is the closest thing the regulation of artificial intelligence has to a controlled experiment, and its result is the reason this book argues for a different instrument. The state demonstrated that it can reach the publication moment. What it demonstrated at the same time is that reaching the moment is the easy part.
+
+\section{The proposal and the approval}
+
+The Escrowed Encryption Standard\idx{Escrowed Encryption Standard} was proposed at 58 FR 40791, on 30 July 1993. The approval notice of 9 February 1994 records the sequence in its own words: ``On July 30, 1993, notice was published in the Federal Register (58 FR 40791) that a Federal Information Processing Standard for EES was being proposed for Federal use.``
+
+The comment record was large and hostile. The notice states that ``Comments were received from 22 government organizations in the United States, 22 industry organizations and 276 individuals``, that 225 of the individual comments had been forwarded by the Electronic Frontier Foundation, and that ``Nearly all of the comments received from industry and individuals opposed the adoption of the standard, raising concerns about a variety of issues including privacy; the use of a secret algorithm; the security of the technology; restrictions on software implementation; impact on competitiveness; and lack of procedures for escrowing keys.``
+
+NIST reviewed the comments, recommended that the Secretary of Commerce approve the standard as a Federal Information Processing Standards Publication, and prepared a detailed justification document for the Secretary's review. The approval notice, published at 59 FR on 9 February 1994 under FR Doc. 94-2919, RIN 0693-AB19 and Docket No. 930659-4017, carries one line that settles what kind of instrument this was: ``EFFECTIVE DATE: This standard is effective March 11, 1994.``
+
+This is the part of the story that is usually told correctly. The state did not lose the rulemaking. A proposed standard was published for comment; the comments were analysed and published; a recommendation was made to a Secretary of Commerce; a justification document went into the public record; the Secretary approved; the standard took effect on schedule; and its specifications were published in the Federal Register alongside the announcement. By every measure of institutional competence, this was a success, and the state ended up with exactly the instrument it wanted: a Federal Information Processing Standard, issued under the Computer Security Act, binding on federal agencies that chose to use it.
+
+\section{What the instrument did, and what it did not do}
+
+Two features of the approved standard decide the outcome, and both are stated in the approval notice itself.
+
+The first is that it did not mandate. ``This standard does not mandate the use of escrowed encryption devices by Federal government agencies, the private sector or other levels of government. The use of such devices is totally voluntary.`` The mechanism the state built was a procurement hook, and nothing more. The notice says the purpose of the standard is ``to facilitate the acquisition of devices that implement escrowed encryption techniques by Federal government agencies``, and that it ``provides a mechanism for Federal government agencies to use when they wish to specify key escrowed encryption as a requirement in their acquisition documents.`` A private party was free to ignore the whole apparatus. NIST estimated the cost of establishing the escrow system at approximately fourteen million dollars and the cost of operating the escrow facility at approximately sixteen million dollars a year; those figures were spent on a system whose use no one was obliged to adopt.
+
+The second is what the standard left unpublished. The device was to combine a symmetric-key algorithm with a Law Enforcement Access Field, a transmitted blob from which the session key could be recovered, and the key material itself was to be split into two components held by two escrow agents and released only on a showing of lawful authorisation. The notice states that ``The specific operations of the SKIPJACK algorithm and the LEAF creation method are classified and hence are referenced, but not specified, in this standard.`` The part of the system that a buyer, a user or an outside reviewer could not examine was the part that determined whether the scheme worked.
+
+NIST's response to the comment on the secret algorithm was that ``There are no trap doors or any known weaknesses in it``, and that ``the classified algorithm has been examined by independent experts.`` The examination was published at the conference on computer and communications security in 1994, in a paper by Matthew Blaze\idx{Blaze} with the DOI 10.1145/191177.191193, and it found a protocol failure in the transmitted field: the Law Enforcement Access Field could be sent without a valid key, so that what the scheme called escrow was not escrow. The remedy was a revised protocol. The remedy broke the thing the escrow was for.
+
+\section{Two and a half years later}
+
+On 30 August 1995, at 60 FR 45143, NIST announced a meeting for 15 September 1995 at the Gaithersburg Hilton Hotel, and the notice describes it in one line: ``NIST announces an exploratory workshop to develop federal standards for key escrow encryption, specifically to include software implementations.`` The notice also records, in parentheses, that the hardware-based FIPS 185 was ``the only FIPS-approved key escrow technique`` in existence.
+
+Read those two facts together. On 11 March 1994 the standard took effect. On 30 August 1995 the agency that had approved it was still convening an exploratory workshop to develop standards for the subject, two and a half years later, and the only approved escrow technique that existed was the hardware standard whose protocol had failed. An exploratory workshop is not a rulemaking, a procurement mandate or an operating escrow. It is the sound of an agency deciding what the problem was.
+
+The machinery of the gate was still being assembled. On 13 December 1996, at 61 FR 65462, the Bureau of Export Administration imposed national security controls on key escrow encryption equipment and software, and provided that ``key escrow encryption software is subject to the EAR even when made publicly available.`` On 30 December 1996, at 61 FR 68572, encryption items were transferred from the United States Munitions List to the Commerce Control List. On 22 September 1998, at 63 FR 50516, the encryption items rule recorded where the policy had ended up: ``Several commenters also encouraged the administration to make clear that it had moved beyond key escrow to key recovery in its policy.`` The escrow was not merely unavailable in practice. It had been abandoned as the mechanism.
+
+\section{The lesson, stated carefully}
+
+The lesson of this episode is easily stated and easily got wrong, so it is worth stating exactly.
+
+The state won the rulemaking. A proposed standard was published, commented on, justified to a Secretary, approved, published with its specifications, and made effective on time. That is what a state looks like when it does the thing it decided to do, and the instruments it produced were legitimate and durable in their own terms.
+
+The state lost the capability. There was no working escrow. Not a broken escrow, not an escrow with a contested design, not an escrow awaiting legislation: no escrow. The 1993 and 1994 documents describe a system that was to exist; the 1995 document describes a workshop about whether it could.
+
+So the thing that failed was the escrow and not the instrument. That distinction decides what the episode predicts for artificial intelligence. It is evidence that a state can reach the publication moment of an irreversible artefact, and that the reaching is achievable by ordinary administrative means. It is not evidence that a gate on publication reduces risk, because the risk in question was supposed to be reduced by the escrow, and the escrow never came. Three conditions have to hold for a gate to be worth anything, and the FIPS 185 record shows all three failing in turn: the mechanism must be technically sound in the part the publisher is not permitted to publish; it must be cheap and usable enough that the population it is meant to govern adopts it rather than routes around it; and it must be politically durable, which in this case it was not, because the instrument that made the exception available was withdrawn within four years.
+
+And there is a fourth condition, which this book thinks is the one that matters most for the question now before us. A gate that requires the state to hold the thing it is claiming to gate is a gate that requires the state to become the thing it is trying to contain. The escrow agents were to be designated by the Attorney General, and the key components were to sit with them. The state was to become the custodian of every key in the country in order to be the party that could open any communication. That is not a detail of the 1990s. It is the shape the question takes every time a regulator is asked to gate an artefact it cannot recall, and it is one of the reasons the question is better answered by a duty to produce evidence than by a duty to withhold a file.
+
+\section{What the episode decides for this book}
+
+Two conclusions, and no more.
+
+First, the counter-case's premise is demonstrated by the record. The state can reach the publication moment, and it can build a rule that reaches it. That much is settled, and this book does not argue otherwise.
+
+Second, the outcome of the experiment was decided by the quality of the gate and not by the existence of the rule. What decides the outcome is whether the instrument the law builds at the publication moment is technically sound, affordable, durable, and does not require the regulator to become the custodian of the thing it regulates. On all four counts the 1990s instrument failed, and the failure was not an accident of politics but a design that could not have succeeded.
+
+The lesson for artificial intelligence is therefore not that publication gates are impossible. It is that a publication gate is an engineering problem before it is a legal one, and that a law which reaches the publication moment and then finds it has built a gate that nobody can pass, or that only the largest actors can pass, has not reduced anything. It has changed who holds the capability. Which is the subject of the next chapter, because the First Amendment has something to say about it, and has not yet been asked.
+
+\begin{keytakeaways}
+\item The Escrowed Encryption Standard was proposed at 58 FR 40791 on 30 July 1993, approved at 59 FR on 9 February 1994, and took effect on 11 March 1994. The state won the rulemaking.
+\item It never had a working escrow. Two and a half years after the standard took effect, at 60 FR 45143 on 30 August 1995, NIST was still convening an exploratory workshop on the subject, and the hardware standard whose protocol had failed was the only approved escrow technique in existence.
+\item The approval notice says so itself: the standard ``does not mandate the use of escrowed encryption devices``, and their use ``is totally voluntary``. The mechanism was a procurement hook, and the escrow agents were to be designated by the Attorney General.
+\item What failed was the escrow, not the instrument. The lesson is not that publication gates are impossible but that a gate is an engineering problem before it is a legal one, and that a gate only the largest actors can pass changes who holds the capability without reducing what anyone can do with it.
+\end{keytakeaways}

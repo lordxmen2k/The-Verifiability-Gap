@@ -1,0 +1,78 @@
+\part{The Physics of Distribution}
+\chapter{Revocability and irreversibility}
+\label{ch:07}
+
+This chapter states the two properties on which the book's argument rests, and proves the small result that carries them. Both properties belong to the way a capability is delivered. Neither belongs to a policy, and neither is a claim about anybody's intentions. A capability is revocable when a supervisor can withdraw it from the people who hold it; it is irreversible when no supervisor can. The rest of this book is the working out of one sentence: a supervisor's action space depends on whether there is an endpoint to close.
+
+\section{The two deliveries}
+
+Every regime surveyed in this book meets the same capability in one of two ways. The first is a hosted endpoint\idx{Hosted endpoint}: the provider\idx{Provider} runs a service, the user reaches the capability through a network interface, and every use of it passes through an interface the provider controls. The second is a released weight: the provider publishes a file, and the capability reaches the user by copying. The second distribution has an owner but no operator. Nobody is obliged to keep serving anything, no intermediary stands between the file and the user, and there is no endpoint at all.
+
+The distinction has nothing to do with the size of the capability, the identity of the developer, or the quality of the model. The same weights, holding the same capability, delivered the first way and the second way, produce two different regulatory worlds. An owner of a released weight may be an institution with lawyers, a compliance department and a published safety framework; it has no duty of care over the copies, and no machinery for discharging one. A regulator's reach stops at the owner's premises, and the copies are everywhere else.
+
+The difference shows up in what a supervisor can do next. Over a hosted service the supervisor holds a lever: suspend the interface, condition the service, compel a disclosure, or fine the party, and the capability leaves the hands of every user at once. Over a released weight the supervisor has the same instruments and none of the levers, because there is no interface to suspend and no party that holds the copies. The instruments do not change; the artefact they attach to does.
+
+A third case sits between the two and turns out to matter. A provider may serve a model and publish its weights as well, holding the same capability twice, in two distributions with different coefficients. Such a provider is supervisable through its service and gateable through its publication, and the law's two hands point in opposite directions at once. \ref{ch:08} takes up what becomes of a supervisor who can act on one distribution and not on the other.
+
+\section{Definitions, and the quantity that matters}
+
+Take a capability $c$, a set of artefacts $A$ through which $c$ reaches people, and a set of holders $U$. The delivery map gives each holder a share of the capability at each time; write $h(u,t)$ for the share of $c$ that holder $u$ holds at time $t$, with $1$ for the whole capability and $0$ for none. The supervisor's action space, written $\mathcal{S}(D)$, is the set of interventions open to a regulator over that distribution $D$: suspending an endpoint, compelling a disclosure, licensing a release, fining a party, seizing a file under the law of the forum. The word supervisor is used throughout this book for any authority with power over a distribution, whether or not it has acted.
+
+Call a distribution $D$ revocable if there is an action $\sigma$ in $\mathcal{S}(D)$ and a time $t$ after the release such that $h(u,t) = 0$ for every holder $u$. Call it irreversible if there is no such action: for every $\sigma$ and every $t$, some holder still holds a positive share of $c$. The word irreversible is used in a technical sense throughout, and it means no more than this. It says nothing about thermodynamics, and it says nothing about the capability itself.
+
+Not every action in $\mathcal{S}(D)$ removes a whole capability, and the quantity that matters is a fraction rather than a yes or a no. The survival fraction $s(D)$ is the share of the capability that survives the strongest action the supervisor has:
+
+\[
+  s(D) = \min_{\sigma \in \mathcal{S}(D)}
+  \frac{\sum_{u \in U} w(u)\, h_{\sigma}(u)}
+        {\sum_{u \in U} w(u)\, h(u)} \,.
+\]
+
+Here the sums run over the holders, $w(u)$ is the weight of holder $u$, and $h_{\sigma}(u)$ is the share that $u$ keeps after the action $\sigma$ has been taken. The irreversibility coefficient of this book is $i(D) = s(D)$. Its values follow from argument in the cases that matter. It is zero for a hosted endpoint, because one suspension empties every holder's share. It is one for a released weight, because no available action reaches the copies. It is one half for a provider that both serves a model and publishes its weights, because closing the service takes back the served half of the capability and leaves the published half in the world.
+
+\section{The result}
+
+\begin{theorem}{Endpoint criterion and copy criterion}
+Let $D$ be a distribution of a capability $c$ with holder set $U$, weights $w(u)$ and share map $h$.
+
+(i) If every artefact of $D$ reaches its holders through a single interface $e$ under the provider's control, and suspending $e$ lies in $\mathcal{S}(D)$, then $i(D) = 0$ and $D$ is revocable.
+
+(ii) If some holder $u^{*}$ holds a complete copy of $c$ in an artefact that no action in $\mathcal{S}(D)$ can reach, then $i(D)$ is at least the weight of that holder's share over the total weighted share, which is positive; $D$ is not revocable; and if that copy carries the whole capability, then $i(D) = 1$ and $D$ is irreversible.
+\end{theorem}
+
+\begin{proof}
+(i) Take $\sigma$ to be the suspension of $e$. After $\sigma$ no holder reaches any artefact of $D$ through $e$, so $h_{\sigma}(u) = 0$ for every $u$, and the numerator of the ratio in the definition of $s(D)$ is zero. The minimum over actions is therefore at most zero, and no share is negative, so $s(D) = 0$ and $i(D) = 0$. A distribution whose coefficient is zero has an action that removes the capability from every holder, which is the definition of revocability given above.
+
+(ii) Let $u^{*}$ be the holder of the unreachable copy. No action in $\mathcal{S}(D)$ touches it, so $h_{\sigma}(u^{*}) = h(u^{*})$ for every $\sigma$. The numerator of the ratio is therefore at least $w(u^{*}) h(u^{*})$, while the denominator is the total weighted share, and every value of the ratio is at least the positive quantity $w(u^{*}) h(u^{*})$ over that total. The minimum is positive, so $i(D) > 0$; no action empties every holder, and $D$ is not revocable. When the unreachable copy carries the whole capability, the denominator equals $w(u^{*}) h(u^{*})$, every value of the ratio is exactly one, and $i(D) = 1$: the distribution is irreversible.
+\end{proof}
+
+Two corollaries carry the book. The first: the same capability, delivered two ways, in the same jurisdiction and the same year, yields $i(D) = 0$ and $i(D) = 1$. What differs is not the capability, the developer or the state, but the delivery. The second: because the instruments available to a supervisor are functions of i(D), a state that wants to supervise a capability after its release must either keep the delivery revocable, by hosting it or by holding a chokepoint\idx{Chokepoint} on it, or reach forward and act at the moment of publication. The second alternative is what this book calls a gate. A supervisor of a hosted service acts after the fact; a supervisor of a released weight can only act before.
+
+\section{What the law has on each side}
+
+The endpoint criterion has a statutory counterpart, and the statute is explicit about it. Under 18 U.S.C. § 2713, the compelled-access baseline of a hosted service, a provider must disclose data in its possession ``regardless of whether such communication, record, or other information is located within or outside of the United States''. The power is not confined by the seat of the data; it runs against the holder of the service. That is what makes a hosted endpoint a chokepoint a supervisor can close, and it is why the hosted model is supervisable at all.
+
+The released weight has no counterpart. The file sits in the possession of a great many holders, most of them outside the regulator's reach, and no instrument in this book's survey gives a supervisor power over it. The proposed federal instrument says as much in terms. Section 4(b)(2) of the SAFE AI Act\idx{SAFE AI Act} discussion draft of 2 December 2026 provides that ``continuing coverage does not require a developer to recall weights it cannot reasonably retrieve from a person outside its control''. The text of that draft is read through the search index of the document, because the file itself refuses this network; four of its sections are cited in this book and no others.
+
+One asymmetry in that sentence is worth noting, because it runs against the argument of this chapter. The publisher can act on the copies in a way the supervisor cannot. It can ask for them to be deleted, it can change the licence, it can decline to answer questions about them, and it can publish a successor. None of those is an instrument of supervision, and none of them binds a holder who never agreed to anything. The recall that the regulator cannot issue, the publisher can perform, which is why a regulator reaches forward to the moment of publication rather than to the moment of recall.
+
+The asymmetry is not an invention of this book. The pre-release threat-modelling literature for open-weight publishers states it in terms that flatter the argument: ``Unlike closed API deployments, open-weight releases are irreversible: weights cannot be recalled, safeguards cannot be patched, and usage cannot be monitored. The decision must therefore be made prospectively'' (arXiv:2608.25361). The field's own work on the risk of an open release names the closed deployment as the revocable alternative and calls the decision prospective. This book takes that asymmetry as its premise and asks what it does to the law.
+
+\section{What the coefficient does not say}
+
+It says nothing about whether either artefact is safe, and nothing about the probability of harm. A coefficient of zero would be recorded for a harmless model and for a dangerous one alike, and a coefficient of one says only that no supervisor can take the capability back. The claim this book makes is narrower and colder. The asymmetry is not a reason to prefer one artefact over another, and it is not a reason to host rather than publish. It is a description of where a supervisor's instruments reach, and therefore of which artefact a law will reach for when it wants to act. The rest of this part works out that consequence; \ref{ch:11} tests it against the instruments as they stand, and \ref{ch:12} generalises it.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_revocability.pdf}
+\caption{A capability over time under a regulator's control, and a weight release over the same interval: at the moment the regulator acts, the hosted capability is withdrawn from every holder and the released capability is not withdrawn at all.}
+\label{fig:revocability}
+\end{figure}
+
+\begin{keytakeaways}
+\item Revocability and irreversibility are properties of a distribution of a capability, not of a policy. A capability is revocable when one action can withdraw it from every holder.
+\item The irreversibility coefficient i(D) is the share of the capability that survives the strongest action the supervisor has: zero for a hosted endpoint, one for a released weight, one half for a provider who both serves and publishes.
+\item The endpoint criterion and the copy criterion are proved above. They make the asymmetry a consequence of delivery rather than of intention, and they make the supervisor's action space a function of i(D).
+\item A supervisor of a hosted service acts after the fact; a supervisor of a released weight can only act before. The instruments that follow from the second situation are examined in \ref{ch:08}.
+\item None of this says that either artefact is safe. It says where the law's instruments reach, and the argument of this book follows the reach.
+\end{keytakeaways}

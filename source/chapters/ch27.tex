@@ -1,0 +1,67 @@
+\part{The Evidence}
+
+\chapter{The Foundation Model Transparency Index}
+\label{ch:27}
+
+The measurement this chapter reports runs against the direction of the regulatory conversation, and it is the first evidence in this part of the book that does. The Foundation Model Transparency Index\idx{Transparency index} is the only multi-year series that scores what model developers actually publish. Its average score rose from 37 in 2023 to 58 in 2024 and then fell to 40 in 2025. That is a fall in disclosure, measured on a fixed instrument, in the space of a year.
+
+It is not a measurement of safety, and nothing in it should be read as one. The index scores the disclosure record: what is published about a model, how it was built, and what its publisher intends to do with it. A safety claim that nobody outside the provider\idx{Provider} can check has not been established, and a transparency score is not a safety score. The index is evidence about the written record and nothing else.
+
+\section{What the index counts}
+
+The index scores developers rather than individual models. It evaluates disclosure across three stages of the model lifecycle. Upstream covers what goes into building a model, including training data, labour and compute. Model covers what is disclosed about the system itself. Downstream covers what happens after release, including monitoring and impact reporting. The edition published for 2026 is the third of the series.
+
+The unit of analysis matters for everything that follows. A developer with a dozen models is scored once; a developer with one is scored once. The index therefore measures the practice of an organisation rather than the properties of an artefact, and a movement in the average can come from a change in the organisations scored as easily as from a change in what they publish. That is a property of the instrument rather than a defect in it, and it bounds what the series can carry.
+
+The series is also not a panel. The instrument was revised between editions, and the index does not report a fixed set of developers whose scores are followed year by year. A reader who wants to know whether disclosure fell should therefore read two things: the direction of the average, and the dispersion behind it. Finer claims are unestablished, and this book does not make them.
+
+Two properties of the instrument belong on the table before its numbers are read. The first is that it is produced by an organisation with no commercial relationship to the models it scores, and it is the only artefact in the whole record in which the safety case of a model is read by somebody outside the provider. That is the structural feature this book asks the law to create, arrived at by other means and on a sample of thirteen developers. The second is that the index is an aggregate. It scores a developer, so it cannot be used to certify a particular model, and it records whether a thing is disclosed without recording whether the disclosure is true. A score is a count of published statements, not a check on them.
+
+\section{What the fall says}
+
+Three things follow from the series, and they are worth separating.
+
+The first is the direction. Between the 2024 and 2025 editions the average fell by eighteen points, after a rise of twenty-one. Whatever else is true of the industry, the disclosure that a stranger could read went down. The public account of the same period ran the other way: documentation was said to be becoming a standard practice, model cards the vehicle for disclosing a model's capabilities and limitations, and the frontier said to have moved from opacity to accountable publication. On the instrument the index uses, the account and the record diverged.
+
+The second is the dispersion behind the average. The score chart for the 2025 edition lists thirteen developers. The leader is at 95 and the second at 72; the rest occupy the twenties, the thirties and the teens, with two at 14. The mean of those thirteen scores is about forty-one and their median is thirty-five, and the index's headline average of forty sits inside that pair. The three leaders, at 95, 72 and 66, pull the average above the median, so the developer in the middle of the table scores five points below the figure the series reports. The fall is a movement of the middle of the distribution rather than the departure of one unusually transparent organisation. And the range across developers, eighty-one points from 14 to 95, is wider than the movement in the average itself, which is why an average is the wrong summary on which to build an argument.
+
+The third is the pattern by dimension, and this is where the measurement bears on the book's argument. The index's own account of the 2025 edition identifies the weakest area as upstream, particularly training data and the resources used to build models. The dimension figures give the same answer in numbers. Across the developers scored, disclosure of data properties averages 15 per cent, usage data 25 per cent, compute 26 per cent, impact 29 per cent and data acquisition 31 per cent. Downstream mitigations average 75 per cent, acceptable use policies and release information 69 per cent each, and model behaviour policies 67 per cent.
+
+The two lists are near mirror images. What a developer intends to do after the release --- its policies, its mitigations, its monitoring --- is disclosed well. What went into the model --- the data, the compute, the provenance\idx{Provenance} --- is disclosed badly. The distinction matters because the two kinds of disclosure are not equally available to anyone outside the provider. A downstream mitigation policy is a promise, and a promise is checked only by waiting to see whether it is kept. A statement about training data is a claim about a past that no third party can inspect, because no third party holds the training set.
+
+The index therefore does not measure one thing called transparency. It measures the gap between the part of the safety case made of assertions about what will happen and the part made of assertions about what already happened. The second is the part a duty of verifiability would reach. The first is the part it cannot.
+
+A fourth observation concerns the composition of the fall. The 2024 average of 58 was an average over a population whose membership this book cannot see; the 2025 average of 40 is an average over the population charted above, whose leaders are at 95 and 72. A fall in an average between two differently constituted populations is evidence that the measured average fell. It is not, on its own, evidence that any particular developer disclosed less in 2025 than in 2024, and the book does not claim it is.
+
+\section{What the fall does not say}
+
+The fall does not establish that disclosure was adequate in 2024, and the reading in which 58 represents a good state from which the industry has fallen should be refused. Nothing in the record shows that the 2024 cohort was better in kind rather than better in quantity. The honest statement is that the direction of the measured series is down, that its dispersion is wide, and that the composition of the scored population moved with the instrument.
+
+The fall also does not mean that disclosure has stopped improving where disclosure is compelled rather than volunteered. The 2025 edition notes that developers who publish transparency reports, and developers who have signed under the Union's AI Act, tend to perform better, along with open model developers and enterprise providers. Legal exposure and public reporting both push disclosure up. That is the ordinary effect of a compliance regime, and it is why the documentation duties of Chapter V of the AI Act matter even to a model that will never be offered in the Union: a duty to document is the one limb of the safety case that somebody with no relationship to the developer can read at all.
+
+The Union's own documentation duty is aimed at the weak spot the measurement identifies. Article 53 requires every provider of a general-purpose AI model\idx{General-purpose AI model} to make publicly available a sufficiently detailed summary of the content used for training. The dimension the duty addresses is the dimension the industry fills least well when nobody makes it fill, which is an argument for the duty and an argument against any assumption that the market will supply the summary on its own.
+
+One finding here cuts against the book's own framing, and it is stated at full strength because a book that hides it is not readable as evidence. The index does not exempt the developers who serve models through an endpoint. They are scored in the same columns, on the same instrument, and the 2025 edition's reading is that open model developers tend to perform better. On the measure of disclosure, the side of the market this book argues the law favours is the side that publishes more. That is a finding about paperwork and not about safety, and it cuts both ways. It supports the case for a verifiability duty\idx{Verifiability duty} that binds both sides. It also undercuts any account of the compliance stack as a way of buying information that the industry withholds when nobody makes it publish.
+
+Nothing in this chapter says that a closed model\idx{Closed-weight model} is unsafe. Nothing in it says that an open release is safe. A well-documented model is not thereby a safe model, and a poorly documented one is not thereby a dangerous one.
+
+\section{Why the record bears on the argument}
+
+The instruments surveyed in Part III assume a disclosure baseline. A duty to evaluate before release, a duty to document, a duty to report an incident afterwards: each presupposes that the party bearing the duty is producing, and can produce, a record. The measurement above says the baseline is thinning, and thinning fastest in the dimension that describes a model's inputs, which is where the duties of Chapter V attach. Chapter \ref{ch:14} sets out that stack. The index says that the publisher to whom it reaches has been documenting less, not more, over the two years in which the stack was being written.
+
+There is a second reason the series matters, and it is structural rather than moral. The index scores disclosure, which is the one part of the safety case a stranger can read at all. It is the closest the measurement literature has come to the thing this book argues is missing on the other side of the market, which is an outside party's ability to check a claim. And it is not enough. An average of forty on a scale of completeness is not a third party who can reproduce a result, and the weakness by dimension is exactly where reproduction would begin. It is better than nothing. It is not an audit.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_transparency_index.pdf}
+\caption{The Foundation Model Transparency Index series.}
+\label{fig:transparency_index}
+\end{figure}
+
+\begin{keytakeaways}
+\item The Foundation Model Transparency Index rose from 37 in 2023 to 58 in 2024 and fell to 40 in 2025; the direction of measured disclosure is down.
+\item The index scores developers, not models, on a revised instrument, and reports no fixed panel; the fall is a change in the measured average, not proof that disclosure was adequate in 2024.
+\item What developers intend to do downstream is disclosed well, with downstream mitigations averaging 75 per cent; what went into the model is disclosed badly, with data properties averaging 15 per cent.
+\item The 2025 edition's own reading is that open model developers disclose more than the developers who serve endpoints, which cuts against any account of the compliance stack as a way of buying withheld information.
+\item A transparency score is not a safety score, and nothing in the index bears on whether any artefact is dangerous.
+\end{keytakeaways}

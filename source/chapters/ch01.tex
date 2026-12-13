@@ -1,0 +1,209 @@
+\part{The Question}
+
+\chapter{The question the book answers}
+\label{ch:01}
+
+\section{The answer, up front}
+
+The title of this book is a question, and a book that asks a question owes its
+reader the answer before the argument begins. The answer is that the coming
+global regulation of artificial intelligence is more likely to benefit the
+closed-weight laboratories, at the expense of the open-weight ones, and that
+it will do so for a structural reason rather than a political one.
+
+The reason is short. A hosted model is revocable. A regulator that wishes to
+act against a model offered through an endpoint can act after release: it can
+sanction the operator, require a change of behaviour, suspend the service,
+close the endpoint, and the capability is withdrawn from every user at once. A
+released weight is not revocable. The bits are out, and they do not come back.
+No sanction reaches them, and there is no endpoint to close. A supervisor who
+cannot act after the fact has one place left to stand, which is before the
+fact. The law therefore reaches forward and gates the publication, and the
+compliance stack lands on whoever publishes weights --- which is mostly not
+the frontier laboratories. The frontier laboratories hold the same capability
+in a revocable form, which they can gate per user and per jurisdiction.
+
+The deeper claim follows from that one sentence, and it is the claim the book
+is actually about. The law gates the one artefact whose claims can be
+checked, and leaves the unverifiable one as a matter of trust. A safety report
+about a closed model\idx{Closed-weight model} is true of the model that was evaluated. Nothing in the
+instruments surveyed here obliges anybody outside the provider\idx{Provider} to check that
+the artefact actually served is the artefact that was evaluated. The gap
+between what the law verifies and what it merely believes is the policy
+problem this book tries to name, and it has a remedy that costs very little: a
+duty of verifiability, not a duty to publish weights.
+
+\section{What the claim is about, and what it is not}
+
+The claim is narrow, and it is stated here because the subject invites a
+larger and worse-argued claim.
+
+The claim is about verifiability and auditability. It is not that closed
+models are unsafe, and it is not that open weights are safe. It is that a
+safety claim which nobody outside the provider can check has not been
+established. A closed model may be perfectly well behaved; the point is not
+its behaviour but the epistemic status of any account of it. An open weight\idx{Open-weight release}
+may be dangerous; the point is that a third party can, in principle, reach the
+artefact and examine it, and the law's own duties treat that possibility as
+the exception rather than the rule.
+
+\begin{takeaway}{The scope of the claim}
+The claim of this book is about verifiability and auditability. It is not a
+claim that closed models are unsafe, and it is not a claim that open weights
+are safe. It is the claim that a safety claim nobody outside the provider can
+check has not been established, and that the coming regulation establishes it
+for the artefact that can be checked and leaves the other to trust.
+\end{takeaway}
+
+The claim is also not that any jurisdiction has set out to favour the
+laboratories. The instruments follow the artefact, and the artefact decides.
+Nothing in the drafting requires a legislature, a regulator or a court to
+have formed a view about the relative merits of the two ways of distributing a
+capability; the asymmetry appears because a released weight is the only
+artefact the law can still reach, and the instruments that reach it were
+written for that purpose. The test of the claim is behavioural rather than
+psychological, and it is stated in Chapter~\ref{ch:11}: if a regime had
+chosen the closed model, the closed model would have found itself gated too.
+No regime in the survey does.
+
+\section{Three terms that must be fixed first}
+
+The question has three terms in it, and each of them is contested in the
+literature and in the public argument. Each is given a chapter of its own in
+this part, because the question cannot be answered until all three are fixed.
+
+An \emph{open-weight release} is a release in which the trained parameters of
+a model are made public, so that any third party may obtain them and run them
+without the developer's permission and without becoming a customer. What
+accompanies the weights is a separate question. A release may carry
+everything needed to reproduce it, or it may carry the weights and nothing
+else; much of the writing on the subject treats the two cases alike, and the
+law does not. Chapter~\ref{ch:02} fixes the term against the three tests
+that are in the record.
+
+A \emph{regulatory duty} is an obligation imposed by a legal instrument on a
+specified person, containing a specified obligation, and attaching a specified
+consequence to non-compliance. The word regulation covers four kinds of
+instrument whose capacities differ by an order of magnitude, and only two of
+them can withhold a permission. Chapter~\ref{ch:03} separates them.
+
+The \emph{public's access} is the set of things that a member of the public,
+without being a customer of the developer and without the developer's
+permission, can obtain, do, and check. Access is not one thing. A person may
+be able to run a model and unable to check what it does; able to check a model
+and unable to obtain it; able to obtain a model and unable to publish a
+derivative of it. Chapter~\ref{ch:05} measures access on six layers and
+explains why the result is a tuple and never a score.
+
+These three terms are fixed before the argument starts, and the order is not
+accidental. A question of the form who benefits cannot be answered while open
+is a marketing word and regulation is a synonym for policy. Chapter~\ref{ch:04}
+then fixes the fourth term, the one the title turns on: what benefit must
+mean before it can be measured.
+
+\section{Four senses of benefit, and the two the book refuses}
+
+Benefit is the word in the title that carries the most weight and the least
+definition. Four senses are in circulation.
+
+(i) The public gains access: the things the public can obtain, do, and check
+grow.
+
+(ii) The public gains a counterweight to the closed laboratories: the
+distribution of capable models becomes less concentrated, and the public
+acquires something to hold against the providers of hosted models.
+
+(iii) Open-weight developers gain: the developers who publish weights are
+better off.
+
+(iv) Closed-weight developers gain: the developers who serve models over a
+network are better off.
+
+The book measures (i) and (iv), and reports them together and separately. It
+refuses (ii) and (iii) as claims, and the refusals are the honest core of the
+thesis rather than a rhetorical move.
+
+Sense (ii) is refused because the quantity it names is not a function of
+access. A regime that prohibited the publication of weights altogether would
+maximise the counterweight, because the only rival to the closed laboratories
+would have been removed from the distribution. The sense is therefore
+anti-monotone in the very thing the book measures: a rule set that destroyed
+open weights would score maximally on it. A measure that scores the
+elimination of the weights layer\idx{Weights layer} as the greatest public benefit cannot be
+placed beside a measure of access, and the two could only be combined by
+silently trading one against the other. The book makes that trade visible
+instead of making it silently. Sense (ii) also carries a second question,
+which is against whom the counterweight is held, and the jurisdictions in the
+survey do not share an answer to it.
+
+Sense (iii) is refused because it is a claim about private rents, and the
+question the title asks is about who the rules will serve. It is also not
+independent of sense (i): a regime may make open-weight developers worse off
+while making the public better off, because the compliance cost\idx{Compliance cost} of a
+published weight falls on the publisher, while the public's gain may arrive
+in the service layer\idx{Service layer}. Senses (iii) and (i) can move in opposite directions,
+and combining them requires a conversion from money to access that the book
+refuses to assume and that no instrument in the record supplies. The incidence\idx{Incidence}
+of the compliance cost is therefore reported as a second quantity, and never
+netted against access.
+
+What remains is a pair of measurements: the change, per layer and per
+jurisdiction, in what the public can obtain, do, and check; and the change in
+who bears the cost of compliance. The second measurement is what turns the
+first into a finding about beneficiaries rather than a finding about
+restraint. Chapter~\ref{ch:04} states the measurement formally, and shows why
+the two refused senses cannot be made measurable as they stand.
+
+It is worth being explicit about what a finding of benefit under this
+measure does and does not say. It does not say that a regime is good, or
+that the public is safer afterwards, or that the compliance stack was
+unnecessary. It says that the public's position on named layers has moved in
+a stated direction, and that the cost of the regime has fallen on named
+parties. Those are claims a reader can check against the instruments, which
+is the only kind of claim a book on the law should make about the law.
+
+\section{What the book will show}
+
+The rest of the book is the working out of that answer, and a reader is
+entitled to a map before the map is made. Part~II establishes the physics:
+what revocability and irreversibility are as properties of an artefact, which
+of a regulator's instruments survive contact with bits in the wild, and the
+consequence that a supervisor of a released weight can act only before the
+release. Part~III reads the instruments themselves. Part~IV measures them
+across jurisdictions, on the six layers. Part~V collects the evidence that
+the survey itself does not supply. Part~VI states the case for restriction at
+full strength, and takes the national security argument in both directions.
+Part~VII sets out what could be built instead.
+
+Two chapters in this part do not appear in the index of most books on the
+subject, because they are about method: Chapter~\ref{ch:04}, on what benefit
+must mean, and Chapter~\ref{ch:05}, on the layers and on the measure. They
+are here because the book's central claim is empirical --- that access was
+removed from one layer and left in another --- and an empirical claim needs an
+instrument that can be argued with.
+
+The claim can be wrong in public, and the book is built so that the error can
+be located. Chapter~\ref{ch:06} states, in advance, the three findings that
+would falsify it; Chapter~\ref{ch:44} states them again at the end, so that
+a reader who reaches the last page can check the verdict against the terms on
+which it was made.
+
+\begin{keytakeaways}
+\item The answer, up front: the coming regulation is more likely to benefit
+the closed-weight laboratories, because a hosted model is revocable and a
+released weight is not, so the law must gate what it cannot recall.
+\item The claim is about verifiability and auditability. It is not that closed
+models are unsafe, and it is not that open weights are safe. A safety claim
+that nobody outside the provider can check has not been established.
+\item Three terms are fixed before the question can be asked: what an
+open-weight release is (Chapter~\ref{ch:02}), what a regulatory duty is
+(Chapter~\ref{ch:03}), and what the public's access is
+(Chapter~\ref{ch:05}).
+\item Of the four senses of benefit, the book measures the public's access
+and the closed-weight developers' position, and refuses the counterweight
+sense and the open-weight-developer sense as claims, because the first is
+anti-monotone in open access and the second has no access-profile referent.
+\item The law gates the artefact whose claims can be checked and leaves the
+unverifiable one as a matter of trust. The remedy the book proposes is a
+duty of verifiability, not a duty to publish weights.
+\end{keytakeaways}

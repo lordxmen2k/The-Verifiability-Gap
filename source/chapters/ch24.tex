@@ -1,0 +1,76 @@
+\chapter{The United States: the state layer}
+\label{ch:24}
+
+The most binding domestic layer in the survey lies inside a single federation. Five state legislatures have legislated on artificial intelligence while the federal government of the same country has moved the other way, and their instruments are, taken together, more restrictive than anything the federal government has enacted. The clearest statement of what they want is a clock rather than a gate: a developer whose model causes a critical incident\idx{Serious incident} has seventy-two hours to tell the State. That duty is the nearest thing in the record to the duty this book argues for. It is also the clearest evidence for the distinction the survey turns on, because the state layer regulates applications and the use of systems rather than models, and because none of its five instruments takes any control at all over the release of a weight.
+
+That is the claim of this chapter. The state layer is the second most binding in the survey after the Union, level with Korea and China at degree 3, and it is the layer in which the difference between a regime that regulates models and a regime that regulates applications is sharpest. Its two frontier statutes, in New York and California, reach the developer in the information layer\idx{Information layer}, where the artefact produced is a document addressed to the State; its three use-and-deployment statutes, in Texas, Colorado and Illinois, bind whoever operates a system inside the state; and all five act after the fact, so that nothing in the layer binds a developer before publication. The layer produces the report this book wants and not the weight it does not.
+
+\section{The layer under the federal one}
+
+The federal layer is the context and the contrast. Executive Order 14365, Ensuring a National Policy Framework for Artificial Intelligence, of 11 December 2025, sets out a minimally burdensome national framework and a task force in the Department of Justice to challenge state AI laws, and America's AI Action Plan of July 2025, in its Pillar I, encourages open-weight and open-source development. Neither is a statute, and the only federal instrument that ever gated the release of model weights has been withdrawn: the interim final rule at 91 FR 74970, effective 19 November 2026, records that ``This IFR revokes the controls on model weights published in the AI Diffusion Rule.'' The count of American AI legislation is the largest in the world, and the series says of the country that ``federal policy shifted toward deregulation even as state legislatures passed a record number of AI-related bills''. The shift is real, and so is the divergence: the federal layer of the survey is scored at degree 2 and the state layer at degree 3, and the two point in opposite directions at the same time.
+
+\section{New York and California: the frontier statutes}
+
+Two of the five instruments reach a model, and both are recent. New York's RAISE Act\idx{RAISE Act}, S6953B/A6453B, was announced on 19 December 2025. The announcement sets out what the Act requires of a frontier developer: published safety frameworks; a report to the State of a critical incident within seventy-two hours; a power for the Attorney General to sue; and a new oversight office in the Department of Financial Services. The enrolled text of the Act refused the network this book was written on, so the fact and the date of the announcement are what is asserted here, and nothing about the enrolled text is asserted beyond them. The survey scores New York on the announced provisions, and the qualification travels with the score.
+
+California's instrument is the Transparency in Frontier AI Act, SB 53, of 29 September 2025. It requires a published safety framework, it establishes the CalCompute consortium, and it provides a mechanism for reporting critical safety incidents. The difference between the two statutes is worth naming, because the survey's numbers for them differ: New York's information layer is scored 3 and California's 2, which on the survey's scale is the difference between a duty whose artefact is available only on request and a duty that produces a published artefact. Both carry the same addressee\idx{Addressee}, the authority, and the same moment, after release.
+
+What the two regimes produce is what matters. A safety framework is a developer's account, in advance, of what it will do. An incident report is a developer's account, after the event, of what happened. Neither is a claim that a third party can check, and the survey's addressee field records the difference: New York and California both carry a verifiability gap\idx{Verifiability gap} of 1.00, the highest value on the scale, which means that every duty either statute addresses runs to the State and none runs to the public. The states have written the duty this book wants, and they have written it so that the person best placed to check it --- the public, and any researcher who would care to run the evaluation --- cannot see it.
+
+\section{Texas, Colorado and Illinois: the use-and-deployment statutes}
+
+Texas is the largest of the three and the clearest case, because its enrolled bill could be read. Texas TRAIGA\idx{Texas TRAIGA}, HB 149, as enrolled, is a use-and-deployment statute, with a testing programme and the Texas Artificial Intelligence Council. Its applicability is set by Sec. 551.002, which reaches a person who promotes, advertises or conducts business in Texas, who produces a product or service used by Texas residents, or who develops or deploys an AI system in Texas. Subtitle D carries the Chapters 551 and 554, and Chapter 554 creates the Council. Two absences are as consequential as the provisions: the enrolled bill contains neither the word frontier nor a threshold in floating point operations. The statute's subject is the use of a system, and the survey scores it 2 on the service layer\idx{Service layer} and nothing at all on the weights layer\idx{Weights layer}.
+
+Colorado's SB 24-205, the Colorado AI Act, is a statute with consumer-protection duties whose effective date has been deferred. The survey scores it at degree 3 and reports the deferral, so that a reader does not mistake a statute whose duties have not begun for one that binds today. Illinois' HB 3773 is in force with effect from 1 January 2026 and takes the service layer at 2.
+
+All three have the same shape. They bind whoever operates a system inside the state, and the territorial reach of the instruments is set by use: Texas's applicability test catches a person whose product is used by Texas residents whether or not the system is served from Texas, and Illinois' statute binds the same kind of actor with no frontier condition at all. A publisher of weights who serves nobody in the state is outside that reach, and a hosted provider\idx{Provider}\idx{Hosted endpoint} who serves everybody in it is inside it. That is the distinction the whole survey turns on, visible inside one country's statutes.
+
+\section{The six-tuple for the state layer}
+
+The five instruments together produce the tuples below, each on the six layers in order --- weights, compute, service, information, derivatives, research --- for a publisher of a frontier model that releases its weights.
+
+\begin{table}[H]
+\centering
+\caption{The five state instruments, their six-tuples, and the layer each reaches.}
+\label{tab:us_state_tuple}
+\hyphenpenalty=10000
+\begin{tabularx}{\textwidth}{@{}P{0.95in} P{1.95in} P{1.3in}@{}}
+\toprule
+Jurisdiction & Six-tuple & Layer reached and control \\
+\midrule
+New York & (0, 0, 0, 3, 0, 0) & information, 3 \\
+California & (0, 0, 0, 2, 0, 0) & information, 2 \\
+Texas & (0, 0, 2, 0, 0, 0) & service, 2 \\
+Colorado & (0, 0, 2, 0, 0, 0) & service, 2 \\
+Illinois & (0, 0, 2, 0, 0, 0) & service, 2 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Two features of the table are the finding, and neither is an artefact of the scoring. The first is that the weights layer is zero in all five, and not by accident: not one of the five instruments mentions a weight, a parameter, a file, or the act of publication. The two statutes that come nearest to the frontier reach it only in the information layer, where the artefact is a document rather than a model, and the three that address systems do not mention the model at all. The second feature is the moment. Every rule in this layer acts after release: there is no evaluation to pass before a release in any of the five states, no framework to publish before a release, and no authority with the power to stop a publication. The gate index\idx{Gate index} of the state layer is therefore zero, and its instruments are reports about a past event rather than conditions of a future one.
+
+The incidence\idx{Incidence} tells the same story from the other side. For each of the five jurisdictions the control exercised over a publisher of weights equals the control exercised over a provider of the same capability hosted as a service, and the incidence is 1.00. That equality deserves a word, because it is not the neutrality of a regime that has weighed open weights and decided to treat them equally. It is the equality of a regime that does not reach the artefact: the duty attaches to the operation of a system, so the two publishers are treated alike because the law binds a deployment rather than a model.
+
+\section{A report is not a weight}
+
+The clearest duty in this layer is the duty the book wants. A framework is a commitment made in advance of the event; an incident report is a record made after it, with a deadline and an addressee; both are produced to a known form, by a named officer, on pain of a named sanction. That is the shape of a duty that can be audited, because it names the artefact, the moment and the holder. What it is not is a duty that anybody outside the State can check. New York's frameworks are published, and the announcement does not say to whom; the incident report goes to the State; the Attorney General's power to sue is a power exercised in the State; the oversight office sits in the Department of Financial Services. The largest systems operating under these statutes rest, at the moment of their most serious failure, on what the State is told.
+
+This is where the survey's comparison earns its keep. The Union regulates models, and its incidence over an open-weight publisher of a frontier model is 1.17: the publisher bears seventeen per cent more control than the provider of the same capability as a hosted service (Chapter~\ref{ch:21}). China regulates applications, and its incidence is 0.25, the hosted provider carrying four times the control (Chapter~\ref{ch:25}). The state layer regulates applications, and its incidence is 1.00, because it does not reach far enough to reach either publisher hard. Three regimes, three shapes, and the difference between them is not the ambition of a legislature but the artefact that the instrument names.
+
+Suppose the same duties ran to the public instead of to the State. A framework would be published in full rather than filed; an incident report would be published within the same seventy-two hours, in the same form, by the same officer; and the evaluation behind the framework would be one that any third party could rerun. Nothing in that arrangement is expensive. The artefacts already exist, because the State receives them, and the additional cost of publishing a document that has been produced anyway is the cost of publishing it. The verifiability gap in this layer is a fact about addressees rather than about burden, and the addressee is the one thing a legislature chooses for free.
+
+In the state layer the open-weight publisher and the hosted provider of the same capability carry the same control, both of them zero at the moment of publication, and the one thing the layer produces is a safety framework and a seventy-two-hour report to the Attorney General that nobody outside the State is entitled to read.
+
+\begin{keytakeaways}
+
+\item All five state instruments score degree 3, and none of them takes any control over the weights layer. The New York and California statutes reach the developer in the information layer, at 3 and 2; Texas, Colorado and Illinois bind the service, at 2.
+
+\item The New York RAISE Act is read through its announcement of 19 December 2025, because the enrolled text refused the network this book was written on. The seventy-two-hour report, the Attorney General's power to sue and the oversight office in the Department of Financial Services are the announced provisions, and the qualification travels with the score.
+
+\item Texas TRAIGA as enrolled is a use-and-deployment statute with a testing programme and the Texas Artificial Intelligence Council. It contains neither the word frontier nor a threshold in floating point operations.
+
+\item Every rule in the state layer acts after release, so the gate index of the layer is zero, and the incidence of each state jurisdiction is 1.00.
+
+\item The verifiability gap of New York and California is 1.00: the states have written the duty this book argues for --- a framework, a report with a deadline, an officer to receive it --- and addressed it to the State, so that the record of the most serious failures is one the public may not read.
+
+\end{keytakeaways}

@@ -1,0 +1,228 @@
+\chapter{What would falsify this book, and the plan of the argument}
+\label{ch:06}
+
+\section{Three findings that would falsify it}
+
+This book states in advance what would show it to be wrong, so that the error
+can be located rather than argued about. Three findings would do it. Each is
+stated as precisely as the instruments allow.
+
+\subsection{First: a weight-release gate applied to closed providers at the same intensity}
+
+The first falsifier is a regime that applies a weight-release gate to closed
+provider\idx{Provider}s at the same intensity as it applies to open ones.
+
+The test is behavioural, and it is stated in Chapter~\ref{ch:11}: for each
+regime in the survey, is there a duty that binds a provider of a hosted
+frontier model at the moment of publication, of comparable intensity to the
+duty that binds a publisher of open weights? If there is, the asymmetry this
+book is about does not hold in that regime, and the survey's finding of
+systematic asymmetry is wrong.
+
+Intensity is the operative word, and the reason is that a gate and a
+framework are not comparable. Requiring a closed provider to publish a
+safety framework, as several regimes now do, does not withhold the
+capability and does not put the release behind a permission: the model is
+served while the duty is discharged. A gate does. The difference between the
+two is the difference between a duty and a chokepoint\idx{Chokepoint}.
+
+The record contains one instrument that has ever placed a control on model
+weights, and it is worth noticing what became of it. The controls on the
+weights of closed frontier models published at 90 FR 4544 were revoked by
+the interim final rule at 91 FR 74970, effective 19 November 2026, which
+recorded that ``This IFR revokes the controls on model weights published in
+the AI Diffusion Rule.'' The control reached the closed laboratories, and it
+was withdrawn. Had any regime applied a comparable gate to a closed provider
+and kept it, the first falsifier would have fired. None does.
+
+\subsection{Second: access removed in the weights layer with no offsetting gain}
+
+The second falsifier is empirical, and it is the one that would falsify the
+book's second claim, that the regimes benefit the public. If the survey
+found a jurisdiction in which access was removed from the weights layer\idx{Weights layer} and
+no other layer improved, the regime would be simply restrictive: it would
+take from the public in the layer where the public could check the
+laboratories, and give nothing back. The book's answer would then have to be
+restated as a claim that nobody benefits, which is a different claim and a
+weaker one.
+
+In the notation of Chapter~\ref{ch:04}, the falsifier fires if there is a
+jurisdiction $J$ and a regime $R$ such that $A_R(\ell) > A_0(\ell)$ at the
+weights layer, while $A_R(\ell') \geq A_0(\ell')$ for every other layer
+$\ell'$. The book reports the gain and the loss sets side by side for every
+jurisdiction precisely so that this conjunction can be evaluated rather than
+assumed.
+
+\subsection{Third: a closed provider that permits independent verification today}
+
+The third falsifier is a fact about the world rather than about a regime: a
+closed provider that permits independent verification today.
+
+Concretely, a provider of a hosted frontier model that, as of 13 December
+2026, supplies to an auditor it does not control a cryptographic commitment
+to the weights it serves, the evaluation artefacts, the summary of training
+content, the incident record, and an audit right\idx{Audit right} that does not require the
+release of anything. Such a provider would have closed the verifiability gap\idx{Verifiability gap}
+on its own account, and the remedy this book proposes would be redundant
+there: a duty of verifiability would then be a floor for others rather than
+the instrument that makes the closed model\idx{Closed-weight model} checkable.
+
+The machinery for part of this already exists, and it is cheap. Work on
+verifiable constraints on model updates, published as arXiv:2604.04738,
+reports that a proof aggregating the difference between two parameter sets
+takes 1.7 MB against the 216 MB of the raw parameter difference, a
+127-fold reduction, with total verification taking 10.5 milliseconds; the
+prover takes about 6.2 minutes on one CPU core, and under 30 seconds with
+block-level parallelism. The apparatus is not the obstacle. What the
+falsifier asks is whether any provider has begun to use it.
+
+\section{How the falsifiers are tested}
+
+Each of the three findings has a documentary answer, and the design of the
+survey is what makes them answerable.
+
+The first is tested instrument by instrument. For each regime, the question
+is whether any duty in it binds a provider of a hosted frontier model at the
+moment of publication at comparable intensity to the duties that bind a
+publisher of open weights. That is a question about the text of each rule
+and about the moment each rule is exercised, both of which the survey
+records, and Chapter~\ref{ch:11} runs it.
+
+The second is tested by the layer gap. The survey reports the mean degree of
+control over each layer, and it reports the change in each layer between the
+baseline and the regime, so that the conjunction in the second falsifier can
+be evaluated for every jurisdiction and not merely asserted for the survey
+as a whole. Chapter~\ref{ch:26} is where the result is set out.
+
+The third is tested against the instruments as they stand, and its result is
+a list of absences: the duties the survey found, and the duty it did not
+find. Chapter~\ref{ch:19} collects them, and they are the same list that
+Chapter~\ref{ch:40} answers.
+
+\section{What would not falsify it}
+
+It is worth saying what the book survives, because a falsification test that
+is too loose is no test at all.
+
+A regime that removes access in the weights layer while improving the
+public's position in the service layer\idx{Service layer} falsifies nothing: that is the
+asymmetry the book predicts. A regime that makes open-weight developers
+worse off while making the public better off falsifies nothing: that is the
+false friend of Chapter~\ref{ch:04}. A strong and well-documented national
+security case for restricting weight releases falsifies nothing: Part~VI
+states that case at full strength and weighs it.
+
+A finding that closed models are dangerous would falsify nothing either.
+The book does not claim that they are safe, and the remedy it proposes is
+stronger, not weaker, if they are dangerous. What the book claims is that
+the danger of a closed model is not established while the danger of a
+published weight can be examined, and that a regime which gates the
+examinable and trusts the inexaminable has its priorities inverted.
+
+\section{What being wrong would cost}
+
+A last honesty, about the consequences of the first falsifier and of the
+third.
+
+If the first falsifier fires, the book's diagnosis is wrong: the asymmetry
+is not structural, and a regime has found a way to treat a hosted provider\idx{Hosted endpoint}
+and a weight publisher alike. The diagnosis would have to be rewritten, and
+the symmetry it found would have to be explained.
+
+The remedy would survive its diagnosis. A duty of verifiability --- a
+commitment to the served weights, the evaluation artefacts, the incident
+record, and an audit right that does not depend on releasing anything ---
+is owed by a hosted provider whether or not the asymmetry exists. It is owed
+because a safety claim that nobody outside can check has not been
+established, and that argument does not depend on the comparative finding. A
+reader who rejects the comparison in this book and accepts the
+epistemological claim will find the prescription in Part~VII still there,
+and will find it still cheap.
+
+\section{The plan of the argument}
+
+The book has seven parts and forty-four chapters, arranged as an argument
+rather than as a survey of sources.
+
+Part~I, The Question, is this part: it fixes the terms, fixes the measure,
+and states the falsifiers.
+
+Part~II, The Physics of Distribution, supplies the argument the rest of the
+book depends on. Chapter~\ref{ch:07} defines revocability and
+irreversibility as properties of an artefact and works out what each permits
+a supervisor to do afterwards. Chapter~\ref{ch:08} takes the regulator's
+instruments one by one and asks which of them survive contact with bits in
+the wild. Chapter~\ref{ch:09} shows why the law concentrates at the moment
+of publication. Chapter~\ref{ch:10} argues that the asymmetry is structural
+rather than conspiratorial. Chapter~\ref{ch:11} states and runs the
+falsification test of the first finding above, and Chapter~\ref{ch:12}
+states the chokepoint principle.
+
+Part~III, The Instruments, reads the law: the classification test and the
+open-source exception in Chapter~\ref{ch:13}, the obligations that attach to
+a publisher in Chapter~\ref{ch:14}, the code of practice and the amending act
+in Chapter~\ref{ch:15}, the federal turn in Chapter~\ref{ch:16}, the state
+layer in Chapter~\ref{ch:17}, the sections of the federal discussion draft
+that can be cited in Chapter~\ref{ch:18}, and the absences, in
+Chapter~\ref{ch:19}: what none of the instruments says.
+
+Part~IV, The World Survey, measures. Chapter~\ref{ch:20} states the method
+and what it cannot see, the jurisdictions follow, and Chapter~\ref{ch:26}
+reports the volume of instruments and the layer gap.
+
+Part~V, The Evidence, tests the survey against the record: the transparency
+indices in Chapters~\ref{ch:27} and \ref{ch:28}, the discipline a capability
+comparison must observe in Chapter~\ref{ch:29}, diffusion and uplift in
+Chapter~\ref{ch:30}, the compliance cost in Chapter~\ref{ch:31}, and what
+the evidence settles in Chapter~\ref{ch:32}.
+
+Part~VI, The Counter-Case, states the case for restriction at full strength
+in Chapter~\ref{ch:33}, the precedent in which a state tried this move and
+lost in Chapters~\ref{ch:34} to \ref{ch:36}, the national security argument
+in both directions in Chapters~\ref{ch:37} and \ref{ch:38}, and the
+synthesis in Chapter~\ref{ch:39}.
+
+Part~VII, The Instruments We Could Build, sets out the remedy: the
+verifiability duty in Chapter~\ref{ch:40}, why it is affordable in
+Chapter~\ref{ch:41}, the access ladder as a drafting instrument in
+Chapter~\ref{ch:42}, what a reader does on Monday in Chapter~\ref{ch:43},
+and what would change the verdict in Chapter~\ref{ch:44}.
+
+\section{How the book can be wrong in public}
+
+Every rule in the survey carries the citation of the instrument it came from
+and the locator within that instrument, so that any single entry can be
+checked against the primary text without reading the rest of the book. The
+ledger of sources that accompanies the book records not only the instruments
+that were read but the ones whose primary documents could not be obtained,
+and the identifiers that turned out to be wrong.
+
+That is the whole apparatus of falsification. Three findings would sink the
+argument, they are stated in advance, and they are restated at
+Chapter~\ref{ch:44}, so that the verdict at the end of the book can be read
+against the terms on which it was made.
+
+And the falsifiers are cheap to re-run. Each of them is a question about
+a text that can be read again, and a reader who disagrees with a conclusion
+here does not have to accept it: the rule set behind it is given, the
+citation of each rule is given, and the profile it produces can be
+recomputed.
+
+\begin{keytakeaways}
+\item The book's falsifiers are stated in advance: a regime that gates the
+release of closed providers at the same intensity as it gates open weights; a
+survey that finds access removed in the weights layer with no offsetting gain
+elsewhere; and a closed provider that permits independent verification today.
+\item Intensity, not existence, is the test for the first falsifier. A
+published safety framework is a duty; a gate on the release is a
+chokepoint, and only the second withholds the capability.
+\item The one instrument that ever controlled model weights, at 90 FR 4544,
+reached the closed laboratories and was revoked at 91 FR 74970 on
+19 November 2026.
+\item The book survives a regime that is restrictive in the weights layer
+and generous in the service layer, a strong national security case for
+restriction, and any finding that closed models are dangerous.
+\item The plan is seven parts: the question, the physics of distribution, the
+instruments, the world survey, the evidence, the counter-case, and the
+instruments that could be built.
+\end{keytakeaways}

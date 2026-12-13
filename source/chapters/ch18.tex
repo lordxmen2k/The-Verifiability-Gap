@@ -1,0 +1,63 @@
+\chapter{The instruments that reach the model}
+
+\label{ch:18}
+
+\section{Two federal instruments, from opposite ends}
+
+Two instruments in this survey reach a model, and they reach it from opposite ends. One reaches forward to the moment of publication: it treats the release of model weights as the thing to be regulated, and it holds a release while a remediation is pending. The other reaches backwards from the service: it compels a provider\idx{Provider} of a remote computing service to disclose what it holds, and it is indifferent to where the data is. Neither of them reaches a weight that has already been released into the hands of a third party, and the space between them is where this chapter ends up.
+
+\section{The draft that reaches the release}
+
+The SAFE AI Act\idx{SAFE AI Act}, in the form of the discussion draft of 2 December 2026, is the only instrument in this book that regulates the release of weights as such. Its text has to be handled carefully, and the qualification travels with every statement made about it. The document is a discussion draft and not an enacted law. The PDF refuses the network this book was written from, and the four sections read below were read through the search index of that document rather than from its pages, and have to be confirmed against the document before publication. Nothing about the draft's penalty schedule, its thresholds, or its effective dates is stated here, because none of it was verified here.
+
+Because the text was reached through the index of a document that this network cannot fetch, the four sections are quoted here in short fragments rather than in full, and the surrounding provisions have not been collated. A reader who needs the language exactly should take it from the draft itself, and should treat the fragments below as the parts of the instrument this book was able to confirm.
+
+Section 205(g) is the rulemaking instruction. The rules ``shall address the release of the model weights of a frontier model'' to persons outside the covered developer and its affiliates, and the provision lists the considerations that the rules must take into account in establishing capability thresholds and required actions for such a release. Among them is ``the fact that the covered developer cannot reverse it''. The drafter has written the irreversibility of a release into the rulemaking itself, as a factor to be weighed in setting a threshold, rather than as an impossibility to be excused from.
+
+Section 703 is headed ``Release of model weights pending remediation''. A section heading is the plainest statement of an instrument's choice that a legislature can make, and this one says that the thing to be gated is the release. The draft's remedy is neither a fine for having released nor a recall of what was released. It is a gate on the release, conditioned on remediation.
+
+Section 4(b)(2) goes the other way, and concedes the point that the rest of this book turns on. It provides that continuing coverage does not require a developer to recall weights it cannot reasonably retrieve from a person outside its control. The draft therefore recognises the irreversibility and declines to act on it. It does not require the impossible; it requires what can be done, which in the case of a released weight is very little.
+
+The structure of the four sections is worth setting out, because it describes a regime in which the developer's coverage outlives the developer's control. A developer remains covered after a release; what the coverage reaches is what the developer can still reach. Section 4(b)(2) marks the boundary exactly, at the point where a weight is in the hands of a person outside the developer's control and the developer cannot reasonably retrieve it. Coverage and control therefore part company at the release, and the draft declines to require the one to follow the other.
+
+Section 205(g)(2) closes the loop by authorising no restriction on the release of model weights that is not based on the capabilities of the model within a covered risk domain. The restriction is capability-based. A release that is not justified by the capabilities of the model is outside what the rules may restrict.
+
+The addressees make the same point from the other side. Section 205(g) speaks of a covered developer and Section 703 speaks of a release, and both are directed at the party that makes the decision to publish. The CLOUD Act speaks of a provider of electronic communication service or remote computing service, and it is directed at the party that holds the artefact after the fact. The decision and the holding are two different parties. A regime that regulates the decision and a regime that compels the holding can each be complete on its own terms, and both can be in force at once without either of them noticing the other. What neither of them addresses is the third party, who holds the weight, is not a provider of a service, has made no release decision, and is answerable to neither instrument.
+
+Read together, the four sections describe a coherent legislative choice. The release of weights is the control point. The irreversibility of that release is a factor to be priced into the threshold at which the control applies. The coverage of a developer continues after the release, but only so far as a recall would be practicable. And the restriction on a release must be justified by the capabilities of the model. What the four sections do not contain is as much a part of the record as what they do. They do not require any evaluation, or any evaluation artefact, to be published. They do not require the artefact served by a hosted provider\idx{Hosted endpoint} to be shown to anybody. They do not create an audit right\idx{Audit right} in favour of a person the developer does not appoint, and they do not require a developer to publish its training data or a summary of it.
+
+The Union's instruments can be set beside these four sections without straining. Article 53(2) of the AI Act removes two documentation duties from a provider that has released a model under a free and open-source licence\idx{Free and open-source licence}, and voids that removal when the model is classified as presenting systemic risks. Section 205(g) of the draft requires the rules to address the release of the weights of a frontier model, and Section 703 freezes that release pending remediation. Both instruments are aimed at the same moment, the moment of publication, and they aim at it from opposite directions: one relieves, the other restricts, and the relief in the Union ends at the same place where the restriction in the draft would begin.
+
+\section{The instrument of compelled access}
+
+The statute that reaches in the other direction is 18 U.S.C. § 2713, the CLOUD Act, in force since 2018. A provider of electronic communication service or remote computing service must comply with the obligations of the chapter to preserve, back up, or disclose the contents of a wire or electronic communication and any record or other information pertaining to a customer or subscriber within the provider's possession, custody, or control, ``regardless of whether such communication, record, or other information is located within or outside of the United States''.
+
+The statute's subject is possession. What the provider holds, in its possession, custody or control, the provider may be compelled to produce, and the statute refuses to be impressed by the location of the material. A hosted model is held by its provider in exactly this sense: the parameters, the serving stack, the logs and the records of what was served each sit within the possession of a party that can be named in an order. A released weight is not held by anybody in that sense. It is held by the developer who published it, who does not have it, and by an unbounded number of unrelated third parties, who do and who are under no obligation to any court to produce it.
+
+The developer's own duty in the release case ends where the release ends. A developer that publishes weights has done the thing it is regulated for; the CLOUD Act's possession test has no purchase on it, because a developer who has published a weight is not the party holding it, and the parties who are the parties holding it have never made a service available to a customer or subscriber. The statute's baseline is a baseline for services, and the open-weight publisher is not a service.
+
+\section{Where the two meet, and where they part}
+
+The two instruments therefore meet at the release and part company there. The draft governs the moment before the weight leaves. The CLOUD Act governs the service while it runs, and the compulsion it authorises runs against the party that still holds the artefact. Between them is a period, and the period is the one in which a weight has been released and is held by parties whom no instrument in this survey can reach. That is what the two texts, read side by side, cover, and it is what they leave out.
+
+One presupposition of Section 703 deserves a sentence, because it places the whole stack upstream of the gate. A release can be held pending remediation only if something has been found, and something can be found before the release only if the evaluation that would find it has already been done. The draft therefore requires the work of evaluation, thresholds and findings to happen before the moment at which the weight is made available to a person outside the developer, and it puts the gate at that moment because the gate is the last instrument that can still act on the artefact. That is the same logic that Chapter V of the AI Act follows, and it is the logic this book has been describing since it began.
+
+The contrast is the point of the chapter, and it can be stated without argument. A law that wants to know whether a model is what its maker says it is has two routes: regulate the release, or compel the service. The draft takes the first route, in the vocabulary of a frontier model and a capability threshold, and in four sections of a discussion draft that this book has read only through a search index. The CLOUD Act takes the second route, and it has been in force since 2018. Neither asks the question this book is about, which is not whether a model may be released, but whether anybody can check what was released, and whether the answer would be the same for a weight and for a service.
+
+\begin{keytakeaways}
+
+\item The SAFE AI Act discussion draft of 2 December 2026 is the only instrument in this survey that regulates the release of weights as such. Its PDF refuses this network, its four cited sections are read through the search index of that document, and nothing about its penalty schedule, thresholds or effective dates is stated here.
+
+\item Section 205(g) directs that the rules ``shall address the release of the model weights of a frontier model'', and requires the weight to be given to ``the fact that the covered developer cannot reverse it''.
+
+\item Section 703 is headed ``Release of model weights pending remediation''. The instrument chosen is a gate on the release.
+
+\item Section 4(b)(2) declines to require a developer to recall weights it cannot reasonably retrieve from a person outside its control.
+
+\item Section 205(g)(2) authorises no restriction on a weight release that is not based on the capabilities of the model within a covered risk domain.
+
+\item 18 U.S.C. § 2713 compels a provider of a remote computing service to disclose what is in its possession, custody or control, ``regardless of whether such communication, record, or other information is located within or outside of the United States''.
+
+\item The two instruments meet at the release and part company there: the draft governs the moment before the weight leaves, and the CLOUD Act governs the service while it runs.
+
+\end{keytakeaways}

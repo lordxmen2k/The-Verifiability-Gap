@@ -1,0 +1,70 @@
+\chapter{What a reader does on Monday}
+\label{ch:43}
+
+A book that stops at a verdict has given the reader nothing to do on Monday. This chapter converts the argument into four checklists, one for each of the four kinds of reader who will meet this material: a developer who has a model to ship, a policy analyst who has a regime to describe, a journalist who has a page to write, and a legislator who has a draft to mark up. Every item names an instrument or a record that exists as of 13 December 2026, and every item can be executed in an afternoon.
+
+Two things are true of all four lists at once. Every item ends in a document that exists today, in a statute, a guidance document, a measurement or a public record; none of them asks the reader to wait for a law that would oblige somebody else to do the work. And none of them asks anybody to publish a weight. The demand of the previous chapters is that the public be given the material to check what is being served, and each checklist below is that material turned into a task for the person who is in a position to use it.
+
+\section{The developer}
+
+The developer's problem is that the law's information duties fall on the party with the least ability to discharge them and the most incentive to appear to. The remedy is to discharge them first, while they are still cheap, and to publish the material a duty would later demand.
+
+\begin{itemize}
+\item Pull the training-content summary of every general-purpose model you build on. Article 53(1)(d) requires it of every provider\idx{Provider}, open or closed, on a template provided by the AI Office, so it is a public document. Compare it with the data you actually used. A summary you cannot reconcile with your own pipeline is information about the model you were going to ship against.
+\item Publish the artefacts before anybody asks for them: the model card, the evaluation results, the dataset manifest, the incident register. The measurement of how much of this is done is not encouraging. ``Scores are low across leading models, with most falling between 2 and 16 out of 100'', and ``over 90% of notable industry models were released without training code in 2025''. Publishing ahead of a duty converts the duty into a formality.
+\item If you fine-tune somebody else's open weight\idx{Open-weight release}, keep the record of what you changed: the class of the update, the datasets, the date, and a digest over the parameters you produced. The three classes that the literature on verifiable model updates distinguishes are norm-bounded, low-rank and sparse drift, covering regularised training, low-rank adaptation and prefix tuning. A written record of that kind is what a zero-knowledge proof\idx{Zero-knowledge proof} would certify; keeping it costs an afternoon, and proving it costs about six minutes of machine time.
+\item If you distribute synthetic content, check that your labels survive being taken away from you. The labelling measures in force in China from 1 September 2025 require labels that ``survive download, copy and export''. A mark that disappears the moment the content leaves your endpoint is not a label.
+\end{itemize}
+
+The developer's list is short because the developer has most of what it asks for. The evaluation results exist, because the evaluation has to have been run. The dataset manifest exists, because the summary of the training content cannot be written without it. The digest over the produced parameters costs a pass over a file the developer has just written. What the developer lacks is the habit of keeping the record, and the reason to keep it is that a rule will ask for it.
+
+\section{The policy analyst}
+
+The analyst's problem is that a regime is usually described before it is measured, and the description is what gets repeated. The measurement is four columns long and can be filled from the instruments themselves.
+
+\begin{itemize}
+\item Read three articles and no others to begin with: Article 51 on classification, Article 53 on the duties of providers, and Article 55 on the obligations that attach once a model is classified. Then write down, for each duty, the layer it touches, the moment at which it bites, and its addressee\idx{Addressee}. Those three columns are the survey of the regime.
+\item Compute the verifiability gap\idx{Verifiability gap} for the regime: the share of the addressed duties that run to an authority rather than to the public. The Union's figure is 0.73. If the duties in your regime run to the regulator, the regime's claims about the most powerful systems rest on trust, and no amount of drafting volume changes that.
+\item Test the threshold against the artefact rather than against the business. Article 51(2) presumes high-impact capabilities above $10^{25}$ floating point operations of training computation and carries no open-source carve-out, which is a workable form. A threshold written in company size, in user count or in revenue will bind the publisher of a weight and not the provider of a hosted endpoint\idx{Hosted endpoint}, and that is the asymmetry this book is about.
+\item Read the two chapters of the AI Index 2026 that bear on disclosure and on volume before repeating any claim about either. Disclosure: ``After rising on the Foundation Model Transparency Index\idx{Transparency index} from 37 to 58 between 2023 and 2024, the average score dropped to 40 in 2025.'' Volume: ``Between 2016 and 2025, the United States passed the most AI-related bills, 25 in total, followed by South Korea with 17. Japan, France, and Italy were also relatively active, with each passing 9 to 10 laws.'' And the qualification on the count: ``federal policy shifted toward deregulation even as state legislatures passed a record number of AI-related bills''.
+\end{itemize}
+
+The order of the work matters more than its volume. Start with one jurisdiction and one model profile, fill the three columns, and then change one variable at a time: the form of distribution, the scale of the model, the standing of the instrument. The method rewards that discipline, because most apparent contradictions in a survey of AI law turn out to be a difference in one of these three things. The Council of Europe\idx{Council of Europe} Convention on artificial intelligence, the Swiss notice of 28 October 2026, and the Korean Framework Act in force since 22 January 2026 each read differently under the method, and each can be read in an afternoon.
+
+\section{The journalist}
+
+The journalist's problem is that two of the claims most often repeated in coverage, about capability and about safety, are unverifiable in the form in which they are usually made. Both can be fixed by asking for the right document.
+
+\begin{itemize}
+\item For a capability claim, ask for the benchmark, the date of the measurement, and the date of the closed model against which the open model is compared. A comparison without those three is not a comparison, and publishing one as though it were repeats the error the evidence chapters were written to correct; the discipline is set out in Chapter~\ref{ch:29}.
+\item For a safety claim, ask who outside the provider checked it. If the answer is the provider's own evaluation team, then the sentence to write is that the claim is the provider's own. If the answer is that the model was audited, ask who chose the auditor.
+\item For an openness claim, apply two tests rather than one. The Open Source AI Definition\idx{Open Source AI Definition} asks for four freedoms, ``use, study, modify, share'', and for data information, code and parameters. The Model Openness Framework\idx{Model Openness Framework} counts ``17 components in three classes'', ordered so that ``Class III being the least complete and Class I being the most complete''. A release can satisfy the licence test in Article 53(2) and fail both of the others, and a story that calls it open is making a claim about a legal test while the reader hears a claim about access.
+\item For a claim about a law, ask what the public still holds after it, across the six layers: weights, compute, service, information, derivatives and research. A law that adds duties and leaves the public holding nothing in the weights layer\idx{Weights layer} has moved the capability rather than removed it.
+\end{itemize}
+
+None of these questions is hostile, and all of them are answerable. A provider that publishes an evaluation and a digest will answer the first three without difficulty; a provider that publishes neither has given the reader a fact worth printing. The two measurements the Index reports are the best available instruments for the fourth question: the Foundation Model Transparency Index for what is disclosed, and the Openness Index\idx{Openness index} for what is released.
+
+\section{The legislator}
+
+The legislator's problem is that the instruments on the table are all of one kind, and the instrument this book proposes is of another. The draft is short.
+
+\begin{itemize}
+\item Read Article 53(1)(d) and Article 55(1)(c) side by side. Both are duties the Union already imposes on providers of models with systemic risk\idx{Systemic risk}, open or closed. One runs to the public and one runs to the AI Office. The difference between them is the smallest legislative distance in the whole book, and closing it is the whole of the demand in its shortest form.
+\item Write the threshold in capability terms, and write it so that it reaches the hosted model as well as the published one. A duty that binds only the publisher of a weight reproduces the asymmetry it was meant to repair.
+\item If the draft contains an audit right\idx{Audit right}, write the independence into the statute: the auditor is chosen by the regulator or by a body the regulator designates, and not by the audited party. Write the confidentiality terms at the same time, so that a right of inspection does not turn into a right of publication.
+\item Keep the mirror principle, which the draft SAFE AI Act\idx{SAFE AI Act} already states for restrictions: ``no restriction on a weight release not based on the capabilities of the model within a covered risk domain''. A statute that gates by licence, by size or by commercial position will be challenged, and the ground on which it will be challenged is the one this book has already traced through the encryption precedent.
+\end{itemize}
+
+There is a reason the legislative list is four items and not nine. Each of the four is a change to a line already in a draft, and none of them requires a new regulator, a new registry or a new licence. The record supports the modesty. The capacity of a state to gate an irreversible artefact is real, and it was demonstrated: the escrowed encryption standard was approved at 59 FR of 9 February 1994 and took effect on 11 March 1994. What failed in that episode was not the instrument but the capability behind it, and the lesson for a draft is that the question is not whether a gate can be written but whether what stands behind it can work.
+
+\section{What the four lists share}
+
+Each checklist ends with a document in somebody's hands: a summary compared against a pipeline, a table of three columns, a paragraph naming who checked a claim, a marked-up draft. That is the form the argument of this book takes in practice, and it is the form the next chapter holds up against the possibility of being wrong. If the falsifiers stated there are met, four of the items above are the wrong four, and the error will be visible in the record rather than in an argument, which is the only kind of error a reader can locate.
+
+\begin{keytakeaways}
+\item Each checklist item names a document or an instrument that exists on 13 December 2026, and each can be executed in an afternoon.
+\item The developer's first action is to read a summary the provider already owes the public: the training-content summary of Article 53(1)(d).
+\item The analyst's first action is to fill three columns, layer, moment and addressee, for the duties of Articles 51, 53 and 55, and then to compute the share that runs to an authority.
+\item The journalist's discipline is to ask who outside the provider checked the claim, and to apply two openness tests rather than the licence test the law happens to use.
+\item The legislator's first action is the smallest one in the book: the distance between Article 53(1)(d) and Article 55(1)(c).
+\end{keytakeaways}

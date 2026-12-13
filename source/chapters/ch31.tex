@@ -1,0 +1,73 @@
+\chapter{The compliance cost}
+\label{ch:31}
+
+The claim of this chapter is arithmetic. The compliance stack the law builds is a fixed cost, and a fixed cost falls hardest on the smallest publisher. The price of the asymmetry is therefore paid mostly by people who are not the people this book's argument is about, and it is paid in the one currency that cannot be scaled: money, and the ability to publish at all.
+
+\section{What the stack is}
+
+Two instruments are enough to cost the stack, and both are in the record as they stand on 13 December 2026.
+
+The first is Article 55 of the AI Act, which carries the obligations that attach once a model is classified as presenting systemic risk\idx{Systemic risk}. A provider\idx{Provider} of such a model must, in addition to the duties in Articles 53 and 54, perform model evaluation in accordance with standardised protocols and tools reflecting the state of the art, including conducting and documenting adversarial testing of the model with a view to identifying and mitigating systemic risks; assess and mitigate possible systemic risks at Union level, including their sources; keep track of, document and report, without undue delay, information about serious incidents and possible corrective measures to the AI Office and, as appropriate, to national competent authorities; and ensure an adequate level of cybersecurity protection for the model and for the physical infrastructure on which it runs. The documentation duties of Article 53 sit underneath this. Technical documentation, including the training and testing process and the results of the evaluation, is given upon request to the AI Office and the national competent authorities. The training-content summary of Article 53 is to be made publicly available.
+
+The second instrument is the SAFE AI Act\idx{SAFE AI Act} discussion draft of 2 December 2026. Its Section 205(g) directs the minimum federal safety requirements to address the release of the model weights of a frontier model to persons outside the covered developer and its affiliates, and to weigh, in establishing capability thresholds and required actions for such a release, the fact that the covered developer cannot reverse it. Section 703 governs the release of model weights pending remediation. Section 4(b)(2) provides that continuing coverage does not require a developer to recall, disable or retrieve model weights from a person outside its control where it cannot reasonably do so. Section 205(g)(2) provides that nothing in the subsection authorises a restriction on the release of model weights that is not based on the capabilities of the model within a covered risk domain.
+
+A qualification attaches to all four sections and the book attaches it. The discussion draft's document refuses this network, and these four sections are read from the search index of that document rather than from its text; they are to be confirmed against the document before publication. Nothing about that draft's thresholds, its penalties or its dates is printed here.
+
+Two features of this pair of instruments matter before any number is computed. The first is that both reach the publication. The second is that neither of them asks a provider serving a model through an endpoint to show anybody what it serves. The draft's own Section 4(b)(2) records the asymmetry in the form of a relief: the developer is excused from recalling weights it cannot retrieve, and nobody is required to make the served model verifiable in exchange.
+
+It is also worth saying how widely such duties reach, because a reader might suppose that the stack is an exotic obligation carried by a few. A survey of organisations reported in the AI Index records the Union's AI Act cited by 43 per cent of respondents in 2025 as an influence on their responsible AI practices, two points above 2024, and the share of organisations reporting no regulatory influence on those practices at all falling from 17 per cent to 12 per cent. The reach is broad. What the reach does not do is change the arithmetic of who can meet it.
+
+\section{What the stack costs, and on what assumptions}
+
+The figure accompanying this chapter is a model, and the figure says so on its face: its title is that this is a model and not a measurement. Two inputs drive it. A fixed cost of 400 000 dollars for the stack, and 2 200 dollars for every model released, independent of the size of the publisher. Everything else in the picture follows from those two numbers and from the scale of the operation.
+
+The arithmetic is the point. Take the fixed cost alone. Against a publisher whose annual spend is one million dollars, 400 000 dollars is forty per cent of a year's resources. Against a publisher spending ten million dollars, it is four per cent. Against a frontier laboratory spending ten billion dollars, it is four hundred-thousandths of one per cent. The stack does not shrink with the publisher. The publisher's capacity to absorb it does.
+
+The per-release figure is small against any of those numbers, and it is also the part of the cost that grows with the business rather than with the obligation. A publisher that releases one model a year pays the fixed cost once. A publisher that releases a hundred models a year pays it a hundred times over in the variable term, and has no way to amortise the fixed term against anything except its revenue, which is exactly what it does not have.
+
+\section{What the model does not price}
+
+Four omissions, and all four run against the small publisher.
+
+It does not price the time of the people who do the work. At a frontier laboratory the stack is staffed. At a publisher with no revenue, the same work is done by the people who wrote the model, at night, in addition to writing the model.
+
+It does not price evaluation compute, or the cost of an external red team, or the legal advice needed to read the duty and decide what compliance means for a release with no revenue behind it.
+
+It does not price the certification and the queue: the part of the stack that depends on somebody else's time, and which a small publisher cannot hurry.
+
+And it does not price the possibility that the publisher simply stops. A model of the cost of compliance that assumes compliance is purchased measures only the publishers who could pay.
+
+So the figures are a shape and not a price. They are the right shape because a fixed cost against a small revenue is a barrier, and the wrong shape because a real stack at a small publisher is bought with founders' time and with the risk of being found non-compliant after the money has been spent.
+
+\section{Who can still publish}
+
+Underneath the money is a threshold, and the threshold is the consequence that matters. A publisher below it has three options, and the law treats them identically. The publisher can decline to release. The publisher can release without the stack, in which case the evaluation that would let anybody check the artefact does not exist, and the artefact is not made safer by its absence. Or the publisher can release in a jurisdiction that has not imposed the duty, in which case the artefacts move rather than multiply.
+
+Every one of the three outcomes produces the same result for the law's purpose. The weight that the compliance stack was supposed to make checkable either does not exist, or exists unchecked. The stack is therefore not only a cost. It is a filter on the supply of the one artefact whose claims a third party could in principle examine, and a filter works by keeping the small publishers out of the market the law wants to see.
+
+\section{Where it lands hardest}
+
+The Union is the only jurisdiction in the survey with binding duties on open-weight publication today, and it runs an open-source strategy alongside them. The United States, by contrast, is deregulating at the federal level: Executive Order 14365 of 11 December 2025 declares a minimally burdensome national framework, and the interim final rule at 91 FR 74970, effective 19 November 2026, revoked the controls that had been placed on model weights and recorded that the diffusion rule had never been enforced. If the discussion draft became law in its present terms, a second stack would appear in the jurisdiction with the least appetite for one.
+
+The heaviest burden therefore falls on the smallest open publisher, and it falls hardest exactly where the law already is. That is the asymmetry of this book, priced. It is worth stating the shape of it in one sentence, because the sentence is the book's thesis in operational form: the compliance stack is affordable to the parties whose artefacts the law does not need to gate, and least affordable to the parties whose artefacts it must.
+
+\section{What this is and is not}
+
+The stack prices process, not risk. A small publisher that cannot afford adversarial testing is not thereby more dangerous than one that can. What follows is that nobody outside can check, and that a release nobody can check is the case the law is reaching forward to prevent.
+
+The counter-consideration deserves its weight, and it is not small. The frontier laboratories run the same stack, can afford it, and the stack is what makes their safety claims worth reading rather than worth believing. Their papers are not audited, but they are backed by evaluations somebody else could in principle run. A world in which the duty stack\idx{Duty stack} were affordable to everybody would be a world in which the laboratories' claims would be checked and the small publisher's claims would also be checked. The present world is not that one.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_compliance_cost.pdf}
+\caption{The modelled cost of a compliance stack by publisher size, with the assumptions on the figure.}
+\label{fig:compliance_cost}
+\end{figure}
+
+\begin{keytakeaways}
+\item The stack is a fixed cost: 400 000 dollars for the stack and 2 200 dollars for every model released, independent of the size of the publisher. These are the model's assumptions, and the figure is a model, not a measurement.
+\item A fixed cost is regressive in scale: the same 400 000 dollars is forty per cent of a publisher's annual spend at a million dollars and four hundred-thousandths of one per cent at ten billion.
+\item The model prices neither founders' time nor evaluation compute nor certification, and it assumes the stack is bought at all, so it is a shape and not a price.
+\item Under the stack a small publisher can decline to release, release unchecked, or release elsewhere; all three leave the law with an artefact it cannot check.
+\item The stack prices process, not risk, and the parts of the field that can afford it are the parts the law does not need to gate.
+\end{keytakeaways}

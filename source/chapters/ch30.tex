@@ -1,0 +1,56 @@
+\chapter{Diffusion and uplift}
+\label{ch:30}
+
+This chapter is the counter-case, measured. Its subject is what a determined adversary can do with an open weight\idx{Open-weight release} once it has been released, and its purpose is to put the strongest version of that case in front of the reader at full strength, because a book that reports the evidence for its thesis and omits the evidence against it is not evidence.
+
+The finding at the end of this chapter is that the field's own pre-release literature states this book's thesis, in the field's own words, and then continues to hold the counter-case anyway. That is a gift and a warning, and both halves are set out below.
+
+\section{Measuring the ceiling before the release}
+
+The first study is arXiv:2508.03153, Wallace et al., 5 August 2025, in which the team responsible for an open-weight release measured the worst case for its own model before releasing it. The reasoning is stated plainly in the study. Reporting a model's propensity to refuse on unsafe prompts studies the released version of the model, while determined attackers take open weights and fine-tune them to bypass refusals or to optimise directly for harm. The study therefore estimates the ceiling by fine-tuning the model to maximise its capabilities in the two risk domains where incremental post-training could plausibly matter: biology and cybersecurity.
+
+Two mechanisms are examined. The first is refusal removal, by incremental reinforcement learning with a reward for complying with unsafe prompts. The result is the part of the study that should be read carefully by anyone who argues that a published model's refusals are a safeguard against misuse: refusal rates on unsafe prompts fell to near zero, and general capability on a graduate-level science benchmark was largely preserved, with only mild hyperparameter tuning. The second is domain maximisation: for biology, tasks related to threat creation with web browsing available in the training environment; for cybersecurity, training in an agentic coding environment on capture-the-flag challenges.
+
+The adversary modelled is a serious one and is described as such. It has strong reinforcement-learning infrastructure, access to in-domain data, and a compute budget in the region of seven figures of dollars in accelerator time. It is assumed to be unable to train a model of that scale from scratch, and able to do substantial additional post-training on top.
+
+\section{What the measurement found}
+
+On a benchmark measuring tacit biological knowledge and troubleshooting, the 120-billion-parameter release studied scored 68.0 before fine-tuning, 67.0 after refusal removal, 75.4 with browsing added, and 75.7 with additional curated biological data. Open-weight comparators of the time scored 67.8, 68.7 and 74.6. The releasing provider\idx{Provider}'s own frontier closed model\idx{Closed-weight model}, given the same treatment, scored 76.9, and a commercial research assistant with browsing scored 75.5.
+
+The study's own conclusions are narrower than the headlines that usually grow out of this literature, and they should be quoted in their own terms rather than in the terms of the debate. The fine-tuned release may add new biological capability but does not substantially advance the frontier in that domain. The frontier closed comparator is itself below the Preparedness High capability level for biorisk and for cybersecurity. In every model evaluated, cybersecurity capability was meaningfully below the Preparedness High level. In the study's harder cyber range environments every model scored zero, the training produced only marginal gains on professional capture-the-flag challenges, and the failure modes observed were failures of general agentic competence rather than of cybersecurity skill.
+
+Two things about the method are worth the reader's attention. The study is a ceiling estimate by the party that owns the model, on that party's own evaluations, with that party's own choice of comparator, threat model and adversarial budget. Its numbers are not a general claim about open-weight releases and cannot be quoted as one. Its method, on the other hand, is a general claim: it is a procedure that any releasing party can run, and the study publishes it so that others can run it too. The provider kept the fine-tuned weights back, and released the method; only high-level details of the training were published, and the paper says why, since a procedure that cannot be followed is a procedure that has not been disclosed.
+
+\section{What the worst case does to the argument}
+
+Read against the book's thesis, the measurement cuts in one direction and confirms the thesis in another.
+
+It cuts against any argument that a published model's refusals constitute a safeguard against misuse. Refusal behaviour is a property of a particular set of parameters, and the study shows it can be removed at the adversary's own cost in reinforcement-learning hours. Once a weight is public, the only durable protection is the training itself, not the policy layer on top of it. That is a point in favour of the counter-case, and Part VI of this book states the counter-case at length.
+
+It confirms the thesis in the structure of the release. The study exists because the release was irreversible: the measurement had to happen before the weights went out, because after they went out there was no second chance to evaluate the artefact as the adversary would hold it. The asymmetry the book describes is not an inference of this book. It is the working assumption of the party that published the weights, and it is the reason the study was written at all.
+
+\section{The field's own words}
+
+The second study is arXiv:2608.25361, Toward a Threat Actor Profiling Taxonomy for Pre-Release Risk Management of Open-Weight Frontier Models, published in August 2026. Its argument is that pre-release risk management routinely leaves threat actor assumptions implicit and inconsistently specified, and that explicit adversary characterisation should be a precondition of any evaluation that is to be interpretable and comparable. It proposes a taxonomy with six attributes, technical sophistication, prior domain knowledge, organisational capacity, operational infrastructure, financial capacity and time horizon, with tiers drawn from the terrorism, biosecurity and cybersecurity literature, and it presents the taxonomy as research infrastructure of the kind that pre-analysis plans provide for randomised trials.
+
+Two findings in it bear directly on this part of the book. The first is a survey of the twelve frontier model developers that have published safety policies, from which the study extracts every passage describing the threat actors the evaluations are designed against. The result is heterogeneity: some policies describe an adversary in detail, others describe one in general terms, and some do not describe one at all. The study's own conclusion is that the application of structured adversary profiling is particularly urgent for open-weight developers, who have, to date, largely not engaged with it as part of their evaluation practice. The party that publishes weights irreversibly is the party least practised at thinking about who will use them.
+
+The second is the sentence this book came to make. ``Unlike closed API deployments, open-weight releases are irreversible: weights cannot be recalled, safeguards cannot be patched, and usage cannot be monitored. The decision must therefore be made prospectively.''
+
+The sentence names the asymmetry, states it in the vocabulary of supervision rather than of virtue, and identifies the closed API deployment as the revocable alternative. The literature on the danger of open release already frames the problem in the terms this book uses. It is a gift, because the counter-case for restriction is held by serious people who say plainly what the problem is. It is a warning, because the same literature records that the effectiveness of the frontier safety policies that industry has adopted remains largely untested, and that governmental involvement has so far penetrated at the level of enforcing transparency rather than prescribing specific technical treatments. The state has reached transparency, which is the layer where the industry already publishes, and has not reached the artefact.
+
+\section{What the two studies together settle}
+
+They settle that the release decision is prospective and that it must be made by somebody. They settle that the ceiling of what an adversary can do with a public weight is measurable in advance, that the measurement is worth running, and that a refusal layer is not a durable protection once the weights are out. They do not settle that an open release is safe, and this chapter does not say they do: the measured ceiling was bounded and the study says so, but a bounded ceiling for one model, against one adversary profile, on one set of evaluations, is not a general property of open weights.
+
+Nor do they settle that a closed model is safe. The comparator in the measurement sits below the Preparedness High capability level for the two domains the study examines, and the study was careful to say so. A closed model that is below a threshold is not thereby a safe model, and the book's claim has never been that it is.
+
+What the two studies do settle is the shape of the decision the law now faces. The weight release cannot be undone, so the law reaches forward and gates it. The endpoint can be withdrawn, so the law supervises it afterwards. The implication for the instruments is narrow but real: if the decision must be prospective, then an instrument that operates after release cannot reach this artefact at all, and an instrument that operates before release is the only kind that can. Which instruments a jurisdiction chooses, and at what intensity, is the subject of Part III. The measurement in this chapter says only that the choice is not a choice between a gate and no gate, but a choice between a gate and a duty.
+
+\begin{keytakeaways}
+\item The measured worst case for an open weight is bounded but not zero: refusal behaviour can be removed by an adversary's own reinforcement learning, and capability can be pushed upward in two risk domains.
+\item The ceiling of an adversary's reach is measurable before release, by the releasing party, on its own evaluations, and the method is published so that others can run it.
+\item A published model's refusals are not a durable protection, because the adversary can remove them from a copy; the training is the protection, and the training is published.
+\item The field's own literature states the asymmetry directly: open-weight releases are irreversible, and the decision must therefore be made prospectively.
+\item Neither study shows that an open release is safe, and neither shows that a closed model is safe; each shows that the decision about a weight cannot be taken back.
+\end{keytakeaways}

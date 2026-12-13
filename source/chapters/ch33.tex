@@ -1,0 +1,62 @@
+\part{The Counter-Case}
+\chapter{The strongest argument for restriction}
+\label{ch:33}
+
+The strongest argument for restricting the release of open model weights is not the claim that open models are more dangerous than closed ones. Nothing in this book establishes that, and this chapter will not pretend to. The argument is about the reach of law over an artefact. It runs in four steps. A capability that has been released cannot be recalled. A released capability reaches people a regulator does not supervise. The safeguards that make a hosted model supervisable do not travel with a file. And a regulator whose instruments stop working at the moment of release must act before it, on the evidence it has.
+
+Restriction, in the sense this chapter uses it, means a gate on publication: an evaluation the publisher must complete before the weight is released, a licence the publisher must obtain, or a freeze on the release that a regulator may impose. It does not mean the regulation of the use of a model once it exists, which is a different instrument reaching a different object.
+
+This chapter states the case at the strength it deserves, in the register of the literature that makes it. A book that argues against a position owes its readers a statement of that position its opponents would recognise as fair. The rest of the chapter takes the case apart, and says at the end what is left standing.
+
+\section{The two distributions}
+
+The argument needs two objects, and the whole of it turns on the difference between them. A hosted model is delivered as a service, over a network, from infrastructure that its provider\idx{Provider} controls: it has an operator and an endpoint. An open-weight release\idx{Open-weight release} is delivered once, as a file of parameters, and the file then belongs to whoever received it: it has an owner and a copy.
+
+These are not two points on a scale. They are different legal objects, and they carry different sets of instruments. One of them can be switched off. The other cannot. Every argument in this chapter follows from that sentence, and so does the argument of the book.
+
+The technical vocabulary for the difference is revocability and irreversibility. A capability is revocable if it can be withdrawn from the users who hold it, and irreversible if it cannot. Both are properties of the artefact and not of the policy that governs it: the same server is revocable whatever the law says of it, and the same file is irreversible whatever the law says of it. The argument that follows is the working out of that one distinction, and so is this book.
+
+\section{Irreversibility, and the loss of the second chance}
+
+The first plank is a property of the artefact and not a prediction about behaviour, and the pre-release risk-management literature for open-weight frontier models states it without hedging: ``Unlike closed API deployments, open-weight releases are irreversible: weights cannot be recalled, safeguards cannot be patched, and usage cannot be monitored. The decision must therefore be made prospectively.`` (arXiv:2608.25361)
+
+Every clause carries weight, and the last one is a claim about law as much as about safety. A hosted model has a second chance. Its provider sees the failure, patches the safeguard, throttles the use, revokes the capability, withdraws the endpoint; the correction reaches every user at once, because every user is talking to the same server. A released weight has no second chance. The copy is not connected to the publisher, the publisher's patch does not travel with it, and no discovery made afterwards can reach back and change it.
+
+The second plank follows from the first. The instruments that make a hosted model supervisable are instruments on a service: rate limits, abuse classifiers, usage logs, emergency shutoffs, incident reports, and the power to withdraw the endpoint. None of them travels with a file. A law that writes those instruments into the obligations of a hosted provider\idx{Hosted endpoint} is writing them into the obligations of something that can be obeyed; a law that wants the same control over a released weight cannot write it at all. The absence is not negligence. It is arithmetic.
+
+The third plank is proliferation, and it is the plank the counter-case leans on hardest. The distribution is the product. A hosted model has one distribution path and a single point at which it can be closed. A released weight has as many distribution paths as it has downloaders, and the copy carries no mark of its origin that a regulator could act on. The counter-case need not allege that anyone intends to steal the capability. It need only observe that, after a release, the number of holders of a dangerous capability is a fact about the world rather than a decision of any regulator. Once that fact exists, the regulator's capacity to supervise it is fixed, and it was fixed at the moment of release.
+
+\section{The asymmetry, and the presumption it licenses}
+
+Set the two cases side by side and an asymmetry appears that no available instrument closes. A regulator supervising a hosted model can act after the fact: fine the provider, condition the service, order a change, compel disclosure under 18 U.S.C. § 2713, freeze the endpoint. A regulator supervising a released weight can do all of these to the publisher and none of them to the copy. The sanction lands on the person who released it. The capability stays where it went.
+
+That asymmetry requires no theory of conspiracy. It requires only that the law's instruments were drafted against the artefact, and that the artefacts differ. This is the structural claim of this book, and the counter-case does not have to argue it; it has only to notice it.
+
+The state has built such a gate before, and the record is recent. The Framework for Artificial Intelligence Diffusion, published at 90 FR 4544 on 15 January 2025, placed controls on the weights of advanced closed frontier models. Those controls were withdrawn by the interim final rule at 91 FR 74970, effective 19 November 2026, which removed the model-weights controls from the Commerce Control List and recorded that ``The AI Diffusion Rule has never been enforced.`` The counter-case can therefore point to a gate a great power actually built, on the theory that a capability that cannot be recalled has to be gated. The episode shows the other half of the proposition as well: a gate built in one statutory form can be withdrawn in another, and a regulator that gates weights when it has the statutory room to do so is a regulator whose policy moves when the politics move.
+
+From the structural claim the counter-case takes the step that does the work, and the step is about presumption rather than about evidence. Where the consequences of error are irreversible, the evidence is incomplete, and the capacity to supervise afterwards is nil, a reasonable regulator acts on the one moment at which action is still possible. This is the ordinary posture of an inspector who cannot return to a demolished building, and the counter-case is right that it is a reasonable posture. The publication of a frontier model is the last point at which a regulator can do anything about that model, and a regulator charged with preventing a harm it will never be able to inspect is not required to settle every scientific question before it acts.
+
+Take the case at its highest, then. The regulator cannot know that the model will be misused, and it does not need to. It knows only that the opportunity to act passes with the release, and that the consequence of acting wrongly is the loss of a capability the public might have wanted. Against a harm that cannot be inspected, cannot be recalled, and cannot be undone, the presumption in favour of preserving the regulator's option is reasonable; and a law that waits for the evidence it will never get has chosen, in effect, to let the decision be made by whoever downloads fastest.
+
+\section{Three things the counter-case cannot answer}
+
+The argument runs out here, and it runs out in three places, each of which is an assumption rather than a finding.
+
+The first is the assumption that the closed alternative is trustworthy. The counter-case compares a released weight, whose dangers are visible, with a hosted model, whose dangers are not. But the hosted model's safety properties are asserted by the party that serves it, tested by auditors that party selects, described in reports that party writes, and alterable by that party without notice. The public has no instrument for checking any of it. The comparison the counter-case performs is therefore not between a checked quantity and an unchecked one. It is between two unchecked quantities, and the reason one of them is treated as the safe one is that it is the one that is easier to reach. That is a claim about trust, and trust is not evidence.
+
+The second is the cost to the public of the gate. A gate on a published weight does not merely make one publisher's life harder. It removes a class of artefact from the hands of people who will never be large enough to clear the gate, and it substitutes for that artefact a service the gate does not touch. The public's capability does not fall; it changes owner. And the public's ability to check the artefact it is left holding falls further, because a published weight is a thing a third party can examine and a service is a thing a third party must be told about. A regime that makes the checkable artefact rarer, and the publicly checkable capability scarcer, has not reduced risk. It has moved it, and moved it to whoever serves the service.
+
+The third is the absence of any instrument that would catch a closed provider. No statute surveyed in this book requires a hosted frontier provider to let an outside party confirm that the artefact it serves is the artefact it evaluated. None requires the evaluation itself. None creates an audit right\idx{Audit right} that survives the provider's choice of auditor. The instruments that do reach weights are instruments that reach them at a border or in a licence, and they reach the publisher's conduct rather than the capability. The gate is therefore aimed at the artefact that can be inspected and not at the one that cannot, which is the opposite of what a risk-based instrument should do.
+
+\section{What is left of the case}
+
+The irreversibility, the proliferation, the absence of post-deployment safeguards and the asymmetry are all real, and this book disputes none of them. The disagreement is about the inference drawn from them. From the premise that the law cannot supervise the released weight, the counter-case concludes that the law should gate the release. This book concludes that the law should require what it can check, of every provider.
+
+Read that way, the counter-case is an argument about which artefact to distrust. It settles the question of whether a regulator can act after release --- it cannot --- and so it settles the question of whether a regulator must act before --- it must. What it does not settle is whether the pre-release gate it demands is the instrument that produces the outcome it wants. The next chapter is about the one time a state actually won that argument.
+
+\begin{keytakeaways}
+\item The strongest case for restriction does not rest on a claim that open weights are more dangerous than closed models. It rests on irreversibility, on proliferation, on the absence of post-deployment safeguards for a released artefact, and on the asymmetry between what a regulator can reach before a release and after it.
+\item The case is strongest at the moment of publication, because that is the only moment at which the regulator's instruments have anything to act on. That is the argument's real strength, and it is not answered by denying the irreversibility.
+\item The case fails in three places, each of them an assumption rather than a finding: that the closed alternative is trustworthy, which is a claim about trust and not about evidence; that the public is not made worse off by the gate; and that some instrument will catch a closed provider, when none does.
+\item A gate aimed at the artefact that can be inspected, while the artefact that cannot be inspected is left on trust, inverts what a risk-based instrument is for.
+\end{keytakeaways}

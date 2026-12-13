@@ -1,0 +1,73 @@
+\chapter{The Openness Index}
+\label{ch:28}
+
+If the transparency index\idx{Transparency index} measures the disclosure record, the openness index\idx{Openness index} measures the thing the law's vocabulary points at: how much of a model, and of the material that made it, is actually available to anyone who wants to check it. The result is a distribution rather than a category, and the distribution is narrow and low. ``Scores are low across leading models, with most falling between 2 and 16 out of 100.''
+
+The claim of this chapter is that the word open, used as a legal category, does not survive the measurement. What exists in the record is a spread of partial disclosures, from a handful of models that publish something about their training data to a great many that publish a licence.
+
+\section{What the index measures}
+
+The Openness Index, produced outside the model industry by a benchmarking organisation, scores models on a scale from zero to one hundred. It takes two kinds of thing into account: how freely the weights can be accessed and licensed, and the level of transparency around the training methodology and around pre-training and post-training data. The components are therefore of two kinds. Model availability asks whether the weights can be obtained and under what licence. The three transparency components ask what is known about how the model was made: the methodology, the pre-training data, and the post-training data.
+
+A score of one hundred would mean that every component is satisfied: the weights freely available and licensed for use, modification and redistribution, and the training methodology and the data on both sides of it documented to a standard a third party could work from. The leading models in the 2025 edition are between two and sixteen.
+
+\section{The shape of the distribution}
+
+Two features of the distribution carry the argument.
+
+The first is its height. If a hundred is the full description, and the leading models are in the single digits and the teens, then the difference between the models that lead the index and the models that follow it is a difference of a few points rather than of kind. A model at sixteen is not open in a way a model at two is not; it is open by a slightly larger margin. An instrument built to distinguish degrees of openness finds that leading models cluster near the bottom of its scale, which is a statement about the industry and not about the instrument.
+
+The second is the empty category. ``K2 Think and Olmo 3 32B Think scored the highest, and they are also the only two models that scored any points for pre-training data transparency. Every other model in the index scores zero in that category.'' Two models out of the field score anything at all about their pre-training data. The rest score nothing: not a poor score, not a partial disclosure, zero. On the component that would make a training claim checkable, the field is empty.
+
+This is the finding that matters for the law. The availability of a weight file is a fact about a file server. A description of the training data is a fact about a process that happened in the past, at scale, and in private. The instrument finds that the second kind of disclosure is the one the field has not produced, and it finds this in the same year in which the industry's disclosure was being described, in public, as improving.
+
+Operationally, a zero on that component means there is no data statement to read: no account of the corpora, their composition, their proportions, their filters or their dates. The absence of such a statement does not make a model dangerous, and this chapter does not say it does. It makes the model unauditable on the question that matters most, because a corpus cannot be reconstructed from a name and a proportion.
+
+The Union's law already reaches for an artefact of this kind. Article 53 requires every provider\idx{Provider} of a general-purpose AI model\idx{General-purpose AI model} to make publicly available a sufficiently detailed summary of the content used for training, on a template the AI Office provides. The Openness Index measures whether anything at all about pre-training data is published. The field scores zero in that cell, and the Union's summary duty is aimed straight at it. The distance between what the duty asks for and what an audit would need is the distance the empty cell measures: a summary a third party can read is not a corpus a third party can work from.
+
+\section{Where the points come from}
+
+The index's own reading is that model availability and methodology disclosure account for the bulk of the points across all models. The picture that emerges is of a field that publishes its licence and its method card and little else: the two components that are cheap to produce, and that a publisher can produce without consulting anybody, and not the component that requires opening the training pipeline to an outsider.
+
+\section{The statistic that runs the other way}
+
+The same chapter of the index carries a statistic that runs in the opposite direction to the one the industry tells, and it needs to be stated with its exact shape: over ninety per cent of notable industry models ``were released without training code in 2025''. The direction of that sentence is the point. It is not that ninety per cent of notable models were released with some openness. It is that over ninety per cent of them shipped without the code that trains them. A model without its training code is a set of weights with a licence attached: it can be run, and it cannot be retrained, audited or reproduced by anyone outside its publisher.
+
+The denominator and the direction of that statistic deserve the same care. The population is the index's own notion of a notable industry model, and the fact recorded is the absence of training code. A model released without its training code is not thereby undocumented: it may carry a model card, an evaluation summary and a licence, and it may satisfy the Union's Article 53(2) test. What it cannot do is be retrained, audited or reproduced by anybody but its publisher. The statistic is therefore a measure of one specific and severe gap rather than of openness as a whole, and it runs in the same direction as the index: the parts of the record that a third party would need in order to check a model are the parts the field has not published.
+
+The index's own conclusion from the two measurements is that the pattern extends beyond code to training data, which is to say that the empty category in the openness index is not an artefact of one strict component but the shape of the field.
+
+\section{What this does to the three tests of openness}
+
+Chapter \ref{ch:02} sets out the three tests in the record, and they disagree. The Open Source AI Definition 1.0 requires four freedoms --- use, study, modify, share --- and requires three elements to be present: data information, code and parameters. The Model Openness Framework (arXiv:2403.13784) scores a release against seventeen components arranged in three classes, ``Class III being the least complete and Class I being the most complete''; weights are a Class III component, training code a Class II component and training data a Class I component.
+
+The measurement now says something about the distance between those tests. A Class III component is the least complete, and publishing the weights is the one thing the field does supply. A Class I component is the most complete, and it is the one almost no publisher supplies. The Union's own test, in Article 53(2), asks whether a model is ``released under a free and open-source licence\idx{Free and open-source licence} that allows for the access, usage, modification, and distribution of the model, and whose parameters, including the weights, the information on the model architecture, and the information on model usage, are made publicly available''. That is an availability test and a licence test. It does not ask whether the training data has been described, and it does not ask whether the training code has been published.
+
+So the Union's test can be satisfied by artefacts whose contents are mostly withheld, and the openness index, which does ask about contents, places the leading models between two and sixteen out of a hundred. The two instruments are not in conflict. They are measuring different things, and the law is measuring the one that is easy to satisfy. The carve-out that Article 53(2) offers is in this sense a licence to withhold, offered by the law to the party that already withholds.
+
+Each of the three tests asks a question about artefacts. The Open Source AI Definition asks whether the data information, the code and the parameters are present. The Model Openness Framework asks which of seventeen components are complete. The Union asks whether a licence is free and open and whether the parameters, the architecture information and the usage information are publicly available. Two of the three ask for the artefacts to be there. The measurement says the artefacts are there and their contents are not, and the law is drafted in the vocabulary of presence. Chapter \ref{ch:19} collects the instruments that say nothing at all about a third party's ability to check.
+
+\section{What follows}
+
+Three consequences, and the third is the one the book runs on.
+
+The first is that openness should not be reported as a category at all. Any table that divides models into open and closed divides them at a line the measurement does not recognise. The reportable object is a distribution, or at minimum a tuple: weights available, training code available, pre-training data described, methodology documented.
+
+The second is that the open-weight side of this book is not a set of artefacts that are transparent. It is a set of artefacts that are, mostly, opaque in much the same way the closed ones are, with the additional property of being irrevocable once released. Chapter \ref{ch:07} sets out why that combination is the law's problem.
+
+The third is that the strongest case in the measurement is a narrow one. The two models that lead the index are the only two that published anything at all about their pre-training data, and the components carrying the bulk of the scores are availability and methodology. The best-documented releases in the record are therefore also the ones with the largest published surface for an outside party to work from. That is not a safety argument. It is an auditability argument, and it is the one this book makes.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_openness_index.pdf}
+\caption{Where the openness scores fall.}
+\label{fig:openness_index}
+\end{figure}
+
+\begin{keytakeaways}
+\item On the Openness Index the leading models score between 2 and 16 out of 100, so openness is a narrow spread of partial disclosure rather than a category.
+\item Only two models in the index scored any points for pre-training data transparency; every other model scores zero there, on the component that would let a third party begin to check a training claim.
+\item Over ninety per cent of notable industry models were released without training code in 2025, which is the opposite direction of travel to the claim that disclosure is improving.
+\item The Union's Article 53(2) test is a licence and an availability test; it can be satisfied by artefacts whose contents are withheld, which is what the openness index measures.
+\item None of this is a safety finding. It is a finding about what is published, and therefore about what anybody outside the publisher can check.
+\end{keytakeaways}
