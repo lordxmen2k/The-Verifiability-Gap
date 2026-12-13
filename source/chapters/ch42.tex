@@ -11,6 +11,24 @@ Three further fields record standing rather than substance. Whether the instrume
 
 Two rules govern the arithmetic. Where an instrument contains both a duty and an exception to it, the two are entered as one family, and an exception that applies to a publisher removes the whole family from that publisher's stack: the duty is not scored for that publisher because the instrument says it does not apply. And a withdrawn rule is never scored, but it is never silently dropped either. It is shown as withdrawn, so that a revocation cannot disappear from the record without leaving a trace.
 
+The register has 56 rows, and the figure below gives its shape twice over:
+once by the kind of instrument the rules come from, and once by the moment at
+which they bind. Thirty-nine of the fifty-six are binding statutes, which is
+the first thing the shape says and the least surprising. The second is the
+moment: twenty-four of the rules are exercised at the release of a model,
+thirteen afterwards, and eight at the service, and a rule set that is mostly
+about the release is a rule set that is mostly about the publication.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig_rule_set.pdf}
+\caption{The shape of the rule set. The left panel counts the rules by the kind
+of instrument they come from, from binding statute to bill; the right panel
+counts them by the moment at which they bind --- at the release of a model,
+afterwards, or at the service.}
+\label{fig:rule_set}
+\end{figure}
+
 \section{The six layers and the six-tuple}
 
 The layers are the six ways the public can obtain something from a model: weights, compute, service, information, derivatives, and research. Each layer is scored from 0 to 5. At 0 the law does not touch the layer. At 1 a voluntary framework or a code of conduct binds nobody. At 2 a duty produces an artefact that is published. At 3 a duty produces an artefact available only on request, or the layer is gated. At 4 access requires a licence, a permit or a registration. At 5 the activity is prohibited. A layer's score is the highest control that any applicable rule exercises over it.
@@ -80,7 +98,7 @@ The measurement exists to answer one question about any instrument, proposed or 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{../figures/fig_pipeline.pdf}
-\caption{The reference implementation end to end.}
+\caption{The measurement, end to end. The rule set carries 56 rules, each with its citation; a jurisdiction, a profile and a distribution select the rules that apply; the six-tuple gives the control over each layer; three numbers come out of it; and a figure and a chapter come out of that. Every number in the survey is printed by the program, and every number in it is traceable to a statute, a rule or a held document.}
 \label{fig:pipeline}
 \end{figure}
 

@@ -209,7 +209,7 @@ def fig_duty_levels():
     ax.axis("off")
     label(ax, 0.02, 0.96, "Four kinds of instrument, six degrees of force",
           size=8.2, color=TXT, weight="bold")
-    y = 0.86
+    y = 0.91
     for value, text in levels:
         colour = ACCENT if value >= 3 else ACCENTDIM
         box(ax, 0.02, y - 0.085, 0.17, 0.075, "degree " + str(value),
@@ -223,7 +223,7 @@ def fig_duty_levels():
     label(ax, 0.02, 0.09,
           "Only the first two kinds can gate a release. A code of conduct binds",
           size=6.3, color=AMBER)
-    label(ax, 0.02, 0.055,
+    label(ax, 0.02, 0.04,
           "by consent, and a strategy binds nobody at all.", size=6.3, color=AMBER)
     return save(fig, "duty_levels")
 
@@ -241,7 +241,7 @@ def fig_access_layers():
     x = np.arange(len(al.LAYERS))
     ax.bar(x, means, color=ACCENTDIM, edgecolor=ACCENT, linewidth=0.8, width=0.62)
     for xi, value in zip(x, means):
-        label(ax, xi, value + 0.06, "{0:.2f}".format(value), size=6.4,
+        label(ax, xi, value + 0.30, "{0:.2f}".format(value), size=6.4,
               color=TXT, ha="center")
     ax.set_xticks(x)
     ax.set_xticklabels(names, fontsize=6.3)
@@ -349,7 +349,7 @@ def fig_chokepoint():
     box(ax, 0.02, 0.40, 0.26, 0.12, "the capability\nirreversible",
         fill=PANEL, edge=ACCENTDIM, size=6.4, ha="center")
     arrow(ax, 0.28, 0.46, 0.42, 0.46, color=ACCENTDIM)
-    box(ax, 0.42, 0.40, 0.26, 0.12, "publication of the weights\nreversible",
+    box(ax, 0.42, 0.40, 0.26, 0.12, "the weight release\nreversible",
         fill=PANEL, edge=ACCENT, size=6.4, ha="center")
     label(ax, 0.72, 0.46, "gated here", size=6.4, color=AMBER)
     label(ax, 0.02, 0.285,
@@ -404,7 +404,7 @@ def fig_duty_matrix():
         label(ax, -0.06, len(order) - i - 0.5, order[i], size=6.0, color=TXT,
               ha="right")
     for j, layer in enumerate(al.LAYERS):
-        label(ax, j + 0.5, len(order) + 0.10, layer.replace("_", " "), size=6.0,
+        label(ax, j + 0.5, len(order) + 0.30, layer.replace("_", " "), size=6.0,
               color=TXTDIM, ha="center")
     label(ax, -0.06, len(order) + 0.02, "", size=6.0, color=TXTDIM)
     label(ax, 0.10, -0.30, "0 untouched", size=6.0, color=TXTDIM)
@@ -492,8 +492,7 @@ def fig_world_map():
     ax.grid(axis="x", linewidth=0.4, alpha=0.5)
     for yi, value in zip(y, values):
         label(ax, value + 0.08, yi, str(value), size=6.4, color=TXT)
-    ax.set_title("The degree each jurisdiction has reached, and the instrument "
-                 "named", color=TXT, pad=8)
+    ax.set_title("The degree each jurisdiction has reached", color=TXT, pad=8)
     return save(fig, "world_map")
 
 
@@ -582,7 +581,7 @@ def fig_transparency_index():
     ax.bar(x, values, width=0.46, color=[ACCENTDIM, ACCENT, AMBER],
            edgecolor=EDGE, linewidth=0.8)
     for xi, value in zip(x, values):
-        label(ax, xi, value + 1.4, str(value), size=7.0, color=TXT, ha="center")
+        label(ax, xi, value + 5.0, str(value), size=7.0, color=TXT, ha="center")
     ax.set_xticks(x)
     ax.set_xticklabels(years, fontsize=6.6)
     ax.set_ylim(0, 70)
@@ -738,13 +737,13 @@ def fig_verifiability_tradeoff():
           color=TXTDIM, ha="center")
     label(ax, 0.055, 0.47, "size of the risk", size=6.2, color=TXTDIM,
           ha="center", va="center", rotation=90)
-    ax.plot([0.86], [0.62], marker="o", color=AMBER, markersize=7)
-    label(ax, 0.94, 0.62, "released weights", size=6.4, color=AMBER, ha="right")
-    label(ax, 0.94, 0.545, "irreversible, and checkable", size=6.2,
+    ax.plot([0.86], [0.58], marker="o", color=AMBER, markersize=7)
+    label(ax, 0.94, 0.70, "released weights", size=6.4, color=AMBER, ha="right")
+    label(ax, 0.94, 0.625, "irreversible, and checkable", size=6.2,
           color=TXTDIM, ha="right")
-    ax.plot([0.18], [0.74], marker="o", color=ACCENT, markersize=7)
-    label(ax, 0.10, 0.74, "a hosted model", size=6.4, color=ACCENT)
-    label(ax, 0.10, 0.665, "revocable, and not checkable", size=6.2,
+    ax.plot([0.20], [0.76], marker="o", color=ACCENT, markersize=7)
+    label(ax, 0.10, 0.83, "a hosted model", size=6.4, color=ACCENT)
+    label(ax, 0.10, 0.70, "revocable, and not checkable", size=6.2,
           color=TXTDIM)
     label(ax, 0.10, 0.20, "The law spends its capacity on the right-hand point "
           "and leaves the", size=6.3, color=AMBER)
@@ -771,17 +770,17 @@ def fig_verifiability_duty():
     ax.axis("off")
     label(ax, 0.02, 0.93, "The duty, and what it does not ask for",
           size=8.0, color=TXT, weight="bold")
-    y = 0.80
+    y = 0.86
     for a, b in items:
         box(ax, 0.02, y - 0.085, 0.52, 0.085, a, fill=PANEL, edge=ACCENT,
             color=TXT, size=6.4)
         label(ax, 0.58, y - 0.042, b, size=6.4, color=AMBER)
-        y -= 0.125
-    label(ax, 0.02, 0.20, "None of the five is a demand to release weights,",
+        y -= 0.12
+    label(ax, 0.02, 0.19, "None of the five is a demand to release weights,",
           size=6.4, color=TXT)
-    label(ax, 0.02, 0.155, "and that is the point: the remedy the law needs is",
+    label(ax, 0.02, 0.135, "and that is the point: the remedy the law needs is",
           size=6.4, color=TXT)
-    label(ax, 0.02, 0.11, "cheaper than the one it has chosen.", size=6.4,
+    label(ax, 0.02, 0.08, "cheaper than the one it has chosen.", size=6.4,
           color=TXT)
     return save(fig, "verifiability_duty")
 
@@ -799,21 +798,21 @@ def fig_pipeline():
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)
     ax.axis("off")
-    label(ax, 0.02, 0.95, "The measurement, end to end",
+    label(ax, 0.02, 0.96, "The measurement, end to end",
           size=8.0, color=TXT, weight="bold")
-    y = 0.84
+    y = 0.86
     for i, (a, b) in enumerate(stages):
         box(ax, 0.02, y - 0.075, 0.26, 0.075, a, fill=PANEL, edge=ACCENT,
             color=TXT, size=6.6, ha="center", weight="bold")
         label(ax, 0.32, y - 0.037, b, size=6.4, color=TXTDIM)
         if i < len(stages) - 1:
-            arrow(ax, 0.15, y - 0.078, 0.15, y - 0.118, color=ACCENTDIM)
-        y -= 0.145
-    label(ax, 0.02, 0.165, "Every number in the survey is printed by this "
+            arrow(ax, 0.15, y - 0.079, 0.15, y - 0.112, color=ACCENTDIM)
+        y -= 0.13
+    label(ax, 0.02, 0.175, "Every number in the survey is printed by this "
           "program, and every", size=6.3, color=TXT)
-    label(ax, 0.02, 0.105, "number in it is traceable to a statute, a rule or "
+    label(ax, 0.02, 0.120, "number in it is traceable to a statute, a rule or "
           "a held document.", size=6.3, color=TXT)
-    label(ax, 0.02, 0.045, "The tests check that the quotations are present in "
+    label(ax, 0.02, 0.055, "The tests check that the quotations are present in "
           "the corpus,", size=6.3, color=AMBER)
     label(ax, 0.02, 0.005, "character for character.", size=6.3, color=AMBER)
     return save(fig, "pipeline")
@@ -950,7 +949,51 @@ def overlaps(fig):
             oy = min(a.y1, b.y1) - max(a.y0, b.y0)
             if ox > 1.5 and oy > 1.5:
                 bad.append((boxes[i][0], boxes[j][0], round(ox, 1), round(oy, 1)))
-    return bad
+    return bad + box_collisions(fig, renderer)
+
+
+def box_collisions(fig, renderer):
+    """
+    Text that runs into a drawn panel without being inside it. A caption
+    placed inside its own panel is intended; a caption that straddles the
+    edge of one is a fault the eye reads as a smudge.
+    """
+    panels = []
+    for ax in fig.axes:
+        for patch in ax.patches:
+            if not isinstance(patch, Rectangle):
+                continue
+            try:
+                bb = patch.get_window_extent(renderer=renderer)
+            except Exception:
+                continue
+            if bb.width > 1 and bb.height > 1:
+                panels.append(bb)
+    out = []
+    for artist in fig.findobj(matplotlib.text.Text):
+        if not artist.get_visible():
+            continue
+        text = artist.get_text().strip()
+        if not text:
+            continue
+        try:
+            tb = artist.get_window_extent(renderer=renderer)
+        except Exception:
+            continue
+        if tb.width <= 0 or tb.height <= 0:
+            continue
+        for pb in panels:
+            ox = min(tb.x1, pb.x1) - max(tb.x0, pb.x0)
+            oy = min(tb.y1, pb.y1) - max(tb.y0, pb.y0)
+            if ox <= 1.5 or oy <= 1.5:
+                continue
+            inside = (tb.x0 >= pb.x0 - 1 and tb.x1 <= pb.x1 + 1
+                      and tb.y0 >= pb.y0 - 1 and tb.y1 <= pb.y1 + 1)
+            if not inside:
+                out.append((text[:34].replace("\n", " "), "panel edge",
+                            round(ox, 1), round(oy, 1)))
+                break
+    return out
 
 
 def main():

@@ -379,3 +379,61 @@ against both of them and the code computes that score. The Federal Register's
 record for 1993 is not digitised, so the 30 July 1993 proposal notice is
 cited as NIST's own notice cites it, and the attempt to extract it from the
 issue PDF failed and is recorded as a failure rather than as an absence.
+
+## 13 December 2026, later still --- the manuscript, the gate, and the build
+
+The manuscript was written from the ledger, in seven parts and forty-four
+chapters, and the writing was checked by a program rather than by an eye.
+
+**The manuscript gate.** build/check_manuscript.py checks the shape of the
+book and the substance of its citations. It requires the forty-four chapters
+to be present and to carry their labels; the seven parts to sit at the heads
+of their own parts; every chapter to end with a keytakeaways or a commonmyths
+block; every environment to be closed; every cross-reference to resolve;
+every figure file to exist and every figure's label to agree with the file it
+includes; every chapter to fall between 1,700 and 2,100 words; every quoted
+string to appear, character for character, in a document held in
+research/sources or in the ledger; every Federal Register citation, arXiv
+identifier, DOI, treaty number and case citation to be on the verified list;
+every mathematical symbol to be inside mathematics; and none of the forbidden
+phrases or of the 10^{26} figure to appear at all.
+
+**What the gate caught.** Three defects that reading the prose would not
+have caught. Chapter 7 had written its mathematics in text mode, so the sigma
+and the calligraphic S asked the text font for glyphs it does not carry, and
+two accent commands had been left inside the display equation where a sign of
+equality and a full stop belonged; the typeset log reported the missing
+characters and the gate now carries that check. The preface had said the
+Union requires its training-content summary of open-source providers; it
+requires it of every provider, open or closed, and the exception removes the
+technical documentation and the downstream information and nothing else.
+And in chapter 26 the four figures had been captioned and labelled against
+each other, so that the block that included the bills figure carried the
+caption of the layer-gap figure; the caption and the label now follow the
+file, and the gate checks that they do.
+
+**The captions.** Fourteen of the nineteen captions in the book described a
+figure that was not the figure printed: a two-panel plot where the figure is
+a table, a plot where the figure is a list, and so on. Every caption was
+rewritten against the figure that is actually in the book, and the numbers
+quoted in them were recomputed from the rule set rather than read off the
+image.
+
+**The layout.** The detector that checks the figures was extended to compare
+text against drawn panels and not only against other text, and it found six
+more collisions: a caption running into the edge of a panel, two sets of
+value labels sitting on the bars they annotate, the column heads of the heat
+map running into the first row of cells, and the caption of the pipeline
+figure running under the last box. The chokepoint figure was also
+recomposed, because the text in one of its panels was wider than the panel.
+
+**The build.** The book builds to 350 pages, 44 chapters, 19 figures, 45
+embedded fonts, no LaTeX error, no undefined reference, no overfull hbox above
+25 pt, no missing character and no blank page. Two independent builds produce
+the same bytes: sha256 bd9fd18449e4dbdce2b44a8e155ba0bb02ba28999b63044d6a08c6a5fda32332.
+
+**The cover.** Two new plates were generated for this title: a beam of light
+opening into an irreversible fan on the front, and a luminous disc held
+behind bars on the back, with one plume of light escaping through a gap.
+The first back plate was generated and rejected because its subject was too
+large for a back-cover blurb; the history is in research/cover_draw.json.

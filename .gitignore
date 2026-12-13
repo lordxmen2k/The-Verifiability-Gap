@@ -21,3 +21,10 @@ __pycache__/
 
 # scratch
 .tmpwork/
+
+# build-time values, regenerated on every build
+source/.wordcount
+source/generated.tex
+source/*.lof
+source/*.lot
+source/_driver_*

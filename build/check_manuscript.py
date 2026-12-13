@@ -256,6 +256,23 @@ def main():
     check("every chapter is 1,700 to 2,100 words", not short and not long_,
           detail)
 
+    # ---- the figures ------------------------------------------------
+    mismatched = []
+    for key, text in texts.items():
+        for m in re.finditer(
+                r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}(.*?)\\end\{figure\}",
+                text, flags=re.S):
+            target = m.group(1).split("/")[-1]
+            lm = re.search(r"\\label\{([^}]*)\}", m.group(2))
+            if not lm:
+                mismatched.append("%s: a figure with no label" % key)
+                continue
+            expect = "fig_" + lm.group(1).replace("fig:", "") + ".pdf"
+            if target != expect:
+                mismatched.append("%s: %s labelled %s" % (key, target, lm.group(1)))
+    check("every figure file and its label agree", not mismatched,
+          " | ".join(mismatched[:8]))
+
     # ---- quotations ------------------------------------------------
     docs = corpus_fragments()
     corpus = norm(" \n ".join(d for _, d in docs))

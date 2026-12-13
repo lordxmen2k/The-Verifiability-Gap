@@ -1,8 +1,9 @@
 # Zenodo deposit metadata — The Verifiability Gap
 
-**This file is a draft. It is not a deposit.** The book is in research; the
-description below is the argument, not a summary of a finished manuscript, and
-it will be rewritten when the chapters exist.
+**This file is a draft. It is not a deposit.** The manuscript is finished and
+the book builds; the deposit is the owner's action, because only the account
+that holds the reservation can activate the DOI. The description below is the
+argument of the book as it is written, not a marketing summary of it.
 
 ## Title
 
@@ -46,9 +47,9 @@ models were released without training code.
 
 The book therefore does not ask for weights to be published. It asks for a duty
 of verifiability — a commitment to the served weights, published evaluation
-artefacts, the training-data summary already required of open-source
-providers, the incident record, and an independent audit right that does not
-depend on releasing anything — and it derives safeguards from the national
+artefacts, the training-data summary already required of every provider, the
+incident record, and an independent audit right that does not depend on
+releasing anything — and it derives safeguards from the national
 security case, in both directions, using the encryption debate as the
 precedent: states manage irreversible artefacts by regulating the nearest
 reversible chokepoint.
@@ -109,7 +110,7 @@ reversible chokepoint.
 
 | File | What it is |
 |---|---|
-| `output/The-Bounded-Loop.pdf` → `output/The-Verifiability-Gap.pdf` | the book, covers included |
+| `output/The-Verifiability-Gap.pdf` | the book, covers included |
 | `figures/cover_front.pdf` | the front cover, 6 × 9 in |
 | `figures/cover_back.pdf` | the back cover, 6 × 9 in |
 
