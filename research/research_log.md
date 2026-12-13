@@ -294,3 +294,58 @@ book does not have, and it writes to `research/source_ledger.md` — the file
 this book calls its only source of truth. Nothing here invokes it, and it has
 been deleted rather than left standing as a way to overwrite the ledger by
 accident.
+
+## 13 December 2026, later — the encryption precedent, read at last
+
+The owner asked for the encryption debate as the precedent for the whole
+argument, and Part VI carries four chapters on it. Two of the three documents
+the precedent rests on refused this network, so the attempt was made to
+verify them by another route.
+
+**Two rows closed by the registration record.** A DOI is registered with
+Crossref, and that record is the publisher's own statement of what the
+identifier denotes. Blaze's paper resolves: *Protocol failure in the escrowed
+encryption standard*, ACM CCS '94 proceedings, pages 59-67, ACM Press, the
+conference at Fairfax, Virginia in 1994, DOI 10.1145/191177.191193. *Keys
+under doormats* resolves with all fifteen authors, the *Journal of
+Cybersecurity*, article tyv009, published 17 November 2015, Oxford University
+Press, ISSN 2057-2085 and 2057-2093, DOI 10.1093/cybsec/tyv009. The publisher
+pages still refuse this network; the registration records do not, and they are
+the primary record of the identifier. The record for *Keys under doormats*
+carries no volume or issue number, so none is printed. **Two ledger rows move
+from "to verify" to "verified", and the nine that remain are the same nine
+that refused.**
+
+**The state won the rulemaking.** The third document was the instrument
+itself, and it was not where the brief expected it. NIST's notice, at 59 FR
+on 9 February 1994, announces that the Secretary of Commerce approved the
+Escrowed Encryption Standard as FIPS 185, effective 11 March 1994, and it
+carries the full announcement and specifications sections. The notice is
+explicit that the standard "does not mandate the use of escrowed encryption
+devices by Federal government agencies, the private sector or other levels of
+government" and that "the use of such devices is totally voluntary". Four
+more records follow: an exploratory NIST workshop on key escrow standards at
+60 FR 45143 in August 1995, licensing controls on key escrow encryption
+equipment and software at 61 FR 65462 in December 1996, the transfer of
+encryption items out of the Munitions List at 61 FR 68572, and the encryption
+items rule at 63 FR 50516 in September 1998.
+
+**What that does to the argument.** The brief called encryption the case in
+which a state tried this move and lost. The record is more instructive than
+that. The state obtained its instrument, and it was a legitimate one. What it
+lacked was a working escrow — Blaze's protocol failure, and the fact that in
+August 1995 NIST was still running a workshop on the subject rather than
+operating one. **The finding is recorded as E4, and it narrows the claim
+rather than widening it: the state's capacity to gate an irreversible
+artefact is real and demonstrated, and what decides the outcome is whether the
+gate works.** That makes the analogy to AI sharper, not weaker, and it puts
+the question of the closed model — where nobody can check the gate at all —
+exactly where the owner put it.
+
+**Two documents added for the measure.** The Model Openness Framework
+(arXiv:2403.13784) and the Open Source AI Definition 1.0 (the Open Source
+Initiative's own page) are now held, because the book scores a release
+against both of them and the code computes that score. The Federal Register's
+record for 1993 is not digitised, so the 30 July 1993 proposal notice is
+cited as NIST's own notice cites it, and the attempt to extract it from the
+issue PDF failed and is recorded as a failure rather than as an absence.

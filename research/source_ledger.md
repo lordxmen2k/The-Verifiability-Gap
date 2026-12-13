@@ -10,9 +10,9 @@ full.
 yet published: doi.org returns 404 and the Zenodo records API returns no
 record. It is printed in the book and must be published before release.
 
-Status at 12 December 2026: **43 verified**, **12 to verify**, **2 checked and
-found wrong**, and **two findings that narrow the book's claims** (section E).
-**30 primary documents are held** in `research/sources/`, checksums in
+Status at 13 December 2026: **46 verified**, **9 to verify**, **2 checked and
+found wrong**, and **three findings that narrow the book's claims** (section E).
+**36 primary documents are held** in `research/sources/`, checksums in
 `research/sources/MANIFEST.md`.
 
 ---
@@ -93,6 +93,8 @@ found wrong**, and **two findings that narrow the book's claims** (section E).
 | 38 | RAND, *The Artificial General Intelligence Race and International Security* | PEA4155-1, September 2025; held `rand_agi_race_and_international_security.pdf` | "Compute tracking, open hardware audits, and energy-use signatures can verify development activity and allow states or firms to signal capabilities and restraint without intrusive inspection" |
 | 39 | *Estimating Worst-Case Frontier Risks of Open-Weight LLMs* | Wallace et al., arXiv:2508.03153, 5 August 2025; held | Malicious fine-tuning of gpt-oss for maximum biology and cybersecurity capability — the counter-case, measured |
 | 40 | *Toward a Threat Actor Profiling Taxonomy for Pre-Release Risk Management of Open-Weight Frontier Models* | arXiv:2608.25361; held | "**Unlike closed API deployments, open-weight releases are irreversible: weights cannot be recalled, safeguards cannot be patched, and usage cannot be monitored.** The decision must therefore be made prospectively." And: open-weight models are "structurally afforded less protection, favor attackers in the offense-defense balance, and cannot be recalled" |
+| 56 | White, M. et al. *The Model Openness Framework* | arXiv:2403.13784; held `arxiv_2403.13784_model_openness_framework.pdf` | Quoted: the framework "has 17 components to fulfil completeness of model artifacts, which cover the code, data, and documentation that are part of the model development lifecycle"; the components "are categorized into three distinct classes. Each class builds upon the previous one, with Class III being the least complete and Class I being the most complete". **The measure this book scores a release against** |
+| 57 | Open Source Initiative, *The Open Source AI Definition 1.0* | opensource.org/ai/open-source-ai-definition; held `osi_osaid_1.0.html` | The four freedoms — use, study, modify, share — and the required elements: data information, code and parameters. **The other of the two openness tests this book measures against, and the one the law's own carve-out does not use** |
 | 41 | *Fine-Tuning Integrity: Verifiable Constraints on Model Updates with Zero-Knowledge Proofs* | Shang, Yu & Chen (HKUST), arXiv:2604.04738v2, 7 July 2026; held | Succinct model difference proofs certify structured parameter drift without revealing weights. **Measured: the aggregated proof is 1.7 MB against 216 MB for the raw parameter difference, a 127× reduction; total verification takes 10.5 ms; prover time about 6.2 minutes on one CPU core, under 30 seconds with block-level parallelism.** Supports norm-bounded, low-rank and sparse drift — regularised training, LoRA and prefix tuning |
 
 ### The historical precedent
@@ -101,6 +103,9 @@ found wrong**, and **two findings that narrow the book's claims** (section E).
 |---|---|---|---|
 | 42 | *Bernstein v. USDOJ*, 177 F.3d 1139 (9th Cir. 6 May 1999) | held `bernstein_v_usdoj_9thcir_1999.html` | Quoted holding: the EAR regulations "(1) operate as a prepublication licensing scheme that burdens scientific expression, (2) vest boundless discretion in government officials, and (3) lack adequate procedural safeguards. Consequently, we hold that the challenged regulations constitute a prior restraint on speech that offends the First Amendment." |
 | 43 | 18 U.S.C. § 2713 (CLOUD Act) | held `usc_18_2713_cloud_act.html` (Cornell LII) | A provider must disclose data in its possession "regardless of whether such communication, record, or other information is located within or outside of the United States" |
+| 46 | Blaze, M. *Protocol failure in the escrowed encryption standard* | ACM CCS '94 proceedings, pp. 59-67; DOI 10.1145/191177.191193; verified against the Crossref registration record (author, title, venue, pages, publisher ACM Press, conference at Fairfax, Virginia, 1994). **The ACM page itself refuses this network (HTTP 403)**, so the registration record is what is cited | The Clipper Chip's LEAF could be transmitted without a valid key, so the escrow was not escrow |
+| 47 | The escrowed encryption standard itself | Proposed at 58 FR 40791 (30 July 1993); approved as FIPS 185 at 59 FR, 9 February 1994, FR Doc. 94-2919, RIN 0693-AB19, Docket No. 930659-4017, **effective 11 March 1994**; held `fr_1994_ees_fips185_approval.txt`, which carries the full announcement and specifications sections. Later records: 60 FR 45143 (30 August 1995), an exploratory NIST workshop on key escrow standards; 61 FR 65462 (13 December 1996), licensing controls on key escrow encryption equipment and software; 61 FR 68572 (30 December 1996), encryption items transferred from the U.S. Munitions List to the Commerce Control List; 63 FR 50516 (22 September 1998), the encryption items rule that followed | The state obtained its instrument. Quoted from the notice: the standard "does not mandate the use of escrowed encryption devices by Federal government agencies, the private sector or other levels of government" and "the use of such devices is totally voluntary" |
+| 48 | Abelson, H., Anderson, R., Bellovin, S. M., Benaloh, J., Blaze, M., Diffie, W., Gilmore, J., Green, M., Landau, S., Neumann, P. G., Rivest, R. L., Schiller, J. I., Schneier, B., Specter, M. A. and Weitzner, D. J. *Keys under doormats: mandating insecurity by requiring government access to all data and communications* | *The Journal of Cybersecurity*, article tyv009, published 17 November 2015; DOI 10.1093/cybsec/tyv009; verified against the Crossref registration record (fifteen authors, venue, publisher Oxford University Press, ISSN 2057-2085 and 2057-2093). **The publisher's page refuses this network (HTTP 403)**, so the registration record is what is cited. **The record carries no volume or issue number** | Twenty years of the same exceptional-access proposal, and why it destroys the property everybody needs |
 
 ---
 
@@ -110,9 +115,6 @@ found wrong**, and **two findings that narrow the book's claims** (section E).
 |---|---|---|---|
 | 44 | SAFE AI Act: Sec. 702 penalty schedule; Sec. 4 thresholds; Sec. 905 effective dates | the draft PDF, which this network cannot fetch | The daily fine ceilings, the $100M and $10M thresholds, the 10^26 FLOPs floor, the 18-month phase-in. **Nothing about the numbers goes in the book until the document itself is read** |
 | 45 | SAFE AI Act sponsors, release date, and the section-by-section summary | `sarajacobs.house.gov` (403) | The draft's provenance. The summary is a **secondary** document and may not be cited |
-| 46 | Matt Blaze, *Protocol Failure in the Escrowed Encryption Standard* | ACM CCS 1994, doi:10.1145/191177.191193 | The Clipper Chip's LEAF could be transmitted without a valid key: the escrow was not escrow |
-| 47 | Clipper Chip announcement and abandonment, 1993–94 | contemporaneous official record | The key-escrow proposal was made and then withdrawn |
-| 48 | Abelson, Diffie et al., *Keys under doormats* | doi:10.1093/cybsec/tyv009 | Twenty years of the same exceptional-access proposal, and why it destroys the property everybody needs. **Open access at the publisher, which refuses this network** |
 | 49 | RAND, *Securing Artificial Intelligence Model Weights* | rand.org WRA2849-1; DTIC AD1214173 | Roughly forty distinct attack vectors against weights; five security levels |
 | 50 | New York RAISE Act, the enrolled text | nysenate.gov (403) | The text behind the press release |
 | 51 | Japan AI Promotion Act, the text | e-gov / japaneselawtranslation | The statute; only its status is held |
@@ -131,6 +133,13 @@ found wrong**, and **two findings that narrow the book's claims** (section E).
 | AI Index 2026 ch. 1: "over 90% of notable industry models were released with some openness" | Entered in the ledger as the openness finding, from a search snippet | **Wrong, and backwards.** The chapter says over 90% were released **without training code**. The corrected fact is stronger for the thesis, not weaker. Corrected at row 36 |
 
 ---
+
+## D. Primary documents held
+
+`research/sources/` carries every document read so far, with checksums in
+`research/sources/MANIFEST.md`. A document is held only if it was actually
+downloaded and read; the sources that refuse this network are named in the
+ledger rows above rather than being silently skipped.
 
 ## E. Findings that narrow the book's claims
 
@@ -184,9 +193,25 @@ serious people, and Part VI must present it at full strength.
 
 ---
 
-## D. Primary documents held
+### E4. The state won the rulemaking on key escrow and lost the capability
 
-`research/sources/` carries every document read so far, with checksums in
-`research/sources/MANIFEST.md`. A document is held only if it was actually
-downloaded and read; the sources that refuse this network are named in the
-ledger rows above rather than being silently skipped.
+The design brief treats encryption as the case in which a state tried this move
+and lost. The primary record is more complicated, and more instructive.
+
+NIST reviewed the comments on the 30 July 1993 proposal and recommended
+approval; the Secretary of Commerce approved the standard as FIPS 185, and it
+took effect on 11 March 1994. The state had its instrument, and it was a
+legitimate one. What it did not have was a working escrow: Blaze showed the
+LEAF could be transmitted without a valid key, so the escrow was not escrow;
+and in August 1995, two and a half years after the standard took effect, NIST
+was still convening an *exploratory* workshop on key escrow standards rather
+than operating an escrow.
+
+The book's claim must therefore be stated as it is. The state's capacity to
+gate an irreversible artefact is real, and it was demonstrated. What decides
+the outcome is not the law but whether the gate is technically sound and
+politically sustainable. The analogy to AI is sharper for it: the state will
+reach the publication moment, and the open question is whether the gate it
+builds is worth anything — which is the question the verifiability duty
+answers, and which the law's present answer to the closed model does not
+answer at all.
