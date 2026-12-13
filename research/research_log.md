@@ -358,6 +358,20 @@ and the classification test carries no open-source carve-out. The SAFE AI
 Act's own threshold remains unprinted, because that document refuses this
 network. Both findings are recorded as E5.
 
+**A quotation of my own, corrected against the document.** The reference
+implementation carries a rule for the GPAI Code of Practice, and its quotation
+came from the ledger, which quoted the Transparency Chapter as reading "to all
+providers of general-purpose AI models (without prejudice to the exception
+laid down in Article 53(2))". The document was then fetched and read, and the
+text reads "to all providers of general-purpose AI models (without prejudice to
+the exception laid down in Article 53(2) AI Act)". **The ledger's quotation
+was wrong, and it is corrected.** The chapter also says something the summary
+did not: it focuses on the documentation obligations of Art. 53(1)(a) and (b),
+which are precisely the two duties the open-source exception removes, and
+removes only until the model is classified as presenting systemic risk. The
+document is now held, and the test suite checks every quotation in the rule
+set against the corpus, character for character — which is how this was caught.
+
 **Two documents added for the measure.** The Model Openness Framework
 (arXiv:2403.13784) and the Open Source AI Definition 1.0 (the Open Source
 Initiative's own page) are now held, because the book scores a release

@@ -5,7 +5,7 @@ the file, not from a search snippet or a summary. The checksum is of the file
 as downloaded on the date below, so a reader can confirm they hold the same
 document.
 
-**Held:** 36 documents, 28,783,451 bytes as stored; 28,783,481 bytes as
+**Held:** 37 documents, 29,224,593 bytes as stored; 29,224,623 bytes as
 downloaded. The difference of thirty bytes is the redacted identifier in the
 two files marked † below, and nothing else.
 
@@ -29,6 +29,7 @@ two files marked † below, and nothing else.
 | co_sb24_205.htm | 114,808 | 28d48b30b2f3b674797c3139cc7ef2334d54eaceb97407b6dda97437ff74129f |
 | coe_cets225_convention.pdf | 362,548 | 1ac6c8a85f55446cdb53697b57c6be3ce8757068043992955eda571e7fe52f23 |
 | eu_ai_act_consolidated_2026.html | 851,286 | 5e7719f77e8a606b257dc25958ee3222c4383300a5a34270a5b850a2ce8b8715 |
+| gpai_code_of_practice_transparency.pdf | 441142 | 407e3a0a66327847a4bddb811fe619c8a588892ec451d23435d06485c20a4cf8 |
 | fr_1994_ees_fips185_approval.txt | 54,499 | 143ed24a329570d848499691e09e11b18cb5aae937c0fe1db496773c6930ffc4 |
 | fr_1995_key_escrow_fips_meeting_notice.txt | 4,488 | f72f7ffe39768485af514f19b1dc3f2b1c8ec92bb9f2d57cbe1d02aeb3c62ff3 |
 | fr_1996_key_escrow_licensing_61fr65462.txt | 39,176 | 12068ad938faa4674da58c9a9c4b27bda7134b5177eea59d8445798dd3cb8fea |

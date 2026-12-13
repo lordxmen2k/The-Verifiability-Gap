@@ -1,5 +1,5 @@
 #!/bin/sh
-# Build "The Bounded Loop" to PDF.
+# Build "The Verifiability Gap" to PDF.
 # Usage: ./build.sh
 set +e
 cd "$(dirname "$0")"
@@ -103,6 +103,6 @@ if [ "$FINAL" != "$PAGES" ]; then
   exit 1
 fi
 cd ..
-cp "$SRC/main.pdf" "$OUT/The-Bounded-Loop.pdf"
+cp "$SRC/main.pdf" "$OUT/The-Verifiability-Gap.pdf"
 echo "PAGES=$PAGES (of $TOTAL including covers)  WORDS=$WORDS"
 pdfinfo "$OUT/The-Bounded-Loop.pdf" | head -12

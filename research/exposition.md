@@ -428,8 +428,15 @@ been. Every quotation below is verbatim from a document held in
 ### 40. The demand: a verifiability duty
 
 - The five elements, each with the reason it is not weight release: a
-  cryptographic commitment to the served weights; the evaluation artefacts;
-  the training-data summary; the incident record; the independent audit right.
+  cryptographic commitment to the served weights; the evaluation artefacts
+  published rather than filed "upon request" with the AI Office; the serious
+  incident record published rather than reported to the AI Office; the
+  training-data summary Art. 53(1)(d) already requires of every provider, with
+  the addition that a third party be able to check it; and the independent
+  audit right. **Note finding E5: the Union already requires the summary of
+  every provider, so the demand is not the extension of that duty. It is the
+  difference between an information layer addressed to the regulator and one
+  addressed to the public.**
 - The threshold: above a stated capability threshold, and the threshold
   has to be written in terms of capability, not of size.
 - It is not unprecedented: China's Article 19 has required a training-data

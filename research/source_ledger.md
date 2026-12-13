@@ -12,7 +12,7 @@ record. It is printed in the book and must be published before release.
 
 Status at 13 December 2026: **46 verified**, **9 to verify**, **2 checked and
 found wrong**, and **three findings that narrow the book's claims** (section E).
-**36 primary documents are held** in `research/sources/`, checksums in
+**37 primary documents are held** in `research/sources/`, checksums in
 `research/sources/MANIFEST.md`.
 
 ---
@@ -28,7 +28,7 @@ found wrong**, and **three findings that narrow the book's claims** (section E).
 | 3 | AI Act Art. 51 | held `ai_act_article_51.html` | The classification test the exception is voided by |
 | 4 | AI Act Art. 55 | held `ai_act_article_55.html` | The Chapter V obligations that attach once a model is classified systemic risk — the stack that reaches the open-weight publisher |
 | 5 | AI Act Rec. 12 | consolidated text | The Regulation does not apply to AI *systems* released under free and open-source licences unless high-risk or under Arts. 5 or 50 — a carve-out for systems, not for models |
-| 6 | GPAI Code of Practice, Transparency Chapter | ec.europa.eu document 118120 | The Art. 53(1)(a)–(b) duties apply "to all providers of general-purpose AI models (without prejudice to the exception laid down in Article 53(2))" |
+| 6 | GPAI Code of Practice, Transparency Chapter | ec.europa.eu document 118120; held `gpai_code_of_practice_transparency.pdf` | The Art. 53(1)(a)–(b) duties apply "to all providers of general-purpose AI models (without prejudice to the exception laid down in Article 53(2) AI Act)". **The chapter focuses on the documentation obligations of Art. 53(1)(a) and (b) — the two duties that the open-source exception removes, and removes only until the model is classified as presenting systemic risk.** The separate Transparency Appendix for open-source models is not held and is not asserted |
 | 7 | Digital Omnibus on AI | Regulation (EU) 2026/1744 | The AI Act has been amended since first publication |
 | 8 | COM(2026) 503 final + EU Open Source Strategy + Cloud and AI Development Act | Council of State ST-10220-2026-INIT, received 3 June 2026 | The EU is running an open-source strategy for AI sovereignty **and** a compliance stack that reaches open-weight publishers at the top end |
 
