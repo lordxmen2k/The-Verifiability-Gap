@@ -3,49 +3,104 @@
 **The book's only source of truth.** Prose is written from this file, not the
 other way round. One row per source. A row is marked **verified** only when the
 identifier resolves against a primary record that has been read; **to verify**
-when the claim is known to be true but the primary document has not been read
-in full.
+when the claim is known to be true but the primary document has not been read in
+full.
 
-**DOI:** `10.5281/zenodo.25107220` — the owner's reservation. At the time of
-writing it is **reserved and not yet published**: `doi.org` returns 404 and the
-Zenodo records API returns no record for it. It is printed in the book and must
-be published before release.
+**DOI:** `10.5281/zenodo.25107220` — the owner's reservation. Reserved and not
+yet published: doi.org returns 404 and the Zenodo records API returns no
+record. It is printed in the book and must be published before release.
 
-Status at 11 December 2026: **26 verified**, **16 to verify**, **2 checked and
-found wrong**. The book cannot be written until the *to verify* rows close.
+Status at 12 December 2026: **43 verified**, **12 to verify**, **2 checked and
+found wrong**, and **two findings that narrow the book's claims** (section E).
+**30 primary documents are held** in `research/sources/`, checksums in
+`research/sources/MANIFEST.md`.
 
 ---
 
 ## A. Verified
 
+### The EU
+
 | # | Source | Identifier / locator | What it supports |
 |---|---|---|---|
-| 1 | Regulation (EU) 2024/1689 (AI Act), consolidated text as at 27 July 2026 | EUR-Lex CELEX 02024R1689-20260727; held at `research/sources/eu_ai_act_consolidated_2026.html` | Art. 51 classifies GPAI models with systemic risk by high-impact capabilities. **No open-source carve-out in the classification test** |
-| 2 | AI Act Art. 53(2) | held at `research/sources/ai_act_article_53.html` | Quoted: "The obligations set out in paragraph 1, points (a) and (b), shall not apply to providers of AI models that are released under a free and open-source licence that allows for the access, usage, modification, and distribution of the model, and whose parameters, including the weights, the information on the model architecture, and the information on model usage, are made publicly available. **This exception shall not apply to general-purpose AI models with systemic risks.**" |
-| 3 | AI Act Rec. 12 | same consolidated text | The Regulation does not apply to AI *systems* released under free and open-source licences unless high-risk or under Arts. 5 or 50 — a carve-out for systems, not for models |
-| 4 | AI Act Art. 55 | held at `research/sources/ai_act_article_55.html` | The Chapter V obligations that attach once a model is classified systemic risk — the stack that reaches the open-weight publisher |
-| 5 | GPAI Code of Practice, Transparency Chapter | ec.europa.eu newsroom document 118120 | The Art. 53(1)(a)–(b) duties apply "to all providers of general-purpose AI models (without prejudice to the exception laid down in Article 53(2)" |
-| 6 | Digital Omnibus on AI | Regulation (EU) 2026/1744, consolidated into the 27 July 2026 text | The AI Act has been amended since first publication; the consolidated text is the version to cite |
-| 7 | COM(2026) 503 final, *Communication on European Tech Sovereignty, accompanied by an EU Open Source Strategy* | Council of State document ST-10220-2026-INIT; received 3 June 2026 | The EU is simultaneously running an open-source strategy for AI sovereignty and a Cloud and AI Development Act — the countervailing fact in the counter-case |
-| 8 | Executive Order 14365, *Ensuring a National Policy Framework for Artificial Intelligence* | whitehouse.gov presidential actions, 11 December 2025 | US federal policy is a "minimally burdensome" framework; the AG's AI Litigation Task Force is to challenge state AI laws that burden development |
-| 9 | *America's AI Action Plan*, Pillar I, *Encourage Open-Source and Open-Weight AI* | held at `research/sources/americas_ai_action_plan_2025.pdf` | Quoted: models "distributed this way have unique value for innovation because startups can use them flexibly **without being dependent on a closed model provider**"; "many businesses and governments have sensitive data that **they cannot send to closed model vendors**"; "essential for academic research"; "they also have **geostrategic value**"; "the decision of whether and how to release an open or closed model is fundamentally up to the developer" |
-| 10 | BIS, *Framework for Artificial Intelligence Diffusion* | 90 FR 4544, 15 January 2025 | The US once controlled the weights of **closed** frontier models at 10^26 FLOPs — a regime since rescinded (row 11) |
-| 11 | *Addressing Remote Access to Advanced Semiconductors; Interim Final Rule* | 91 FR 74970, 19 November 2026; held at `research/sources/fr_91_74970_model_weights_revocation.html`; RIN 0694-AK50; comments due 19 January 2027 | Quoted: "This IFR revokes the controls on model weights published in the AI Diffusion Rule. BIS has determined that a more effective approach to address national security and foreign policy concerns that arise from the transfer of model weights is through the use of specified destination-based or end-use license requirements." ECCN 4E091 removed from the CCL; Red Flag 28 removed; the AI model-weights FDP rule removed from §734.9. And: "The AI Diffusion Rule has never been enforced." |
-| 12 | SAFE AI Act, discussion draft (Jacobs–Maloy–Beyer), Sec. 205(g) | `sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf` — text quoted from the search index of that PDF; **the PDF itself returns HTTP 403 from this network and must be confirmed against the document before publication** | Minimum federal safety requirements "shall address the release of the model weights of a frontier model to persons outside the covered developer and its affiliates, including—… (C) the weight to be given, in establishing capability thresholds and required actions for such a release, to the fact that the covered developer cannot reverse it" |
-| 13 | SAFE AI Act, Sec. 702 | same document | Findings letters from CAISI and tiered civil penalties. **The penalty amounts and the covered-developer thresholds are still to be read from the document itself** — row 17 |
+| 1 | Regulation (EU) 2024/1689 (AI Act), consolidated 27 July 2026 | EUR-Lex CELEX 02024R1689-20260727; held `eu_ai_act_consolidated_2026.html` | Art. 51 classifies GPAI models with systemic risk by high-impact capabilities; **no open-source carve-out in the classification test** |
+| 2 | AI Act Art. 53(2) | held `ai_act_article_53.html` | Quoted: the Art. 53(1)(a)–(b) duties do not apply to providers of models "released under a free and open-source licence that allows for the access, usage, modification, and distribution of the model, and whose parameters, including the weights, the information on the model architecture, and the information on model usage, are made publicly available. **This exception shall not apply to general-purpose AI models with systemic risks.**" |
+| 3 | AI Act Art. 51 | held `ai_act_article_51.html` | The classification test the exception is voided by |
+| 4 | AI Act Art. 55 | held `ai_act_article_55.html` | The Chapter V obligations that attach once a model is classified systemic risk — the stack that reaches the open-weight publisher |
+| 5 | AI Act Rec. 12 | consolidated text | The Regulation does not apply to AI *systems* released under free and open-source licences unless high-risk or under Arts. 5 or 50 — a carve-out for systems, not for models |
+| 6 | GPAI Code of Practice, Transparency Chapter | ec.europa.eu document 118120 | The Art. 53(1)(a)–(b) duties apply "to all providers of general-purpose AI models (without prejudice to the exception laid down in Article 53(2))" |
+| 7 | Digital Omnibus on AI | Regulation (EU) 2026/1744 | The AI Act has been amended since first publication |
+| 8 | COM(2026) 503 final + EU Open Source Strategy + Cloud and AI Development Act | Council of State ST-10220-2026-INIT, received 3 June 2026 | The EU is running an open-source strategy for AI sovereignty **and** a compliance stack that reaches open-weight publishers at the top end |
+
+### The United States, federal
+
+| # | Source | Identifier / locator | What it supports |
+|---|---|---|---|
+| 9 | EO 14365, *Ensuring a National Policy Framework for Artificial Intelligence* | whitehouse.gov, 11 December 2025 | A "minimally burdensome" national framework; the AG's AI Litigation Task Force is to challenge state AI laws |
+| 10 | *America's AI Action Plan*, Pillar I, *Encourage Open-Source and Open-Weight AI* | held `americas_ai_action_plan_2025.pdf` | Quoted: open-weight models have "unique value for innovation because startups can use them flexibly **without being dependent on a closed model provider**"; they serve "businesses and governments [with] sensitive data that **they cannot send to closed model vendors**"; they are "essential for academic research"; and "they also have **geostrategic value**" |
+| 11 | BIS, *Framework for Artificial Intelligence Diffusion* | 90 FR 4544, 15 January 2025 | The US once controlled the weights of **closed** frontier models at 10^26 FLOPs — rescinded at row 12 |
+| 12 | *Addressing Remote Access to Advanced Semiconductors; Interim Final Rule* | 91 FR 74970, effective 19 November 2026; held `fr_91_74970_model_weights_revocation.html`; RIN 0694-AK50; comments due 19 January 2027 | Quoted: "This IFR revokes the controls on model weights published in the AI Diffusion Rule. BIS has determined that a more effective approach to address national security and foreign policy concerns that arise from the transfer of model weights is through the use of specified destination-based or end-use license requirements." ECCN 4E091 removed from the CCL; Red Flag 28 removed from part 732; the model-weights FDP rule removed from § 734.9; and "The AI Diffusion Rule has never been enforced" |
+| 13 | SAFE AI Act, discussion draft (Jacobs–Maloy–Beyer), Sec. 205(g) | `sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf` — text quoted from the search index of that PDF; **the PDF refuses this network (HTTP 403) and must be confirmed against the document before publication** | Minimum federal safety requirements "shall address the release of the model weights of a frontier model to persons outside the covered developer and its affiliates, including—… (C) the weight to be given, in establishing capability thresholds and required actions for such a release, to the fact that the covered developer cannot reverse it" |
 | 14 | SAFE AI Act, Sec. 703 | same document | "Sec. 703. Release of model weights pending remediation." The instrument choice: the release of weights is what gets gated |
-| 15 | SAFE AI Act, Sec. 4(b)(2) | same document | "Continuing coverage under section 4(b)(2) does not require a covered developer to recall, disable, or retrieve model weights from a person outside its control where it cannot reasonably do so" — the draft concedes irreversibility in terms |
-| 16 | SAFE AI Act, Sec. 205(g)(2) | same document | "Nothing in this subsection authorizes a restriction on the release of model weights that is not based on the capabilities of the model within a covered risk domain." — the draft's own limit on its own reach |
-| 17 | *Bernstein v. USDOJ*, 177 F.3d 1139 (9th Cir. 6 May 1999) | held at `research/sources/bernstein_v_usdoj_9thcir_1999.html` | Quoted holding: the EAR regulations "(1) operate as a prepublication licensing scheme that burdens scientific expression, (2) vest boundless discretion in government officials, and (3) lack adequate procedural safeguards. Consequently, we hold that the challenged regulations constitute a prior restraint on speech that offends the First Amendment." |
-| 18 | 18 U.S.C. § 2713 (CLOUD Act) | held at `research/sources/usc_18_2713_cloud_act.html` (Cornell LII) | "A provider of electronic communication service or remote computing service shall comply with the obligations of this chapter to preserve, backup, or disclose the contents of a wire or electronic communication and any record or other information pertaining to a customer or subscriber within such provider's possession, custody, or control, **regardless of whether such communication, record, or other information is located within or outside of the United States**." |
-| 19 | *Latombe v. Commission*, Case T-553/23, judgment of 3 September 2025 | held at `research/sources/latombe_v_commission_t553_2023.pdf` (OJ C/2025/5446) | The action for annulment of Commission Implementing Decision (EU) 2023/1795 (the EU-US Data Privacy Framework) is **dismissed**. The operative part: the court dismisss the action, orders the applicant to bear his own costs and those of the Commission, and orders the United States to bear its own costs |
-| 20 | New York RAISE Act, S6953B/A6453B | governor.ny.gov, 19 December 2025 | Large frontier developers must publish safety frameworks and report critical incidents to the State within 72 hours; the AG may sue for failure to report or false statements; a new oversight office in the Department of Financial Services |
-| 21 | California SB 53, Transparency in Frontier AI Act | gov.ca.gov, 29 September 2025 | Large frontier developers publish a framework; the CalCompute consortium; a mechanism to report critical safety incidents |
-| 22 | Stanford AI Index 2026, ch. 3 (Responsible AI) | held at `research/sources/ai_index_2026_ch3_responsible_ai.pdf` | Quoted: "After rising on the Foundation Model Transparency Index from 37 to 58 between 2023 and 2024, the average score dropped to 40 in 2025. Major gaps persist in disclosure around training data, compute resources, and post-deployment impact." |
-| 23 | Stanford AI Index 2026, ch. 3, *The Openness Index* | same PDF | Quoted: "The Artificial Analysis Openness Index scores AI models on a 0 to 100 scale based on how freely weights can be accessed and licensed, as well as the level of transparency around training methodology and pre- and post-training data. **Scores are low across leading models, with most falling between 2 and 16 out of 100.** K2 Think and Olmo 3 32B Think scored the highest, and they are also the **only two models that scored any points for pre-training data transparency. Every other model in the index scores zero in that category.**" And: "**over 90% of notable industry models were released without training code in 2025.**" |
-| 24 | Stanford AI Index 2026, ch. 8 (Policy and Governance) | held at `research/sources/ai_index_2026_ch8_policy_and_governance.pdf` | Quoted: "Between 2016 and 2025, the United States passed the most AI-related bills, 25 in total, followed by South Korea with 17. Japan, France, and Italy were also relatively active, with each passing 9 to 10 laws. Over the same period, other countries, such as Russia and Saudi Arabia, passed very few, if any, AI-specific legislation." And of the United States: "federal policy shifted toward deregulation even as state legislatures passed a record number of AI-related bills." |
-| 25 | RAND, *The Artificial General Intelligence Race and International Security* | PEA4155-1, September 2025; held at `research/sources/rand_agi_race_and_international_security.pdf` | "Compute tracking, open hardware audits, and energy-use signatures can verify development activity and allow states or firms to signal capabilities and restraint without intrusive inspection." The paper reads the AI Action Plan's open-weight endorsement as exactly this kind of verifiability |
-| 26 | *Toward a Threat Actor Profiling Taxonomy for Pre-Release Risk Management of Open-Weight Frontier Models* | arXiv:2608.25361; held at `research/sources/arxiv_2608.25361_open_weight_pre_release_threat_modelling.pdf` | "Because open-weight models are structurally afforded less protection, favor attackers in the offense-defense balance, and **cannot be recalled**, pre-release practices face considerable pressure to get it right." And: "once weights are released, they can be used and modified **without any authoritative oversight**" |
+| 15 | SAFE AI Act, Sec. 4(b)(2) | same document | "Continuing coverage under section 4(b)(2) does not require a covered developer to recall, disable, or retrieve model weights from a person outside its control where it cannot reasonably do so" |
+| 16 | SAFE AI Act, Sec. 205(g)(2) | same document | "Nothing in this subsection authorizes a restriction on the release of model weights that is not based on the capabilities of the model within a covered risk domain." |
+
+### The United States, states
+
+| # | Source | Identifier / locator | What it supports |
+|---|---|---|---|
+| 17 | New York RAISE Act, S6953B/A6453B | governor.ny.gov, 19 December 2025 | Large frontier developers must publish safety frameworks and report critical incidents to the State within 72 hours; the AG may sue; a new oversight office in the Department of Financial Services |
+| 18 | California SB 53, Transparency in Frontier AI Act | gov.ca.gov, 29 September 2025 | Large frontier developers publish a framework; the CalCompute consortium; a mechanism to report critical safety incidents |
+| 19 | Texas TRAIGA, HB 149 (enrolled) | held `tx_traiga_hb149.htm`, HB00149F | Title: the Texas Responsible Artificial Intelligence Governance Act; "relating to regulation of the use of artificial intelligence systems in this state; providing civil penalties". Subtitle D, *Artificial Intelligence Protection*, Chapter 551 General Provisions and Chapter 554, the Texas Artificial Intelligence Council. Sec. 551.002 applicability: only a person who promotes, advertises or conducts business in Texas, produces a product or service used by Texas residents, or develops or deploys an AI system in Texas |
+| 20 | Colorado SB 24-205 | held `co_sb24_205.htm` | The Colorado AI Act, its consumer-protection duties and its delayed effective date |
+| 21 | Illinois HB 3773 | held `il_hb3773.htm` | The Illinois statute, in force 1 January 2026 |
+
+### The United Kingdom, Switzerland, and the multilateral layer
+
+| # | Source | Identifier / locator | What it supports |
+|---|---|---|---|
+| 22 | UK Crime and Policing Act 2026 (2026 c. 20), s. 249 | held `uk_cpa2026_s249_data.xml`, `uk_crime_and_policing_act_2026_s249.html` and `uk_crime_and_policing_act_2026.html` (one commentary identifier redacted on ingest; the text is unchanged, see the manifest) | Quoted: "The Secretary of State must, no later than 31 December 2026, lay before Parliament a report about the progress that has been made towards making regulations under section 216A of the Online Safety Act 2023 (**power to amend Act in relation to illegal AI-generated content**)." In force at Royal Assent. **The UK's AI power is a content power, not a model-release power** |
+| 23 | Council of Europe Framework Convention on AI, CETS 225 (5.IX.2024) | held `coe_cets225_convention.pdf` | Art. 3(3): the Convention "**shall not apply to research and development activities regarding artificial intelligence systems not yet made available for use**, unless testing or similar activities are undertaken in such a way that they have the potential to interfere with human rights, democracy and the rule of law." Art. 3(4): "Matters relating to national defence do not fall within the scope of this Convention." Art. 13 (safe innovation): controlled environments for developing and testing AI systems under supervision. Art. 16: graduated and differentiated risk measures |
+| 24 | Swiss Federal Office of Communications (BAKOM), *Artificial Intelligence* | held `ch_ai_regulation_overview_2026.html`, published 28 October 2026 | "In Switzerland, **there is not yet any overarching legislation specifically on AI**." The Federal Council decided on 12 February 2025 to adopt a Swiss regulatory approach and to ratify the Council of Europe Convention; amendments to be sector-specific; non-binding measures envisaged |
+
+### Asia and the Pacific
+
+| # | Source | Identifier / locator | What it supports |
+|---|---|---|---|
+| 25 | South Korea AI Basic Act | law.go.kr English search, held `kr_ai_basic_act_en_law.html` | "FRAMEWORK ACT ON THE DEVELOPMENT OF ARTIFICIAL INTELLIGENCE AND THE CREATION OF A FOUNDATION FOR TRUST", Act No. 20676, promulgated 21 January 2025, **in force 22 January 2026**, Ministry of Science and ICT; Enforcement Decree in force the same day |
+| 26 | China, Interim Measures for the Management of Generative AI Services (2023) | held `cn_interim_measures_generative_ai.htm` | Art. 7: lawful training data (lawful origin, no IP infringement, consent for personal information, quality, and the Cybersecurity / Data Security / PIPL requirements). Art. 8: annotation rules, quality assessment and sampling. Art. 17: providers of services **with public-opinion or social-mobilisation attributes** must complete a **security assessment** and **algorithm filing**. Art. 19: on supervision, providers must explain "训练数据来源、规模、类型、标注规则、算法机制机理" — the source, scale, type and annotation rules of the training data and the mechanism of the algorithm — and give technical and data support. Art. 20: cross-border services that do not comply are handled by technical measures. Art. 21: penalties including **suspension of the service** |
+| 27 | China, Measures for Labelling AI-Generated and Synthetic Content | held `cn_ai_content_labelling_measures_2025.html`; 国信办通字〔2025〕2号, issued 14 March 2025 | Art. 3: labelling is **explicit** (perceptible) and **implicit** (in file metadata). Art. 4: explicit labelling requirements per medium, and the labelling must survive download, copy and export. Art. 5: implicit labels carry content attributes, the provider's name or code and a content number; digital watermarks encouraged. Art. 6: distributors must check the metadata and label. Art. 12: labelling materials must be supplied when filing for algorithm registration and security assessment. Art. 14: **in force from 1 September 2025** |
+| 28 | India, IT (Intermediary Guidelines and Digital Media Ethics Code) Rules 2021, as updated 10 February 2026 | held `in_it_rules_2021_updated_2026_02_10.pdf` | A new defined term, "**synthetically generated information**" (audio, visual or audio-visual information), with a due-diligence duty on intermediaries: require users to declare whether information is synthetically generated; label it clearly and prominently; not knowingly permit or promote its dissemination; and verify user declarations |
+| 29 | Japan AI Promotion Act | e-gov / japaneselawtranslation | In force; a promotion law without penalties |
+| 30 | Hong Kong Generative AI Technical and Application Guideline v1.1 | held `hk_generative_ai_guideline_v1_1.pdf`, December 2025 | A technical guideline, not a statute |
+| 31 | Taiwan Artificial Intelligence Basic Act | law.moj.gov.tw | On the statute's books |
+
+### The Americas beyond the United States, and the Gulf
+
+| # | Source | Identifier / locator | What it supports |
+|---|---|---|---|
+| 32 | Brazil PL 2338/2023 | Senado materia 157233, held `br_pl_2338_2023_senado.htm` | "Marco Legal da Inteligência Artificial"; author Sen. Rodrigo Pacheco (PSD/MG); approved by the Senate plenum 26 December 2024; **remitted to the Chamber of Deputies 17 March 2025**; tramitação encerrada; public consultation 35,806 in favour against 31,547 against |
+| 33 | Israel AI Strategy Report 2026 | held `il_ai_strategy_report_2026.pdf`, May 2026 | Regulation by certification pathway and international standard-setting, not by statute |
+| 34 | UAE Charter for the Development and Use of AI | uaelegislation.gov.ae, issued 10 June 2024 | A charter, not a statute |
+
+### The measurement and the counter-case literature
+
+| # | Source | Identifier / locator | What it supports |
+|---|---|---|---|
+| 35 | Stanford AI Index 2026, ch. 3 | held `ai_index_2026_ch3_responsible_ai.pdf` | "After rising on the Foundation Model Transparency Index from 37 to 58 between 2023 and 2024, the average score dropped to 40 in 2025." |
+| 36 | Stanford AI Index 2026, ch. 3, *The Openness Index* | same PDF | "Scores are low across leading models, with **most falling between 2 and 16 out of 100**. K2 Think and Olmo 3 32B Think scored the highest, and they are also the **only two models that scored any points for pre-training data transparency. Every other model in the index scores zero in that category**." And: "**over 90% of notable industry models were released without training code in 2025**" |
+| 37 | Stanford AI Index 2026, ch. 8 | held `ai_index_2026_ch8_policy_and_governance.pdf` | "Between 2016 and 2025, the United States passed the most AI-related bills, 25 in total, followed by South Korea with 17. Japan, France, and Italy were also relatively active, with each passing 9 to 10 laws." And of the US: "federal policy shifted toward deregulation even as state legislatures passed a record number of AI-related bills" |
+| 38 | RAND, *The Artificial General Intelligence Race and International Security* | PEA4155-1, September 2025; held `rand_agi_race_and_international_security.pdf` | "Compute tracking, open hardware audits, and energy-use signatures can verify development activity and allow states or firms to signal capabilities and restraint without intrusive inspection" |
+| 39 | *Estimating Worst-Case Frontier Risks of Open-Weight LLMs* | Wallace et al., arXiv:2508.03153, 5 August 2025; held | Malicious fine-tuning of gpt-oss for maximum biology and cybersecurity capability — the counter-case, measured |
+| 40 | *Toward a Threat Actor Profiling Taxonomy for Pre-Release Risk Management of Open-Weight Frontier Models* | arXiv:2608.25361; held | "**Unlike closed API deployments, open-weight releases are irreversible: weights cannot be recalled, safeguards cannot be patched, and usage cannot be monitored.** The decision must therefore be made prospectively." And: open-weight models are "structurally afforded less protection, favor attackers in the offense-defense balance, and cannot be recalled" |
+| 41 | *Fine-Tuning Integrity: Verifiable Constraints on Model Updates with Zero-Knowledge Proofs* | Shang, Yu & Chen (HKUST), arXiv:2604.04738v2, 7 July 2026; held | Succinct model difference proofs certify structured parameter drift without revealing weights. **Measured: the aggregated proof is 1.7 MB against 216 MB for the raw parameter difference, a 127× reduction; total verification takes 10.5 ms; prover time about 6.2 minutes on one CPU core, under 30 seconds with block-level parallelism.** Supports norm-bounded, low-rank and sparse drift — regularised training, LoRA and prefix tuning |
+
+### The historical precedent
+
+| # | Source | Identifier / locator | What it supports |
+|---|---|---|---|
+| 42 | *Bernstein v. USDOJ*, 177 F.3d 1139 (9th Cir. 6 May 1999) | held `bernstein_v_usdoj_9thcir_1999.html` | Quoted holding: the EAR regulations "(1) operate as a prepublication licensing scheme that burdens scientific expression, (2) vest boundless discretion in government officials, and (3) lack adequate procedural safeguards. Consequently, we hold that the challenged regulations constitute a prior restraint on speech that offends the First Amendment." |
+| 43 | 18 U.S.C. § 2713 (CLOUD Act) | held `usc_18_2713_cloud_act.html` (Cornell LII) | A provider must disclose data in its possession "regardless of whether such communication, record, or other information is located within or outside of the United States" |
 
 ---
 
@@ -53,28 +108,18 @@ found wrong**. The book cannot be written until the *to verify* rows close.
 
 | # | Source | Identifier / locator | Claim it must support |
 |---|---|---|---|
-| 27 | SAFE AI Act: Sec. 702 penalty schedule; Sec. 4 thresholds; Sec. 905 effective dates | the draft PDF, which must be obtained and read | The daily fine ceilings, the $100M and $10M thresholds, the 10^26 FLOPs floor, and the 18-month phase-in. **Nothing about the numbers goes in the book until the document itself is read** |
-| 28 | SAFE AI Act: sponsors, release date, phase-in, and the section-by-section summary | `sarajacobs.house.gov/imo/media/doc/safe_ai_act_section_by_section.docx` | The draft's provenance. The summary is a **secondary** document and may not be cited |
-| 29 | Matt Blaze, *Protocol Failure in the Escrowed Encryption Standard* | ACM CCS 1994, doi:10.1145/191177.191193 | The Clipper Chip's LEAF could be transmitted without a valid key: the escrow was not escrow |
-| 30 | Clipper Chip announcement and abandonment, 1993–94 | NBER, GAO or contemporaneous official record | The key-escrow proposal was made and then withdrawn |
-| 31 | Abelson, Diffie et al., *Keys under doormats* | doi:10.1093/cybsec/tyv009 | Twenty years of the same exceptional-access proposal, and why it destroys the property everybody needs. **Open access at the publisher, but the host refused this network** |
-| 32 | RAND, *Securing Artificial Intelligence Model Weights* (interim report) | rand.org WRA2849-1; DTIC AD1214173 | Frontier labs face roughly forty distinct attack vectors against weights; five security levels proposed |
-| 33 | Nevo, Lahav, Karpur, Alstott, Matheny, *Securing AI Model Weights* | referenced in the RAND 2025 paper | The weights-securing literature the national security chapter leans on |
-| 34 | Wallace et al. 2025, on CBRN and offensive-cyber uplift | citation to be established | The dual-use capability claims the counter-case must weigh |
-| 35 | *Fine-Tuning Integrity: Verifiable Constraints on Model Updates with Zero-Knowledge Proofs* | arXiv:2604.04738; held at `research/sources/arxiv_2604.04738_fine_tuning_integrity.pdf` | Succinct model difference proofs: certified parameter drift without revealing weights — the technical basis of the verifiability duty. **Held, but not yet read through** |
-| 36 | UK: Crime and Policing Act 2026; the regulation-making powers it confers | legislation.gov.uk | The UK has no AI statute but has new, unused regulation-making powers |
-| 37 | UK: the AI Security Institute and its testing role; the summer 2026 agentic incidents | gov.uk; the House of Commons Library briefing of 7 December 2026 | The UK's approach is institutional rather than legislative |
-| 38 | South Korea AI Basic Act and Enforcement Decree | law.go.kr; MSIT notice, 22 January 2026 | In force 22 January 2026; transparency and high-impact duties; at least a one-year grace on fines |
-| 39 | Japan AI Promotion Act | e-gov.go.jp | In force; a promotion law without penalties |
-| 40 | China: Interim Measures for the Management of Generative AI Services (2023) | cac.gov.cn; the official English translation | Binding targeted measures from 15 August 2023; filing and security review |
-| 41 | China: AI-generated content labelling measures (1 September 2025); Cybersecurity Law amendment | cac.gov.cn | Mandatory labelling; amended Cybersecurity Law from 1 January 2026 |
-| 42 | India: IT Rules amendment, February 2026 | meity.gov.in | Binding, inside a platform law rather than a standalone AI act |
-| 43 | Brazil PL 2338/2023 | senate.br | Pending in the Senate; the Chamber's position |
-| 44 | Texas TRAIGA (HB 149) | capitol.texas.gov | In force 1 January 2026; frontier-developer duties; prohibitions on deliberate development for mass-casualty harm |
-| 45 | Illinois HB 3773 | ilga.gov | In force 1 January 2026 |
-| 46 | Colorado AI Act; New York RAISE effective dates | Colorado General Assembly; NY Senate | Both deferred into 2027 |
-| 47 | Singapore, Switzerland, Israel, the UAE, Taiwan, Hong Kong | each jurisdiction's own official source | The jurisdictions that regulate models rather than applications |
-| 48 | Council of Europe Framework Convention CETS 225 | coe.int treaty office | Signed by twenty parties, ratified by the EU, not yet in force |
+| 44 | SAFE AI Act: Sec. 702 penalty schedule; Sec. 4 thresholds; Sec. 905 effective dates | the draft PDF, which this network cannot fetch | The daily fine ceilings, the $100M and $10M thresholds, the 10^26 FLOPs floor, the 18-month phase-in. **Nothing about the numbers goes in the book until the document itself is read** |
+| 45 | SAFE AI Act sponsors, release date, and the section-by-section summary | `sarajacobs.house.gov` (403) | The draft's provenance. The summary is a **secondary** document and may not be cited |
+| 46 | Matt Blaze, *Protocol Failure in the Escrowed Encryption Standard* | ACM CCS 1994, doi:10.1145/191177.191193 | The Clipper Chip's LEAF could be transmitted without a valid key: the escrow was not escrow |
+| 47 | Clipper Chip announcement and abandonment, 1993–94 | contemporaneous official record | The key-escrow proposal was made and then withdrawn |
+| 48 | Abelson, Diffie et al., *Keys under doormats* | doi:10.1093/cybsec/tyv009 | Twenty years of the same exceptional-access proposal, and why it destroys the property everybody needs. **Open access at the publisher, which refuses this network** |
+| 49 | RAND, *Securing Artificial Intelligence Model Weights* | rand.org WRA2849-1; DTIC AD1214173 | Roughly forty distinct attack vectors against weights; five security levels |
+| 50 | New York RAISE Act, the enrolled text | nysenate.gov (403) | The text behind the press release |
+| 51 | Japan AI Promotion Act, the text | e-gov / japaneselawtranslation | The statute; only its status is held |
+| 52 | Singapore Model AI Governance Framework | imda.gov.sg | The framework text |
+| 53 | Taiwan Artificial Intelligence Basic Act, the text | law.moj.gov.tw (TLS refused) | The statute |
+| 54 | UAE AI Charter, the text | uaelegislation.gov.ae (403) | The charter |
+| 55 | Korea Enforcement Decree Arts. 24 and 29 | the Decree itself | The 10^26 FLOPs safety threshold and the foreign-operator representative thresholds, presently known only from a secondary summary |
 
 ---
 
@@ -82,14 +127,66 @@ found wrong**. The book cannot be written until the *to verify* rows close.
 
 | Identifier | What it was | What actually happened |
 |---|---|---|
-| BIS model-weights export controls, 10^26 FLOPs (90 FR 4544) | The US controlled the weights of **closed** frontier models and left open weights alone — the obvious counterexample to the book's thesis | **Revoked.** The interim final rule at 91 FR 74970 (19 November 2026) revokes the model-weights controls in full, removes ECCN 4E091 from the CCL, and removes Red Flag 28. The counterexample no longer exists, and the asymmetry is sharper than it was in January 2025 |
-| AI Index 2026, ch. 1: "over 90% of notable industry models were released with some openness" | Taken from a search snippet and entered in the ledger as the openness finding | **Wrong, and backwards.** The chapter says "over 90% of notable industry models were released **without training code** in 2025". The finding is not that openness is common but that the training code is almost always withheld, even where weights are open — which is a stronger statement of the book's thesis, not a weaker one. Corrected at row 23 |
+| BIS model-weights export controls, 10^26 FLOPs (90 FR 4544) | The US controlled the weights of **closed** frontier models and left open weights alone — the obvious counterexample to the book's thesis | **Revoked** by the interim final rule at 91 FR 74970 (19 November 2026), which removes ECCN 4E091 from the CCL and Red Flag 28 from part 732. The counterexample no longer exists |
+| AI Index 2026 ch. 1: "over 90% of notable industry models were released with some openness" | Entered in the ledger as the openness finding, from a search snippet | **Wrong, and backwards.** The chapter says over 90% were released **without training code**. The corrected fact is stronger for the thesis, not weaker. Corrected at row 36 |
+
+---
+
+## E. Findings that narrow the book's claims
+
+These are not corrections of fact but corrections of *reach*. Each was found by reading
+a document, and each constrains what the book may assert.
+
+### E1. The verifiability duty is not unprecedented
+
+**China's Interim Measures, Article 19**, have required since August 2023 that a
+provider of generative AI services, on supervision, explain the source, scale,
+type and annotation rules of its training data and the mechanism of its
+algorithm, and provide technical and data support. The labelling measures add
+explicit and implicit labels that survive download, copy and export, and the
+implied metadata carries the provider's own name or code.
+
+The book therefore cannot claim that the information layer of a verifiability duty
+is a new idea, and it must not present it as one. What it may claim is narrower
+and sharper: **the duty exists, it is cheap, it has a working cryptographic
+form, and it is not required of the providers the law exempts.** The closed
+frontier labs answer to none of it, while the open-weight publishers answer to
+the training-data summary and the documentation duties of Article 53.
+
+### E2. The enrolled Texas statute does not say what the summaries say
+
+A secondary analysis of TRAIGA describes frontier-developer duties, a $100M
+threshold and a 10^26 FLOPs floor. **The enrolled bill held here contains
+neither the word "frontier" nor a FLOPs threshold.** It defines an
+"artificial intelligence system" broadly, limits its own applicability to
+persons who promote, advertise or conduct business in Texas, produce products
+used by Texas residents, or develop or deploy an AI system in Texas, and creates
+the Texas Artificial Intelligence Council.
+
+The book must therefore describe Texas as it is written — a use-and-deployment
+statute with a testing programme and a council — and must not carry the
+frontier-developer framing into the text until the committee materials that
+produced it are read. **This is the second time a secondary summary has
+disagreed with the instrument, and the second time the instrument has won.**
+
+### E3. The counter-case literature states the book's own thesis
+
+The pre-release threat-modelling literature for open-weight developers writes:
+"**Unlike closed API deployments, open-weight releases are irreversible:
+weights cannot be recalled, safeguards cannot be patched, and usage cannot be
+monitored.** The decision must therefore be made prospectively."
+
+The field's own work on the danger of open release already frames the asymmetry
+in exactly the terms this book uses, and in the same breath names the closed API
+deployment as the revocable, supervisable alternative. That is a gift to the
+argument and a warning to the tone: the counter-case is strong, it is held by
+serious people, and Part VI must present it at full strength.
 
 ---
 
 ## D. Primary documents held
 
-`research/sources/` carries the documents read so far, with their checksums in
+`research/sources/` carries every document read so far, with checksums in
 `research/sources/MANIFEST.md`. A document is held only if it was actually
-downloaded and read; the sources that refused this network are named in the
+downloaded and read; the sources that refuse this network are named in the
 ledger rows above rather than being silently skipped.

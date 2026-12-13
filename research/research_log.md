@@ -151,3 +151,146 @@ build scaffold with the written front matter. There is **no tag and no
 release**, because there is no book to release and the DOI is not yet live. The
 guard in `build.sh` refuses to build while the back matter holds a placeholder,
 so the repository cannot accidentally present itself as a finished manuscript.
+## 12 December 2026 — the survey closes, and three findings narrow the book
+
+The second half of the research phase is done. Sixteen more jurisdictions and
+papers were read from the file, and the ledger now carries **43 verified rows**
+against **12 still to verify**, with **30 primary documents held** and
+checksums in `research/sources/MANIFEST.md`.
+
+### What was read, and what it said
+
+- **The Council of Europe Framework Convention (CETS 225).** Article 3(3): the
+  Convention "shall not apply to research and development activities regarding
+  artificial intelligence systems **not yet made available for use**". A treaty
+  that carves out the pre-release stage, for the same reason the EU's
+  Article 53(2) does and for the same reason the SAFE AI Act draft gates the
+  release: the harm has not happened yet, and the irreversible act is the only
+  place left to intervene. Article 3(4) puts national defence out of scope
+  entirely. Article 13 asks for controlled environments — sandboxes — under
+  supervision.
+- **China, Interim Measures for the Management of Generative AI Services.**
+  Article 17 requires a security assessment and algorithm filing for services
+  with public-opinion or social-mobilisation attributes. Article 20 permits
+  technical measures against foreign services that do not comply. Article 21
+  includes suspension of the service among the penalties. **Article 19 requires
+  a provider, on supervision, to explain the source, scale, type and annotation
+  rules of its training data and the mechanism of its algorithm.**
+- **China's labelling measures**, in force 1 September 2025: explicit and
+  implicit labels, the implicit one carrying the provider's own name or code
+  and a content number, and the label required to survive download, copy and
+  export.
+- **The United Kingdom.** Section 249 of the Crime and Policing Act 2026
+  requires a report to Parliament by 31 December 2026 on progress towards
+  regulations under section 216A of the Online Safety Act 2023 — a power to
+  amend that Act "in relation to illegal AI-generated content". **The UK's
+  AI power is a content power. It says nothing about model release.**
+- **South Korea.** The Framework Act on the Development of Artificial
+  Intelligence and the Creation of a Foundation for Trust, Act No. 20676,
+  promulgated 21 January 2025 and in force 22 January 2026, with its
+  Enforcement Decree.
+- **Texas.** TRAIGA as enrolled: an artificial intelligence system defined
+  broadly, an applicability clause limited to persons who promote, advertise
+  or conduct business in Texas, produce products used by Texas residents, or
+  develop or deploy an AI system in Texas, and a Texas Artificial Intelligence
+  Council.
+- **Brazil.** PL 2338/2023, approved by the Senate plenum on 26 December 2024
+  and remitted to the Chamber of Deputies on 17 March 2025; public consultation
+  35,806 in favour against 31,547 against.
+- **Switzerland.** No overarching AI legislation; the Federal Council decided on
+  12 February 2025 to ratify the Council of Europe Convention and to keep
+  amendments sector-specific.
+- **India.** The IT Rules as updated on 10 February 2026 define
+  "synthetically generated information" and put a due-diligence duty on
+  intermediaries to require declarations, label content, not knowingly promote
+  it, and verify the declarations.
+
+### Three findings that narrow the book
+
+**1. The verifiability duty is not a new idea.** China's Article 19 has
+required an explanation of the training data, on demand, since August 2023, and
+the labelling measures add an implicit label carrying the provider's own name
+that must survive export. The book therefore cannot present the information
+layer as unprecedented. What it can say is narrower and stronger: the duty
+exists, it is cheap, it has a working cryptographic form, and it is not
+required of the providers the law exempts.
+
+**2. The enrolled Texas statute does not say what the summaries say.** A
+secondary analysis describes frontier-developer duties and a FLOPs threshold in
+TRAIGA. The enrolled bill held here contains neither the word "frontier" nor a
+FLOPs threshold. Texas must be described as written — a use-and-deployment
+statute with a testing programme and a council — and the frontier framing must
+not enter the text until the committee materials are read. **This is the second
+time a secondary summary has disagreed with the instrument, and the second
+time the instrument has won.**
+
+**3. The counter-case literature states the book's own thesis.** The
+pre-release threat-modelling paper for open-weight developers writes: "Unlike
+closed API deployments, open-weight releases are irreversible: weights cannot
+be recalled, safeguards cannot be patched, and usage cannot be monitored. The
+decision must therefore be made prospectively." The field's own work on the
+danger of open release already frames the asymmetry in the terms this book
+uses, and names the closed API deployment as the revocable alternative.
+
+### What remains open, and why
+
+Six documents refuse this network after four different approaches — direct
+download, browser headers, referer, curl, alternate hosts, mirrors and the
+Wayback Machine: the SAFE AI Act draft, Keys under doormats, Blaze 1994, RAND
+WRA2849, the New York RAISE Act text, and the Taiwan AI Basic Act. The bill's
+section text has been read through the search index of that exact PDF and is
+quoted with the qualification attached; **its penalty schedule and thresholds
+stay in the to-verify list until the document itself is in hand.**
+
+The remaining twelve rows are the same kind: a statute whose status is known
+from an official source but whose text this network cannot reach, or a
+secondary summary that has not yet been confirmed against an instrument. They
+are listed, not quietly dropped, and each names what it would have to be read
+for.
+
+## 13 December 2026 — the push was blocked, and the block was a false positive
+
+The research phase was committed locally and the push to GitHub was refused.
+The refusal was neither an authentication failure nor a conflict: the local
+commit stood one ahead of the remote with nothing behind it, and the same
+token that pushed the second monograph worked here. GitHub's **push
+protection** rejected the push.
+
+**What it objected to.** One document — the legislation.gov.uk XML export of
+section 249 of the Crime and Policing Act 2026 — contains the string `key-`
+followed by thirty-two hexadecimal characters. GitHub's secret scanner matches
+that shape against its Mailgun API key pattern and blocks the push. The
+string is legislation.gov.uk's own commentary anchor, written into the markup
+as `CommentaryRef Ref="..."` and as `id="commentary-..."`. It is not a
+credential, it is not secret, and it belongs to no account. The HTML export of
+the same section carries the same anchor, and the scanner found it there too.
+
+**What was tried before anything was changed.** The first reading was that the
+push had failed for a mundane reason, because the error output had been cut
+short. The full rejection named the rule and the file. The repository was
+checked for a fast-forward: local ahead by one, remote ahead by none. The
+documented resolutions were then worked through in order. The administrator's
+"allow this secret" page cannot be reached with a token, because it requires
+an interactive session; the public API offers no endpoint for a blocked push,
+and the token's scopes are `repo` and `workflow`, without `security_events`.
+Marking the file as binary in `.gitattributes` was tried and did not help,
+because the attribute must sit in the same commit as the file it governs and
+the scanner reads that commit's own tree. None of these is a reason to keep a
+file the scanner will refuse on every future push, and the working answer is
+the one the documentation names first: remove the secret from the commit.
+
+**What was done.** The two files carrying the anchor are held with that one
+identifier replaced by `key-commentary-ref-removed`; the operative text of
+section 249 is byte-identical, the XML still parses, and the upstream URL,
+date and checksum are recorded in the manifest so the original can be
+re-fetched and compared byte for byte. The redaction is disclosed in the
+manifest, with both checksums and the reason, because a document that has been
+edited must say so. The source ledger quotes the section's text and not the
+anchor, and the anchor appears nowhere in the manuscript.
+
+**One dead file removed.** `build/make_ledger.py` was carried over from the
+second monograph. It generates a source ledger from three domain ledgers this
+book does not have, and it writes to `research/source_ledger.md` — the file
+this book calls its only source of truth. Nothing here invokes it, and it has
+been deleted rather than left standing as a way to overwrite the ledger by
+accident.

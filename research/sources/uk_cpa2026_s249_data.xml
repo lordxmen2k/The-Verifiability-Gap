@@ -1,0 +1,56 @@
+<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" DocumentURI="http://www.legislation.gov.uk/ukpga/2026/20" IdURI="http://www.legislation.gov.uk/id/ukpga/2026/20" NumberOfProvisions="1070" xsi:schemaLocation="http://www.legislation.gov.uk/namespaces/legislation http://www.legislation.gov.uk/schema/legislation.xsd" SchemaVersion="2.0" RestrictExtent="E+W+S+N.I." RestrictStartDate="2026-12-09"><ukm:Metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dct="http://purl.org/dc/terms/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">
+					<dc:identifier>http://www.legislation.gov.uk/ukpga/2026/20/section/249</dc:identifier><dc:title>Crime and Policing Act 2026</dc:title><dc:language>en</dc:language><dc:publisher>Statute Law Database</dc:publisher><dc:modified>2026-12-08</dc:modified><dc:contributor>Expert Participation</dc:contributor><dct:valid>2026-12-09</dct:valid>
+					
+					<atom:link rel="self" href="http://www.legislation.gov.uk/ukpga/2026/20/section/249/data.xml" type="application/xml"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/resources" href="http://www.legislation.gov.uk/ukpga/2026/20/resources" title="More Resources"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/notes" href="http://www.legislation.gov.uk/ukpga/2026/20/notes" title="Explanatory Notes"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/notes/toc" href="http://www.legislation.gov.uk/ukpga/2026/20/notes/contents" title="Explanatory Notes Table of Contents"/>
+					
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/act" href="http://www.legislation.gov.uk/ukpga/2026/20" title="whole act"/><atom:link rel="http://www.legislation.gov.uk/def/navigation/introduction" href="http://www.legislation.gov.uk/ukpga/2026/20/introduction" title="introduction"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/body" href="http://www.legislation.gov.uk/ukpga/2026/20/body" title="body"/>
+					<atom:link rel="http://www.legislation.gov.uk/def/navigation/schedules" href="http://www.legislation.gov.uk/ukpga/2026/20/schedules" title="schedules"/>
+					
+										
+					
+					
+					
+					<atom:link rel="alternate" type="application/rdf+xml" href="http://www.legislation.gov.uk/ukpga/2026/20/section/249/data.rdf" title="RDF/XML"/><atom:link rel="alternate" type="application/akn+xml" href="http://www.legislation.gov.uk/ukpga/2026/20/section/249/data.akn" title="AKN"/><atom:link rel="alternate" type="application/xhtml+xml" href="http://www.legislation.gov.uk/ukpga/2026/20/section/249/data.xht" title="HTML snippet"/><atom:link rel="alternate" type="text/html" href="http://www.legislation.gov.uk/ukpga/2026/20/section/249/data.htm" title="Website (XHTML) Default View"/><atom:link rel="alternate" type="text/csv" href="http://www.legislation.gov.uk/ukpga/2026/20/section/249/data.csv" title="CSV"/><atom:link rel="alternate" type="application/pdf" href="http://www.legislation.gov.uk/ukpga/2026/20/section/249/data.pdf" title="PDF"/>
+					<atom:link rel="alternate" type="application/akn+xhtml" href="http://www.legislation.gov.uk/ukpga/2026/20/section/249/data.html" title="HTML5 snippet"/>
+
+					
+					<atom:link rel="http://purl.org/dc/terms/tableOfContents" hreflang="en" href="http://www.legislation.gov.uk/ukpga/2026/20/contents" title="Table of Contents"/>
+					
+					<atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/2026/20/section/249/enacted" title="enacted"/><atom:link rel="http://purl.org/dc/terms/hasVersion" href="http://www.legislation.gov.uk/ukpga/2026/20/section/249/2026-04-29" title="2026-04-29"/>
+					
+					<atom:link rel="up" href="http://www.legislation.gov.uk/ukpga/2026/20" title="Entire legislation"/><atom:link rel="prev" href="http://www.legislation.gov.uk/ukpga/2026/20/section/248" title="Provision; Section 248"/><atom:link rel="prevInForce" href="http://www.legislation.gov.uk/ukpga/2026/20/section/248" title="Provision; Section 248"/><atom:link rel="next" href="http://www.legislation.gov.uk/ukpga/2026/20/section/250" title="Provision; Section 250"/><atom:link rel="nextInForce" href="http://www.legislation.gov.uk/ukpga/2026/20/section/250" title="Provision; Section 250"/>
+					<ukm:PrimaryMetadata><ukm:DocumentClassification><ukm:DocumentCategory Value="primary"/><ukm:DocumentMainType Value="UnitedKingdomPublicGeneralAct"/><ukm:DocumentStatus Value="revised"/></ukm:DocumentClassification><ukm:Year Value="2026"/><ukm:Number Value="20"/><ukm:EnactmentDate Date="2026-04-29"/><ukm:ISBN Value="9780105703266"/></ukm:PrimaryMetadata>
+					
+
+                    
+									<ukm:Notes><ukm:Note IdURI="http://www.legislation.gov.uk/id/ukpga/2026/20/notes"/><ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/ukpga/2026/20/pdfs/ukpgaen_20260020_en.pdf" Date="2026-07-10" Title="Explanatory Note" Size="3622537"/></ukm:Alternatives>       
+								</ukm:Notes> 
+					<ukm:Alternatives><ukm:Alternative URI="http://www.legislation.gov.uk/ukpga/2026/20/pdfs/ukpga_20260020_en.pdf" Date="2026-05-11" Size="6252501" Print="true"/></ukm:Alternatives>
+					
+					<ukm:Statistics>
+									<ukm:TotalParagraphs Value="1072"/>
+									<ukm:BodyParagraphs Value="461"/>
+									<ukm:ScheduleParagraphs Value="611"/>
+									<ukm:AttachmentParagraphs Value="0"/>
+									<ukm:TotalImages Value="3"/>
+								</ukm:Statistics>
+				</ukm:Metadata><Primary><Body DocumentURI="http://www.legislation.gov.uk/ukpga/2026/20/body" IdURI="http://www.legislation.gov.uk/id/ukpga/2026/20/body" NumberOfProvisions="461" RestrictExtent="E+W+S+N.I." RestrictStartDate="2026-12-09"><Part DocumentURI="http://www.legislation.gov.uk/ukpga/2026/20/part/17" IdURI="http://www.legislation.gov.uk/id/ukpga/2026/20/part/17" NumberOfProvisions="17" id="part-17" RestrictExtent="E+W+S+N.I." RestrictStartDate="2026-09-29"><Number>Part 17</Number><Title>Miscellaneous and general</Title><Pblock DocumentURI="http://www.legislation.gov.uk/ukpga/2026/20/part/17/crossheading/power-to-amend-online-safety-act-2023" IdURI="http://www.legislation.gov.uk/id/ukpga/2026/20/part/17/crossheading/power-to-amend-online-safety-act-2023" NumberOfProvisions="3" id="part-17-crossheading-power-to-amend-online-safety-act-2023" RestrictExtent="E+W+S+N.I." RestrictStartDate="2026-04-29"><Title>Power to amend Online Safety Act 2023</Title><P1group RestrictExtent="E+W+S+N.I." RestrictStartDate="2026-04-29"><Title>Section <InternalLink Ref="section-248" IdURI="http://www.legislation.gov.uk/id/ukpga/2026/20/section/248" DocumentURI="http://www.legislation.gov.uk/ukpga/2026/20/section/248">248</InternalLink>: duty to make progress report</Title><P1 DocumentURI="http://www.legislation.gov.uk/ukpga/2026/20/section/249" IdURI="http://www.legislation.gov.uk/id/ukpga/2026/20/section/249" id="section-249">
+<Pnumber><CommentaryRef Ref="key-commentary-ref-removed"/>249</Pnumber>
+<P1para>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2026/20/section/249/1" IdURI="http://www.legislation.gov.uk/id/ukpga/2026/20/section/249/1" id="section-249-1">
+<Pnumber>1</Pnumber>
+<P2para>
+<Text>The Secretary of State must, no later than 31 December 2026, lay before Parliament a report about the progress that has been made towards making regulations under section 216A of the Online Safety Act 2023 (power to amend Act in relation to illegal AI-generated content).</Text>
+</P2para>
+</P2>
+<P2 DocumentURI="http://www.legislation.gov.uk/ukpga/2026/20/section/249/2" IdURI="http://www.legislation.gov.uk/id/ukpga/2026/20/section/249/2" id="section-249-2">
+<Pnumber>2</Pnumber>
+<P2para>
+<Text>Subsection <InternalLink Ref="section-249-1" IdURI="http://www.legislation.gov.uk/id/ukpga/2026/20/section/249/1" DocumentURI="http://www.legislation.gov.uk/ukpga/2026/20/section/249/1">(1)</InternalLink> does not apply if a draft of a statutory instrument containing regulations under that section is laid before Parliament before 31 December 2026.</Text>
+</P2para>
+</P2>
+</P1para>
+</P1></P1group></Pblock></Part></Body></Primary><Commentaries><Commentary Type="I" id="key-commentary-ref-removed"><Para><Text>S. 249  in force at Royal Assent, see <CitationSubRef id="nb9e80228a5ac80e8" SectionRef="section-255-2-k" URI="http://www.legislation.gov.uk/id/ukpga/2026/20/section/255/2/k" Operative="true">s. 255(2)(k)</CitationSubRef></Text></Para></Commentary></Commentaries></Legislation>

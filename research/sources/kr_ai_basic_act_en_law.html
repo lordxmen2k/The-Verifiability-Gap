@@ -1,0 +1,395 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko">
+ <head> 
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />  
+  <!-- 레이아웃 관련 JS --> 
+  <script type="text/javascript" src="/LSW/assets/js/jquery/jquery-ui_2017.js"></script> 
+  <!-- 레이아웃 관련 JS //-->         
+  <script type="text/javascript" src="/LSW/assets/js/jquery-3.7.1.min.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/jquery-ui.min.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/swiper.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common.js"></script> 
+  <script type="text/javascript">
+        var webRoot = '/LSW';
+
+        function menuChange(num){
+            var url = "";
+            var query = "";
+            switch(num){
+                case 0:
+                    url = "engMain.do?menuId=0";
+                    document.location.href = url;
+                    break;
+
+                case 1:
+                    url = "engLsAstSc.do?menuId=1";
+                    if(el("query") != null && typeof(el("query")) != "undefined" ){
+                        query = el("query").value;
+                    }
+                    document.location.href = url+"&query=" + encodeURIComponent(query);
+                    break;
+
+                case 2:
+                    url = "engLsSc.do?menuId=2";
+                    if(el("query") != null && typeof(el("query")) != "undefined" ){
+                        query = el("query").value;
+                    }
+                    document.location.href = url+"&query=" + encodeURIComponent(query);
+                    break;
+
+                case 3:
+                    url = "engAbout.do?menuId=3";
+                    document.location.href = url;
+                    break;
+
+                case 4:
+                    url = "engRepositoryList.do?menuId=4";
+                    document.location.href = url;
+                    break;
+
+            }
+        }
+    </script>  
+  <link rel="shortcut icon" type="text/css" href="/LSW/assets/images/ico_favorites.ico" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/common.css?Time=1797122166326" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/swiper.css" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/jquery-ui.css" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/jquery.mCustomScrollbar.css" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/layout.css" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/contents.css?Time=1797122166326" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/dark.css" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/main.css?Time=1797122166326" />
+  <style type="text/css">
+        form {display: contents}
+    </style>
+  <title> KOREAN LAW INFORMATION CENTER | LAW SEARCH </title>
+ </head> 
+ <body class="engtop" id="bodyId"> 
+  <!-- skipNav --> 
+  <dl id="skipNav"> 
+   <dt>
+    Shortcut menu
+   </dt> 
+   <dd>
+    <a href="#container">Skip to main content</a>
+   </dd> 
+   <dd>
+    <a href="#gnb">Skip to main menu</a>
+   </dd> 
+   <dd>
+    <a href="#footer">Skip to footer</a>
+   </dd> 
+  </dl> 
+  <!-- //skipNav --> 
+  <!-- wrap --> 
+  <div id="wrap" class="eng main"> 
+   <!-- header --> 
+   <div id="header"> 
+    <!-- inner --> 
+    <div class="inner"> 
+     <h1><a href="/LSW/eng/engMain.do">Ministry of Government Legislation</a></h1> 
+     <!-- gnb --> 
+     <div id="gnb"> 
+      <ul> 
+       <li><a href="javascript:;" onclick="menuChange(1);return false;">Law by Classification</a></li> 
+       <li><a href="javascript:;" onclick="menuChange(2);return false;">Law Search</a></li> 
+       <li><a href="javascript:;" onclick="menuChange(3);return false;">About Korean Law</a></li> 
+       <li><a href="javascript:;" onclick="menuChange(4);return false;">Repository</a></li> 
+      </ul> 
+     </div> 
+     <!--// gnb --> 
+     <a href="/LSW/eng/engMain.do" class="btnHome">메인으로 이동</a> 
+     <a href="javascript:void(0)" class="btnSiteMap">전체메뉴</a> 
+     <!-- util --> 
+     <div class="util"> 
+      <ul> 
+       <li><a href="/LSW/main.html">Korean</a></li> 
+      </ul> 
+     </div> 
+     <!--// util --> 
+     <div class="allMenu"> 
+      <!-- inner --> 
+      <div class="inner"> 
+       <!-- sesrchTop --> 
+       <div class="sesrchTop"> 
+        <input type="text" placeholder="Enter a search term." title="Search terms" /> 
+        <button type="button">search</button> 
+       </div> 
+       <!--// sesrchTop --> 
+       <ul> 
+        <li><a href="javascript:;" onclick="menuChange(1);return false;">Law by Classification</a></li> 
+        <li><a href="javascript:;" onclick="menuChange(2);return false;">Law Search</a></li> 
+        <li><a href="javascript:;" onclick="menuChange(3);return false;">About Korean Law</a></li> 
+        <li><a href="javascript:;" onclick="menuChange(4);return false;">Repository</a></li> 
+       </ul> 
+       <button type="button" class="btnClose">닫기</button> 
+      </div> 
+      <!--// inner --> 
+     </div> 
+    </div> 
+    <!--// inner --> 
+   </div> 
+   <!--// header --> 
+   <!-- container --> 
+   <div id="container">    
+    <script type="text/javascript" src="/LSW/assets/js/common/common.js"></script> 
+    <script type="text/javascript" src="/LSW/assets/js/eng/common-ex.js"></script> 
+    <script type="text/javascript" src="/LSW/assets/js/eng/engAstSc.js"></script> 
+    <script type="text/javascript" src="/LSW/assets/js/eng/xmlHttpUtil.js"></script> 
+    <script type="text/javascript" src="/LSW/assets/js/ls/engls.js"></script> 
+    <script type="text/javascript" src="/LSW/assets/js/common/commSc.js"></script> 
+    <script type="text/javascript" src="/LSW/assets/js/eng/common-ex.js"></script>  
+    <script type="text/javascript">
+	$(document).ready(function () {
+	/*	pageSearch('lsListDiv', '1');*/
+	})
+	lsSearchObj.param.section = "lawNm";
+
+	function lawInfoPop(lsiSeq,ancYd,ancNo, efYd, nwJoYnInfo, ancYnChk){
+		let url = "/lsInfoP.do?lsiSeq=" + lsiSeq
+				+ "&ancYd=" + ancYd
+				+ "&ancNo=" + ancNo
+				+ "&efYd=" + efYd
+				+ "&nwJoYnInfo=" + nwJoYnInfo
+				+ "&ancYnChk=" + ancYnChk // 시행일법령 ancYnChk 값을 파라미터로 넘김
+				+ "&efGubun=Y&menuId=1&subMenuId=21&tabMenuId=117&tabMenuIdx=1&listShowYn=Y";
+		url += "&" + $.param($("#scFrm").serializeArray().filter(function(ele){ return ele.value !== ''}));
+		//영문 법령일때
+		url += "&urlMode=engLsInfoR&viewCls=engLsInfoR";
+		window.open(webRoot + url,'_blank');
+	}
+
+</script>   
+    <form id="saveForm" name="saveForm" target="_self" action="#"> 
+     <input type="hidden" name="save" value="save" /> 
+     <input type="hidden" id="saveQuery" name="query" /> 
+     <input type="hidden" id="savePg" name="pg" /> 
+     <input type="hidden" id="saveOutmax" name="outmax" /> 
+     <input type="hidden" id="saveExt" name="saveExt" value="xls" /> 
+    </form> 
+    <div class="contents"> 
+     <h2>Law Search</h2> 
+     <a href="" class="btnBack">Previous page</a> 
+     <!-- location --> 
+     <ul class="location"> 
+      <li><a href="javascript:;" onclick="menuChange(0);return false;">HOME</a></li> 
+      <li> <button type="button">Law Search</button> 
+       <ul> 
+        <li><a href="javascript:;" onclick="menuChange(1);return false;">Law by Classification</a></li> 
+        <li><a href="javascript:;" onclick="menuChange(2);return false;">Law Search</a></li> 
+        <li><a href="javascript:;" onclick="menuChange(3);return false;">About Korean Law</a></li> 
+        <li><a href="javascript:;" onclick="menuChange(4);return false;">Repository</a></li> 
+       </ul> </li> 
+     </ul> 
+     <!--// location --> 
+     <!-- searchWrap --> 
+     <div class="searchWrap"> 
+      <!-- inner --> 
+      <div class="inner"> 
+       <!-- searchBox --> 
+       <form id="scFrm" name="scFrm" action="engLsSc.do" onsubmit="removeEmptyParams(this);"> 
+        <input type="hidden" id="frm_menuId" name="menuId" value="" /> 
+        <input type="hidden" id="frm_subMenuId" name="subMenuId" value="" /> 
+        <input type="hidden" id="frm_tabMenuId" name="tabMenuId" value="" /> 
+        <input class="setTabDefault" type="hidden" id="frm_pg" name="pg" value="1" /> 
+        <input class="setDefault" type="hidden" id="frm_query" name="query" value="artificial intelligence" /> 
+        <input class="setDefault" type="hidden" id="frm_selSort" name="selSort" value="10asc" /> 
+        <div class="searchBox"> 
+         <dl class="full"> 
+          <dt>
+           Keyword
+          </dt> 
+          <dd> 
+           <input type="text" id="query" title="검색어" value="artificial intelligence" onkeydown="setFrm('input',this.id);if(event.key === 'Enter'){$('#frm_pg').val('1'); $('#scFrm').submit(); }" class="keyboard" placeholder="Please enter your search term." /> 
+          </dd> 
+         </dl> 
+        </div> 
+        <!--// searchBox --> 
+       </form> 
+       <!-- btnBottom --> 
+       <div class="btnBottom"> 
+        <button class="btn btnWhite btnLg btnReset" type="button" onclick="resetInput();">Reset</button> 
+        <button class="btn btnNavy btnLg btnSearch" type="button" onclick="$('#scFrm').submit();return false;"><span>Search</span></button> 
+       </div> 
+       <!--// btnBottom --> 
+      </div> 
+      <!--// inner --> 
+      <a href="" class="btnSearchOpen">Search</a> 
+     </div> 
+     <!--// searchWrap --> 
+     <!-- treeTableLayout --> 
+     <div class="treeTableLayout"> 
+      <div id="lsListDiv" class="cont"> 
+       <!-- listTop --> 
+       <div class="listTop v2"> 
+        <!-- left --> 
+        <div class="left"> 
+         <input type="hidden" id="totCnt" value="2" /> 
+         <p class="total">Total of <span id="totalCnt">2</span> Results</p> 
+        </div> 
+        <!--// left --> 
+        <!-- right --> 
+        <div class="right"> 
+         <!-- btnArea --> 
+         <div class="btnArea or3"> 
+          <div class="saveType"> 
+           <button class="btn btnWhite" type="button" onclick="listSave(this);return false;"><img alt="" src="/LSW/assets/images/viewer/ico0104.svg" />Download</button> 
+           <!-- typeBox --> 
+           <div class="typeBox"> 
+            <!-- checkboxWrap --> 
+            <div class="checkboxWrap caseCol"> 
+             <div class="checkbox"> 
+              <input type="radio" name="fileTypeWRap1" id="fileRadio101" checked="" /> 
+              <label for="fileRadio101">XLS</label> 
+             </div> 
+             <div class="checkbox"> 
+              <input type="radio" name="fileTypeWRap1" id="fileRadio102" /> 
+              <label for="fileRadio102">TXT</label> 
+             </div> 
+            </div> 
+            <!-- // checkboxWrap --> 
+            <div class="buttons"> 
+             <button type="button" class="btn btnSm btnWhite">Close</button> 
+             <button type="button" class="btn btnSm btnInBlue" onclick="submitListSave();">Save</button> 
+            </div> 
+           </div> 
+           <!-- // typeBox --> 
+          </div> 
+         </div> 
+         <!--// btnArea --> 
+        </div> 
+        <!--// right --> 
+       </div> 
+       <!--// listTop --> 
+       <!-- listTable --> 
+       <div class="listTable responsive"> 
+        <table> 
+         <caption>
+          List of Laws and Regulations
+         </caption> 
+         <colgroup> 
+          <col style="width:70px;" /> 
+          <col style="width:260px" /> 
+          <col style="width:120px;" /> 
+          <col style="width:120px;" /> 
+          <col style="width:120px;" /> 
+          <col style="width:120px;" /> 
+          <col style="width:140px;" /> 
+          <col style="width:120px;" /> 
+         </colgroup> 
+         <thead> 
+          <tr> 
+           <th scope="col">NO</th> 
+           <th scope="col" data-seq="10">Law Title <button type="button" class="btnToggle " onclick="setSelSort(this.className,'10'); $('#scFrm').submit();"></button> </th> 
+           <th scope="col" data-seq="20">Prom. Date <button type="button" class="btnToggle " onclick="setSelSort(this.className,'20'); $('#scFrm').submit();"></button> </th> 
+           <th scope="col" data-seq="90">Type <button type="button" class="btnToggle " onclick="setSelSort(this.className,'90'); $('#scFrm').submit();"></button> </th> 
+           <th scope="col" data-seq="30">Prom. Num <button type="button" class="btnToggle " onclick="setSelSort(this.className,'30'); $('#scFrm').submit();"></button> </th> 
+           <th scope="col" data-seq="40">Enf. Date <button type="button" class="btnToggle " onclick="setSelSort(this.className,'40'); $('#scFrm').submit();"></button> </th> 
+           <th scope="col" data-seq="100">Gov. Body <button type="button" class="btnToggle " onclick="setSelSort(this.className,'100'); $('#scFrm').submit();"></button> </th> 
+           <th scope="col" data-seq="50">Revision <button type="button" class="btnToggle " onclick="setSelSort(this.className,'50'); $('#scFrm').submit();"></button> </th> 
+          </tr> 
+         </thead> 
+         <tbody> 
+          <tr> 
+           <td>1</td> 
+           <td> <a href="javascript:void(0)" onclick="lawInfoPop('268543','20250121','20676', '20260122', 'N' ,'');"> FRAMEWORK ACT ON THE DEVELOPMENT OF ARTIFICIAL INTELLIGENCE AND THE CREATION OF A FOUNDATION FOR TRUST </a> </td> 
+           <td>2025. 1. 21.</td> 
+           <td>Act</td> 
+           <td>No.20676</td> 
+           <td>2026. 1. 22.</td> 
+           <td>New Enactment</td> 
+           <td>Ministry of Science and ICT</td> 
+          </tr> 
+          <tr> 
+           <td>2</td> 
+           <td> <a href="javascript:void(0)" onclick="lawInfoPop('282879','20260121','36053', '20260122', 'N' ,'');"> ENFORCEMENT DECRFEE OF THE FRAMEWORK ACT ON THE DEVELOPMENT OF ARTIFICIAL INTELLIGENCE AND THE CREATION OF A FOUNDATION FOR TRUST </a> </td> 
+           <td>2026. 1. 21.</td> 
+           <td>Presidential Decree</td> 
+           <td>No.36053</td> 
+           <td>2026. 1. 22.</td> 
+           <td>New Enactment</td> 
+           <td>Ministry of Science and ICT</td> 
+          </tr> 
+         </tbody> 
+        </table> 
+       </div> 
+       <!-- listTable --> 
+       <!-- 본문 선택 영역  //--> 
+       <!-- paging --> 
+       <!-- paging --> 
+       <div class="paging "> 
+        <!-- inner --> 
+        <div class="inner"> 
+         <button href="javascript:void(0);" class="btnFirst" onclick="pageSearch('lsListDiv', '1');" title="처음으로" disabled="">처음 페이지</button> 
+         <button type="button" href="javascript:void(0);" disabled="">이전</button> 
+         <a href="javascript:void(0);"><strong>1</strong></a> 
+         <button type="button" href="javascript:void(0);" onclick="pageSearch('lsListDiv', '2');" disabled="">다음</button> 
+         <button type="button" href="javascript:void(0);" class="btnLast" onclick="pageSearch('lsListDiv', '1');" title="마지막으로" disabled="">1</button> 
+        </div> 
+        <!-- inner --> 
+        <!-- quick --> 
+        <div class="quick"> 
+         <input type="text" name="pageIndex" id="pageIndex" title="이동할 페이지 번호" value="1" onkeydown="if(event.key === 'Enter'){ $(this).val() <=  1 &amp;&amp; $(this).val() >0 ? pageSearch('lsListDiv', $(this).val()) : ''}" /> 
+         <span>/1</span> 
+         <button type="button" class="btn btnBlue" onclick=" $('#pageIndex').val()<=  1 &amp;&amp; $('#pageIndex').val() >0 ? pageSearch('lsListDiv',$('#pageIndex').val()) : '' ">이동</button> 
+         <!-- quick --> 
+        </div> 
+        <!-- paging --> 
+       </div> 
+       <!--// paging --> 
+      </div> 
+     </div> 
+     <!--// treeTableLayout --> 
+    </div> 
+    <!--// contents -->   
+   </div> 
+   <!--// container --> 
+   <!-- footer --> 
+   <script>
+        $(function() {
+            $(".familyBtn").on("click", function(e) {
+                e.preventDefault();
+                $("")
+                $(this).parent().toggleClass("active");
+            });
+        });
+
+        $(document).on("click",function (e){
+            if($(e.target).closest(".familySite").length === 0){
+                $(".familySite").removeClass("active");
+            }
+        });
+    </script> 
+   <div id="footer"> 
+    <!-- inner --> 
+    <div class="inner"> 
+     <!-- bottom --> 
+     <div class="bottom"> 
+      <p class="footLogo">Ministry of Government Legisation</p> 
+      <div> 
+       <ul class="util"> 
+        <li><a href="">Introduction of Korean Law Information Center</a></li> 
+        <li class="familySite"> <a href="javascript:;" onclick="return false;" class="familyBtn">Related Sites</a> 
+         <ul class="familyList"> 
+          <li><a href="https://elaw.klri.re.kr/eng_service/main.do" target="_blank" title="Ministry of Government Legislation Open in new window">Ministry of Government Legislation</a></li> 
+          <!-- 법제처, Ministry of Government Legislation --> 
+          <li><a href="https://www.mois.go.kr/eng/a01/engMain.do" target="_blank" title="Ministry of the Interior and Safety Open in new window">Ministry of the Interior and Safety</a></li> 
+          <!-- 행정안전부, 'Ministry of the Interior and Safety' --> 
+          <li><a href="http://korea.assembly.go.kr/" target="_blank" title="National Assembly of the Republic of Korea Open in new window">National Assembly of the Republic of Korea</a></li> 
+          <!-- 국회, 'National Assembly of the Republic of Korea'--> 
+          <li><a href="http://eng.scourt.go.kr/eng/main/Main.work" target="_blank" title="Supreme Court of Korea Open in new window">Supreme Court of Korea</a></li> 
+          <!-- 대한민국법원, Supreme Court of Korea --> 
+          <li><a href="http://english.ccourt.go.kr/cckhome/eng/index.do" target="_blank" title="Constitutional Court of Korea Open in new window">Constitutional Court of Korea</a></li> 
+          <!-- 헌법재판소, 	Constitutional Court of Korea --> 
+         </ul> </li> 
+       </ul> 
+       <address> Government Complex-sejong, 20 Doum 5-ro, Government Complex-Sejong, Sejong-si 30102, Republic of Korea Tel : (82)-(44)-200-6900 <span>Copyright (c) 1997-2021 Korea Ministry of Government Legislation. All rights reserved.</span> </address> 
+      </div> 
+     </div> 
+     <!--// bottom --> 
+    </div> 
+    <!--// inner --> 
+   </div> 
+   <!--// footer --> 
+  </div>  
+ </body>
+</html>
