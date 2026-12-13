@@ -134,6 +134,37 @@ found wrong**, and **three findings that narrow the book's claims** (section E).
 
 ---
 
+### E5. The information layer runs to the authorities, and the threshold is verified
+
+Two things the manuscript must not get wrong, both read from the held text of
+the AI Act as consolidated on 27 July 2026.
+
+**The training-content summary is not the open-source exception.** Article
+53(1)(d) requires a provider of a general-purpose AI model to "draw up and make
+publicly available a sufficiently detailed summary about the content used for
+training of the general-purpose AI model, according to a template provided by
+the AI Office". Article 53(2) excepts points (a) and (b) only: the technical
+documentation and the downstream information. The summary is therefore already
+owed by every provider, open or closed. **The book's demand cannot be the
+extension of the training-data summary, because the Union has already required
+it of everybody.** What is missing is different and sharper. The summary is
+addressed to the public; the technical documentation of point (a) is provided
+"upon request" to the AI Office and the national competent authorities; and
+the serious-incident information under Article 55(1)(c) is reported "to the AI
+Office and, as appropriate, to national competent authorities". The
+information layer of the law runs to the regulator. The book's demand is that
+part of it run to the public as well.
+
+**The threshold is a verified number.** Article 51(2): a general-purpose AI
+model "shall be presumed to have high impact capabilities pursuant to paragraph
+1, point (a), when the cumulative amount of computation used for its training
+measured in floating point operations is greater than 10^25". The
+classification test carries no open-source carve-out. The Union therefore has a
+stated capability threshold at which the Chapter V stack attaches to whoever
+published the model, open or closed. The book's example of a workable
+threshold can cite it. The SAFE AI Act's own threshold is not printed, because
+that document refuses this network.
+
 ## D. Primary documents held
 
 `research/sources/` carries every document read so far, with checksums in

@@ -342,6 +342,22 @@ gate works.** That makes the analogy to AI sharper, not weaker, and it puts
 the question of the closed model — where nobody can check the gate at all —
 exactly where the owner put it.
 
+**Two findings from the AI Act itself.** Reading Articles 51, 53 and 55
+from the held consolidated text produced two results the chapters must respect.
+First, the training-content summary of Article 53(1)(d) is owed by *every*
+general-purpose AI provider: the open-source exception of Article 53(2) covers
+points (a) and (b) only, and the summary is point (d). The book's demand is
+therefore not the extension of the training-data summary, because the Union
+has already required it of everybody; it is the difference between an
+information layer addressed to the regulator — the technical documentation is
+provided "upon request" to the AI Office, the incident information is reported
+to the AI Office — and one addressed to the public. Second, the Union's
+capability threshold is a verified number: Article 51(2) presumes high-impact
+capabilities above 10^25 floating point operations of training computation,
+and the classification test carries no open-source carve-out. The SAFE AI
+Act's own threshold remains unprinted, because that document refuses this
+network. Both findings are recorded as E5.
+
 **Two documents added for the measure.** The Model Openness Framework
 (arXiv:2403.13784) and the Open Source AI Definition 1.0 (the Open Source
 Initiative's own page) are now held, because the book scores a release
